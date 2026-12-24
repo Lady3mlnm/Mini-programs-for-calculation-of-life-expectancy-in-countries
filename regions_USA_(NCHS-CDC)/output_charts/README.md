@@ -1,4 +1,4 @@
-This is folder for saving charts. Now it contains four charts as exemples what the scripts generate:
+This is folder for saving charts. Now it contains four charts as examples what the scripts generate:
 
 
 ![example 1 of charts](Life%20expectancy%20in%20the%20USA%20since%201900%20-diff%20-v2.png)

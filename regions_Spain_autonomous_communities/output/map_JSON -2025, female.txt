@@ -1,71 +1,86 @@
 {
   "groups": {
-    "#007800": {
-      "label": "85.5 - 85.74",
+    "#41050a": {
+      "label": "87¾ - 87.99",
       "paths": [
         "Madrid_ac"
       ]
     },
-    "#00b800": {
-      "label": "84.5 - 84.74",
+    "#840a14": {
+      "label": "87¼ - 87.49",
       "paths": [
-        "Castile_and_León",
+        "Castile_and_León"
+      ]
+    },
+    "#a30d19": {
+      "label": "87.0 - 87.24",
+      "paths": [
         "Navarre",
-        "Basque_Country"
+        "La_Rioja_ac"
       ]
     },
-    "#00e000": {
-      "label": "84.0 - 84.24",
+    "#bd0f25": {
+      "label": "86¾ - 86.99",
       "paths": [
-        "Aragon",
         "Catalonia",
-        "Galicia"
+        "Basque_Country",
+        "Aragon"
       ]
     },
-    "#00f000": {
-      "label": "83¾ - 83.99",
+    "#d81132": {
+      "label": "86.5 - 86.74",
       "paths": [
-        "La_Rioja_ac",
-        "Cantabria_ac",
+        "Galicia",
+        "Cantabria_ac"
+      ]
+    },
+    "#ec183b": {
+      "label": "86¼ - 86.49",
+      "paths": [
         "Castilla-La_Mancha"
       ]
     },
-    "#88ff00": {
-      "label": "83¼ - 83.49",
+    "#f1536e": {
+      "label": "85¾ - 85.99",
       "paths": [
         "Balearic_Islands",
-        "Valencia_ac",
-        "Murcia_ac",
-        "Asturias_ac"
+        "Asturias_ac",
+        "Extremadura",
+        "Valencia_ac"
       ]
     },
-    "#b8ff00": {
-      "label": "83.0 - 83.24",
+    "#f2657d": {
+      "label": "85.5 - 85.74",
       "paths": [
-        "Extremadura"
+        "Murcia_ac"
       ]
     },
-    "#deff00": {
-      "label": "82¾ - 82.99",
+    "#f3768b": {
+      "label": "85¼ - 85.49",
       "paths": [
-        "Andalusia",
+        "Andalusia"
+      ]
+    },
+    "#f58698": {
+      "label": "85.0 - 85.24",
+      "paths": [
         "Canary_Islands"
       ]
     },
-    "#ffff00": {
-      "label": "82.5 - 82.74",
-      "paths": [
-        "Melilla_ac"
-      ]
-    },
-    "#ffbc00": {
-      "label": "81.5 - 81.74",
+    "#f696a6": {
+      "label": "84¾ - 84.99",
       "paths": [
         "Ceuta_ac"
       ]
+    },
+    "#facdd3": {
+      "label": "83¾ - 83.99",
+      "paths": [
+        "Melilla_ac"
+      ]
     }
   },
-  "title": "2024",
+  "title": "2025: ♀",
   "hidden": [],
   "background": "#ffffff",
   "borders": "#000",

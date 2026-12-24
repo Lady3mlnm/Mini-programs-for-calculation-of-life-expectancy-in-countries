@@ -1,0 +1,164 @@
+{
+  "groups": {
+    "#007800": {
+      "label": "85.5 - 85.74",
+      "paths": [
+        "Madrid",
+        "Salamanca"
+      ]
+    },
+    "#009800": {
+      "label": "85.0 - 85.24",
+      "paths": [
+        "Valladolid",
+        "Guadalajara",
+        "Segovia"
+      ]
+    },
+    "#00a700": {
+      "label": "84¾ - 84.99",
+      "paths": [
+        "Soria",
+        "Navarra",
+        "Huesca"
+      ]
+    },
+    "#00b800": {
+      "label": "84.5 - 84.74",
+      "paths": [
+        "Araba_Álava"
+      ]
+    },
+    "#00cb00": {
+      "label": "84¼ - 84.49",
+      "paths": [
+        "Barcelona",
+        "Gipuzkoa",
+        "Zamora",
+        "La_Rioja",
+        "Bizkaia",
+        "Zaragoza",
+        "Burgos"
+      ]
+    },
+    "#00e000": {
+      "label": "84.0 - 84.24",
+      "paths": [
+        "Girona",
+        "Toledo",
+        "A_Coruña",
+        "Cantabria",
+        "Palencia"
+      ]
+    },
+    "#00f000": {
+      "label": "83¾ - 83.99",
+      "paths": [
+        "Pontevedra",
+        "León",
+        "Albacete",
+        "Ávila",
+        "Lleida"
+      ]
+    },
+    "#00ff00": {
+      "label": "83.5 - 83.74",
+      "paths": [
+        "Cáceres",
+        "Lugo",
+        "Teruel",
+        "Illes_Balears",
+        "Valencia",
+        "Tarragona",
+        "Castellón"
+      ]
+    },
+    "#88ff00": {
+      "label": "83¼ - 83.49",
+      "paths": [
+        "Granada",
+        "Alicante",
+        "Asturias",
+        "Ciudad_Real",
+        "Murcia",
+        "Córdoba",
+        "Ourense"
+      ]
+    },
+    "#b8ff00": {
+      "label": "83.0 - 83.24",
+      "paths": [
+        "Cuenca",
+        "Málaga",
+        "Badajoz"
+      ]
+    },
+    "#deff00": {
+      "label": "82¾ - 82.99",
+      "paths": [
+        "Jaén",
+        "Almería",
+        "Sevilla"
+      ]
+    },
+    "#ffff00": {
+      "label": "82.5 - 82.74",
+      "paths": [
+        "Santa_Cruz_de_Tenerife",
+        "Las_Palmas"
+      ]
+    },
+    "#ffef00": {
+      "label": "82¼ - 82.49",
+      "paths": [
+        "Ceuta"
+      ]
+    },
+    "#ffe000": {
+      "label": "82.0 - 82.24",
+      "paths": [
+        "Cádiz",
+        "Huelva"
+      ]
+    },
+    "#ffbc00": {
+      "label": "81.5 - 81.74",
+      "paths": [
+        "Melilla"
+      ]
+    }
+  },
+  "title": "2025",
+  "hidden": [],
+  "background": "#ffffff",
+  "borders": "#000",
+  "legendFont": "Century Gothic",
+  "legendFontColor": "#000",
+  "legendBorderColor": "#00000000",
+  "legendBgColor": "#00000000",
+  "legendWidth": 100,
+  "legendBoxShape": "square",
+  "areBordersShown": true,
+  "defaultColor": "#d1dbdd",
+  "labelsColor": "#6a0707",
+  "labelsFont": "Arial",
+  "strokeWidth": "medium",
+  "areLabelsShown": true,
+  "uncoloredScriptColor": "#ffff33",
+  "v6": true,
+  "page": "spain",
+  "levelsVisibility": [
+    "show",
+    "hide",
+    "transparent"
+  ],
+  "legendPosition": "custom",
+  "legendX": 150,
+  "legendY": 320,
+  "legendSize": "large",
+  "legendTranslateX": "0.00",
+  "legendStatus": "show",
+  "scalingPatterns": true,
+  "legendRowsSameColor": true,
+  "legendColumnCount": 1
+}

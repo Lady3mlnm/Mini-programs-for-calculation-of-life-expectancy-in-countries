@@ -1,139 +1,86 @@
 {
   "groups": {
-    "#006a00": {
-      "label": "85¾ - 85.99",
-      "paths": [
-        "Salamanca"
-      ]
-    },
     "#007800": {
       "label": "85.5 - 85.74",
       "paths": [
-        "Madrid"
+        "Madrid_ac"
       ]
     },
-    "#008800": {
-      "label": "85¼ - 85.49",
+    "#00a700": {
+      "label": "84¾ - 84.99",
       "paths": [
-        "Segovia"
-      ]
-    },
-    "#009800": {
-      "label": "85.0 - 85.24",
-      "paths": [
-        "Álava",
-        "Valladolid"
+        "Navarre"
       ]
     },
     "#00b800": {
       "label": "84.5 - 84.74",
       "paths": [
-        "Navarra",
-        "Vizcaya",
-        "Guadalajara",
-        "Burgos",
-        "Zamora"
+        "Castile_and_León"
       ]
     },
     "#00cb00": {
       "label": "84¼ - 84.49",
       "paths": [
-        "Soria",
-        "Gipuzkoa",
-        "Barcelona",
-        "Ávila",
-        "Toledo",
-        "Zaragoza"
+        "Basque_Country",
+        "La_Rioja_ac",
+        "Aragon",
+        "Catalonia"
       ]
     },
     "#00e000": {
       "label": "84.0 - 84.24",
       "paths": [
-        "Pontevedra",
-        "A_Coruña",
-        "Huesca"
+        "Cantabria_ac"
       ]
     },
     "#00f000": {
       "label": "83¾ - 83.99",
       "paths": [
-        "Lugo",
-        "Lleida",
-        "León",
-        "La_Rioja",
-        "Teruel",
-        "Cantabria",
-        "Ourense",
-        "Girona"
+        "Galicia",
+        "Castilla-La_Mancha"
       ]
     },
     "#00ff00": {
       "label": "83.5 - 83.74",
       "paths": [
-        "Palencia",
-        "Cuenca",
-        "Albacete",
-        "Cáceres",
-        "Alicante"
+        "Balearic_Islands",
+        "Valencia_ac"
       ]
     },
     "#88ff00": {
       "label": "83¼ - 83.49",
       "paths": [
-        "Islas_Baleares",
-        "Granada",
-        "Murcia",
-        "Tarragona",
-        "Asturias",
-        "Valencia",
-        "Castellón"
-      ]
-    },
-    "#b8ff00": {
-      "label": "83.0 - 83.24",
-      "paths": [
-        "Córdoba",
-        "Málaga",
-        "Ciudad_Real"
+        "Asturias_ac",
+        "Murcia_ac",
+        "Extremadura"
       ]
     },
     "#deff00": {
       "label": "82¾ - 82.99",
       "paths": [
-        "Santa_Cruz_de_Tenerife",
-        "Badajoz",
-        "Jaén"
+        "Andalusia"
       ]
     },
     "#ffff00": {
       "label": "82.5 - 82.74",
       "paths": [
-        "Sevilla",
-        "Las_Palmas",
-        "Melilla",
-        "Cádiz"
+        "Canary_Islands"
       ]
     },
     "#ffef00": {
       "label": "82¼ - 82.49",
       "paths": [
-        "Huelva"
-      ]
-    },
-    "#ffe000": {
-      "label": "82.0 - 82.24",
-      "paths": [
-        "Almería"
+        "Ceuta_ac"
       ]
     },
     "#ffbc00": {
       "label": "81.5 - 81.74",
       "paths": [
-        "Ceuta"
+        "Melilla_ac"
       ]
     }
   },
-  "title": "2024",
+  "title": "2025",
   "hidden": [],
   "background": "#ffffff",
   "borders": "#000",
@@ -154,12 +101,12 @@
   "page": "spain",
   "levelsVisibility": [
     "show",
-    "hide",
+    "show",
     "transparent"
   ],
   "legendPosition": "custom",
   "legendX": 150,
-  "legendY": 320,
+  "legendY": 440,
   "legendSize": "large",
   "legendTranslateX": "0.00",
   "legendStatus": "show",

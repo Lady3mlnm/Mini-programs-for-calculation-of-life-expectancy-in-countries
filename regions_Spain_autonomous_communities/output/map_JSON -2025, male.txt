@@ -1,28 +1,29 @@
 {
   "groups": {
     "#020f19": {
-      "label": "83.0 - 83.24",
+      "label": "83.0⩾",
       "paths": [
         "Madrid_ac"
       ]
     },
-    "#08436e": {
-      "label": "82.0 - 82.24",
+    "#073a5e": {
+      "label": "82¼ - 82.49",
       "paths": [
-        "Castile_and_León"
+        "Navarre"
       ]
     },
     "#0a4e7f": {
       "label": "81¾ - 81.99",
       "paths": [
-        "Navarre",
-        "Basque_Country"
+        "Castile_and_León",
+        "Basque_Country",
+        "Aragon"
       ]
     },
     "#0b578d": {
       "label": "81.5 - 81.74",
       "paths": [
-        "Aragon",
+        "La_Rioja_ac",
         "Catalonia"
       ]
     },
@@ -30,52 +31,51 @@
       "label": "81¼ - 81.49",
       "paths": [
         "Castilla-La_Mancha",
-        "La_Rioja_ac"
+        "Cantabria_ac"
       ]
     },
     "#0d68a9": {
       "label": "81.0 - 81.24",
       "paths": [
-        "Galicia",
         "Balearic_Islands",
-        "Cantabria_ac"
+        "Galicia",
+        "Valencia_ac",
+        "Murcia_ac"
       ]
     },
     "#0e71b7": {
       "label": "80¾ - 80.99",
       "paths": [
-        "Valencia_ac",
-        "Murcia_ac"
+        "Extremadura"
       ]
     },
     "#107ac6": {
       "label": "80.5 - 80.74",
       "paths": [
-        "Canary_Islands"
+        "Asturias_ac"
       ]
     },
     "#1182d4": {
       "label": "80¼ - 80.49",
       "paths": [
-        "Extremadura",
-        "Asturias_ac"
+        "Canary_Islands",
+        "Andalusia"
       ]
     },
-    "#128be1": {
-      "label": "80.0 - 80.24",
-      "paths": [
-        "Andalusia",
-        "Melilla_ac"
-      ]
-    },
-    "#2e9eee": {
-      "label": "79.5 - 79.74",
+    "#1c95ec": {
+      "label": "79¾ - 79.99",
       "paths": [
         "Ceuta_ac"
       ]
+    },
+    "#51aef0": {
+      "label": "79.0 - 79.24",
+      "paths": [
+        "Melilla_ac"
+      ]
     }
   },
-  "title": "2024: ♂",
+  "title": "2025: ♂",
   "hidden": [],
   "background": "#ffffff",
   "borders": "#000",

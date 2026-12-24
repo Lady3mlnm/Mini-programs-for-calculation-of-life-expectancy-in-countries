@@ -1,4 +1,5 @@
 Provinces	Sex	Period	Total
+02 Albacete	Both genders	2025	83.86
 02 Albacete	Both genders	2024	83.66
 02 Albacete	Both genders	2023	83.61
 02 Albacete	Both genders	2022	82.99
@@ -49,6 +50,7 @@ Provinces	Sex	Period	Total
 02 Albacete	Both genders	1977	73.80
 02 Albacete	Both genders	1976	73.64
 02 Albacete	Both genders	1975	73.13
+02 Albacete	Males	2025	81.37
 02 Albacete	Males	2024	81.10
 02 Albacete	Males	2023	81.13
 02 Albacete	Males	2022	80.30
@@ -99,6 +101,7 @@ Provinces	Sex	Period	Total
 02 Albacete	Males	1977	71.44
 02 Albacete	Males	1976	71.78
 02 Albacete	Males	1975	71.16
+02 Albacete	Females	2025	86.41
 02 Albacete	Females	2024	86.28
 02 Albacete	Females	2023	86.14
 02 Albacete	Females	2022	85.79
@@ -149,6 +152,7 @@ Provinces	Sex	Period	Total
 02 Albacete	Females	1977	76.21
 02 Albacete	Females	1976	75.50
 02 Albacete	Females	1975	75.08
+03 Alicante/Alacant	Both genders	2025	83.45
 03 Alicante/Alacant	Both genders	2024	83.61
 03 Alicante/Alacant	Both genders	2023	83.21
 03 Alicante/Alacant	Both genders	2022	82.62
@@ -199,6 +203,7 @@ Provinces	Sex	Period	Total
 03 Alicante/Alacant	Both genders	1977	73.31
 03 Alicante/Alacant	Both genders	1976	73.24
 03 Alicante/Alacant	Both genders	1975	72.88
+03 Alicante/Alacant	Males	2025	81.04
 03 Alicante/Alacant	Males	2024	81.18
 03 Alicante/Alacant	Males	2023	80.75
 03 Alicante/Alacant	Males	2022	79.96
@@ -249,6 +254,7 @@ Provinces	Sex	Period	Total
 03 Alicante/Alacant	Males	1977	70.50
 03 Alicante/Alacant	Males	1976	70.31
 03 Alicante/Alacant	Males	1975	70.09
+03 Alicante/Alacant	Females	2025	85.84
 03 Alicante/Alacant	Females	2024	86.02
 03 Alicante/Alacant	Females	2023	85.67
 03 Alicante/Alacant	Females	2022	85.36
@@ -299,306 +305,313 @@ Provinces	Sex	Period	Total
 03 Alicante/Alacant	Females	1977	76.08
 03 Alicante/Alacant	Females	1976	76.14
 03 Alicante/Alacant	Females	1975	75.65
-04 AlmerÌa	Both genders	2024	82.10
-04 AlmerÌa	Both genders	2023	81.81
-04 AlmerÌa	Both genders	2022	81.31
-04 AlmerÌa	Both genders	2021	80.61
-04 AlmerÌa	Both genders	2020	81.20
-04 AlmerÌa	Both genders	2019	81.93
-04 AlmerÌa	Both genders	2018	81.14
-04 AlmerÌa	Both genders	2017	81.75
-04 AlmerÌa	Both genders	2016	81.70
-04 AlmerÌa	Both genders	2015	81.11
-04 AlmerÌa	Both genders	2014	81.82
-04 AlmerÌa	Both genders	2013	81.58
-04 AlmerÌa	Both genders	2012	81.03
-04 AlmerÌa	Both genders	2011	80.79
-04 AlmerÌa	Both genders	2010	80.96
-04 AlmerÌa	Both genders	2009	80.23
-04 AlmerÌa	Both genders	2008	79.95
-04 AlmerÌa	Both genders	2007	79.52
-04 AlmerÌa	Both genders	2006	79.47
-04 AlmerÌa	Both genders	2005	78.75
-04 AlmerÌa	Both genders	2004	78.83
-04 AlmerÌa	Both genders	2003	78.36
-04 AlmerÌa	Both genders	2002	77.95
-04 AlmerÌa	Both genders	2001	78.33
-04 AlmerÌa	Both genders	2000	78.46
-04 AlmerÌa	Both genders	1999	77.82
-04 AlmerÌa	Both genders	1998	77.99
-04 AlmerÌa	Both genders	1997	77.61
-04 AlmerÌa	Both genders	1996	77.17
-04 AlmerÌa	Both genders	1995	77.73
-04 AlmerÌa	Both genders	1994	77.58
-04 AlmerÌa	Both genders	1993	76.88
-04 AlmerÌa	Both genders	1992	77.11
-04 AlmerÌa	Both genders	1991	76.72
-04 AlmerÌa	Both genders	1990	76.13
-04 AlmerÌa	Both genders	1989	75.90
-04 AlmerÌa	Both genders	1988	76.09
-04 AlmerÌa	Both genders	1987	76.20
-04 AlmerÌa	Both genders	1986	76.14
-04 AlmerÌa	Both genders	1985	76.59
-04 AlmerÌa	Both genders	1984	76.72
-04 AlmerÌa	Both genders	1983	75.81
-04 AlmerÌa	Both genders	1982	76.04
-04 AlmerÌa	Both genders	1981	74.75
-04 AlmerÌa	Both genders	1980	74.99
-04 AlmerÌa	Both genders	1979	74.01
-04 AlmerÌa	Both genders	1978	73.19
-04 AlmerÌa	Both genders	1977	73.89
-04 AlmerÌa	Both genders	1976	73.21
-04 AlmerÌa	Both genders	1975	72.68
-04 AlmerÌa	Males	2024	79.43
-04 AlmerÌa	Males	2023	79.11
-04 AlmerÌa	Males	2022	78.68
-04 AlmerÌa	Males	2021	77.85
-04 AlmerÌa	Males	2020	78.54
-04 AlmerÌa	Males	2019	79.16
-04 AlmerÌa	Males	2018	78.34
-04 AlmerÌa	Males	2017	79.36
-04 AlmerÌa	Males	2016	79.21
-04 AlmerÌa	Males	2015	78.45
-04 AlmerÌa	Males	2014	79.06
-04 AlmerÌa	Males	2013	79.23
-04 AlmerÌa	Males	2012	78.36
-04 AlmerÌa	Males	2011	78.06
-04 AlmerÌa	Males	2010	78.36
-04 AlmerÌa	Males	2009	77.45
-04 AlmerÌa	Males	2008	76.79
-04 AlmerÌa	Males	2007	76.74
-04 AlmerÌa	Males	2006	76.16
-04 AlmerÌa	Males	2005	75.75
-04 AlmerÌa	Males	2004	75.54
-04 AlmerÌa	Males	2003	74.89
-04 AlmerÌa	Males	2002	74.81
-04 AlmerÌa	Males	2001	74.88
-04 AlmerÌa	Males	2000	75.27
-04 AlmerÌa	Males	1999	74.21
-04 AlmerÌa	Males	1998	74.64
-04 AlmerÌa	Males	1997	74.48
-04 AlmerÌa	Males	1996	73.74
-04 AlmerÌa	Males	1995	74.43
-04 AlmerÌa	Males	1994	74.23
-04 AlmerÌa	Males	1993	73.41
-04 AlmerÌa	Males	1992	73.63
-04 AlmerÌa	Males	1991	73.43
-04 AlmerÌa	Males	1990	72.53
-04 AlmerÌa	Males	1989	72.55
-04 AlmerÌa	Males	1988	72.71
-04 AlmerÌa	Males	1987	73.09
-04 AlmerÌa	Males	1986	72.88
-04 AlmerÌa	Males	1985	73.67
-04 AlmerÌa	Males	1984	73.58
-04 AlmerÌa	Males	1983	72.62
-04 AlmerÌa	Males	1982	73.60
-04 AlmerÌa	Males	1981	71.90
-04 AlmerÌa	Males	1980	72.37
-04 AlmerÌa	Males	1979	71.13
-04 AlmerÌa	Males	1978	69.93
-04 AlmerÌa	Males	1977	71.40
-04 AlmerÌa	Males	1976	70.59
-04 AlmerÌa	Males	1975	69.66
-04 AlmerÌa	Females	2024	84.90
-04 AlmerÌa	Females	2023	84.69
-04 AlmerÌa	Females	2022	84.10
-04 AlmerÌa	Females	2021	83.60
-04 AlmerÌa	Females	2020	84.02
-04 AlmerÌa	Females	2019	84.86
-04 AlmerÌa	Females	2018	84.13
-04 AlmerÌa	Females	2017	84.22
-04 AlmerÌa	Females	2016	84.29
-04 AlmerÌa	Females	2015	83.91
-04 AlmerÌa	Females	2014	84.70
-04 AlmerÌa	Females	2013	83.97
-04 AlmerÌa	Females	2012	83.81
-04 AlmerÌa	Females	2011	83.69
-04 AlmerÌa	Females	2010	83.64
-04 AlmerÌa	Females	2009	83.18
-04 AlmerÌa	Females	2008	83.34
-04 AlmerÌa	Females	2007	82.44
-04 AlmerÌa	Females	2006	82.98
-04 AlmerÌa	Females	2005	81.95
-04 AlmerÌa	Females	2004	82.35
-04 AlmerÌa	Females	2003	82.12
-04 AlmerÌa	Females	2002	81.28
-04 AlmerÌa	Females	2001	82.00
-04 AlmerÌa	Females	2000	81.80
-04 AlmerÌa	Females	1999	81.73
-04 AlmerÌa	Females	1998	81.50
-04 AlmerÌa	Females	1997	80.85
-04 AlmerÌa	Females	1996	80.77
-04 AlmerÌa	Females	1995	81.16
-04 AlmerÌa	Females	1994	81.04
-04 AlmerÌa	Females	1993	80.49
-04 AlmerÌa	Females	1992	80.70
-04 AlmerÌa	Females	1991	80.08
-04 AlmerÌa	Females	1990	79.88
-04 AlmerÌa	Females	1989	79.34
-04 AlmerÌa	Females	1988	79.54
-04 AlmerÌa	Females	1987	79.33
-04 AlmerÌa	Females	1986	79.41
-04 AlmerÌa	Females	1985	79.47
-04 AlmerÌa	Females	1984	79.82
-04 AlmerÌa	Females	1983	78.93
-04 AlmerÌa	Females	1982	78.37
-04 AlmerÌa	Females	1981	77.53
-04 AlmerÌa	Females	1980	77.49
-04 AlmerÌa	Females	1979	76.87
-04 AlmerÌa	Females	1978	76.43
-04 AlmerÌa	Females	1977	76.23
-04 AlmerÌa	Females	1976	75.72
-04 AlmerÌa	Females	1975	75.65
-01 Araba/¡lava	Both genders	2024	85.02
-01 Araba/¡lava	Both genders	2023	85.07
-01 Araba/¡lava	Both genders	2022	84.13
-01 Araba/¡lava	Both genders	2021	84.31
-01 Araba/¡lava	Both genders	2020	83.59
-01 Araba/¡lava	Both genders	2019	84.76
-01 Araba/¡lava	Both genders	2018	84.32
-01 Araba/¡lava	Both genders	2017	83.89
-01 Araba/¡lava	Both genders	2016	84.18
-01 Araba/¡lava	Both genders	2015	83.49
-01 Araba/¡lava	Both genders	2014	84.38
-01 Araba/¡lava	Both genders	2013	83.36
-01 Araba/¡lava	Both genders	2012	83.53
-01 Araba/¡lava	Both genders	2011	83.04
-01 Araba/¡lava	Both genders	2010	83.19
-01 Araba/¡lava	Both genders	2009	82.35
-01 Araba/¡lava	Both genders	2008	82.55
-01 Araba/¡lava	Both genders	2007	81.92
-01 Araba/¡lava	Both genders	2006	82.20
-01 Araba/¡lava	Both genders	2005	80.85
-01 Araba/¡lava	Both genders	2004	81.78
-01 Araba/¡lava	Both genders	2003	81.22
-01 Araba/¡lava	Both genders	2002	81.44
-01 Araba/¡lava	Both genders	2001	80.60
-01 Araba/¡lava	Both genders	2000	80.15
-01 Araba/¡lava	Both genders	1999	79.87
-01 Araba/¡lava	Both genders	1998	79.88
-01 Araba/¡lava	Both genders	1997	79.88
-01 Araba/¡lava	Both genders	1996	79.22
-01 Araba/¡lava	Both genders	1995	79.00
-01 Araba/¡lava	Both genders	1994	79.23
-01 Araba/¡lava	Both genders	1993	78.99
-01 Araba/¡lava	Both genders	1992	78.99
-01 Araba/¡lava	Both genders	1991	77.83
-01 Araba/¡lava	Both genders	1990	77.51
-01 Araba/¡lava	Both genders	1989	77.94
-01 Araba/¡lava	Both genders	1988	77.33
-01 Araba/¡lava	Both genders	1987	77.78
-01 Araba/¡lava	Both genders	1986	77.31
-01 Araba/¡lava	Both genders	1985	77.57
-01 Araba/¡lava	Both genders	1984	77.86
-01 Araba/¡lava	Both genders	1983	76.95
-01 Araba/¡lava	Both genders	1982	77.66
-01 Araba/¡lava	Both genders	1981	76.67
-01 Araba/¡lava	Both genders	1980	75.44
-01 Araba/¡lava	Both genders	1979	74.49
-01 Araba/¡lava	Both genders	1978	73.43
-01 Araba/¡lava	Both genders	1977	74.06
-01 Araba/¡lava	Both genders	1976	73.12
-01 Araba/¡lava	Both genders	1975	72.99
-01 Araba/¡lava	Males	2024	82.43
-01 Araba/¡lava	Males	2023	82.37
-01 Araba/¡lava	Males	2022	81.70
-01 Araba/¡lava	Males	2021	81.69
-01 Araba/¡lava	Males	2020	80.73
-01 Araba/¡lava	Males	2019	81.80
-01 Araba/¡lava	Males	2018	81.58
-01 Araba/¡lava	Males	2017	81.16
-01 Araba/¡lava	Males	2016	81.18
-01 Araba/¡lava	Males	2015	80.80
-01 Araba/¡lava	Males	2014	81.76
-01 Araba/¡lava	Males	2013	80.21
-01 Araba/¡lava	Males	2012	80.71
-01 Araba/¡lava	Males	2011	79.95
-01 Araba/¡lava	Males	2010	80.30
-01 Araba/¡lava	Males	2009	79.46
-01 Araba/¡lava	Males	2008	79.52
-01 Araba/¡lava	Males	2007	78.83
-01 Araba/¡lava	Males	2006	78.82
-01 Araba/¡lava	Males	2005	77.13
-01 Araba/¡lava	Males	2004	78.57
-01 Araba/¡lava	Males	2003	78.11
-01 Araba/¡lava	Males	2002	78.44
-01 Araba/¡lava	Males	2001	77.01
-01 Araba/¡lava	Males	2000	76.64
-01 Araba/¡lava	Males	1999	76.36
-01 Araba/¡lava	Males	1998	76.56
-01 Araba/¡lava	Males	1997	76.29
-01 Araba/¡lava	Males	1996	75.74
-01 Araba/¡lava	Males	1995	75.12
-01 Araba/¡lava	Males	1994	75.35
-01 Araba/¡lava	Males	1993	75.09
-01 Araba/¡lava	Males	1992	75.18
-01 Araba/¡lava	Males	1991	74.09
-01 Araba/¡lava	Males	1990	74.28
-01 Araba/¡lava	Males	1989	74.41
-01 Araba/¡lava	Males	1988	74.25
-01 Araba/¡lava	Males	1987	74.55
-01 Araba/¡lava	Males	1986	74.09
-01 Araba/¡lava	Males	1985	74.99
-01 Araba/¡lava	Males	1984	74.98
-01 Araba/¡lava	Males	1983	74.43
-01 Araba/¡lava	Males	1982	75.10
-01 Araba/¡lava	Males	1981	74.13
-01 Araba/¡lava	Males	1980	72.31
-01 Araba/¡lava	Males	1979	71.50
-01 Araba/¡lava	Males	1978	70.10
-01 Araba/¡lava	Males	1977	70.55
-01 Araba/¡lava	Males	1976	69.28
-01 Araba/¡lava	Males	1975	69.04
-01 Araba/¡lava	Females	2024	87.54
-01 Araba/¡lava	Females	2023	87.67
-01 Araba/¡lava	Females	2022	86.47
-01 Araba/¡lava	Females	2021	86.87
-01 Araba/¡lava	Females	2020	86.50
-01 Araba/¡lava	Females	2019	87.71
-01 Araba/¡lava	Females	2018	87.02
-01 Araba/¡lava	Females	2017	86.60
-01 Araba/¡lava	Females	2016	87.18
-01 Araba/¡lava	Females	2015	86.16
-01 Araba/¡lava	Females	2014	86.87
-01 Araba/¡lava	Females	2013	86.54
-01 Araba/¡lava	Females	2012	86.34
-01 Araba/¡lava	Females	2011	86.21
-01 Araba/¡lava	Females	2010	86.13
-01 Araba/¡lava	Females	2009	85.27
-01 Araba/¡lava	Females	2008	85.62
-01 Araba/¡lava	Females	2007	85.07
-01 Araba/¡lava	Females	2006	85.67
-01 Araba/¡lava	Females	2005	84.83
-01 Araba/¡lava	Females	2004	85.09
-01 Araba/¡lava	Females	2003	84.42
-01 Araba/¡lava	Females	2002	84.38
-01 Araba/¡lava	Females	2001	84.33
-01 Araba/¡lava	Females	2000	83.79
-01 Araba/¡lava	Females	1999	83.46
-01 Araba/¡lava	Females	1998	83.25
-01 Araba/¡lava	Females	1997	83.57
-01 Araba/¡lava	Females	1996	82.82
-01 Araba/¡lava	Females	1995	83.11
-01 Araba/¡lava	Females	1994	83.23
-01 Araba/¡lava	Females	1993	83.05
-01 Araba/¡lava	Females	1992	82.92
-01 Araba/¡lava	Females	1991	81.79
-01 Araba/¡lava	Females	1990	80.86
-01 Araba/¡lava	Females	1989	81.62
-01 Araba/¡lava	Females	1988	80.51
-01 Araba/¡lava	Females	1987	81.04
-01 Araba/¡lava	Females	1986	80.60
-01 Araba/¡lava	Females	1985	80.10
-01 Araba/¡lava	Females	1984	80.72
-01 Araba/¡lava	Females	1983	79.42
-01 Araba/¡lava	Females	1982	80.12
-01 Araba/¡lava	Females	1981	79.14
-01 Araba/¡lava	Females	1980	78.63
-01 Araba/¡lava	Females	1979	77.55
-01 Araba/¡lava	Females	1978	76.94
-01 Araba/¡lava	Females	1977	77.81
-01 Araba/¡lava	Females	1976	77.23
-01 Araba/¡lava	Females	1975	77.21
+04 Almer√≠a	Both genders	2025	82.83
+04 Almer√≠a	Both genders	2024	82.10
+04 Almer√≠a	Both genders	2023	81.81
+04 Almer√≠a	Both genders	2022	81.31
+04 Almer√≠a	Both genders	2021	80.61
+04 Almer√≠a	Both genders	2020	81.20
+04 Almer√≠a	Both genders	2019	81.93
+04 Almer√≠a	Both genders	2018	81.14
+04 Almer√≠a	Both genders	2017	81.75
+04 Almer√≠a	Both genders	2016	81.70
+04 Almer√≠a	Both genders	2015	81.11
+04 Almer√≠a	Both genders	2014	81.82
+04 Almer√≠a	Both genders	2013	81.58
+04 Almer√≠a	Both genders	2012	81.03
+04 Almer√≠a	Both genders	2011	80.79
+04 Almer√≠a	Both genders	2010	80.96
+04 Almer√≠a	Both genders	2009	80.23
+04 Almer√≠a	Both genders	2008	79.95
+04 Almer√≠a	Both genders	2007	79.52
+04 Almer√≠a	Both genders	2006	79.47
+04 Almer√≠a	Both genders	2005	78.75
+04 Almer√≠a	Both genders	2004	78.83
+04 Almer√≠a	Both genders	2003	78.36
+04 Almer√≠a	Both genders	2002	77.95
+04 Almer√≠a	Both genders	2001	78.33
+04 Almer√≠a	Both genders	2000	78.46
+04 Almer√≠a	Both genders	1999	77.82
+04 Almer√≠a	Both genders	1998	77.99
+04 Almer√≠a	Both genders	1997	77.61
+04 Almer√≠a	Both genders	1996	77.17
+04 Almer√≠a	Both genders	1995	77.73
+04 Almer√≠a	Both genders	1994	77.58
+04 Almer√≠a	Both genders	1993	76.88
+04 Almer√≠a	Both genders	1992	77.11
+04 Almer√≠a	Both genders	1991	76.72
+04 Almer√≠a	Both genders	1990	76.13
+04 Almer√≠a	Both genders	1989	75.90
+04 Almer√≠a	Both genders	1988	76.09
+04 Almer√≠a	Both genders	1987	76.20
+04 Almer√≠a	Both genders	1986	76.14
+04 Almer√≠a	Both genders	1985	76.59
+04 Almer√≠a	Both genders	1984	76.72
+04 Almer√≠a	Both genders	1983	75.81
+04 Almer√≠a	Both genders	1982	76.04
+04 Almer√≠a	Both genders	1981	74.75
+04 Almer√≠a	Both genders	1980	74.99
+04 Almer√≠a	Both genders	1979	74.01
+04 Almer√≠a	Both genders	1978	73.19
+04 Almer√≠a	Both genders	1977	73.89
+04 Almer√≠a	Both genders	1976	73.21
+04 Almer√≠a	Both genders	1975	72.68
+04 Almer√≠a	Males	2025	80.23
+04 Almer√≠a	Males	2024	79.43
+04 Almer√≠a	Males	2023	79.11
+04 Almer√≠a	Males	2022	78.68
+04 Almer√≠a	Males	2021	77.85
+04 Almer√≠a	Males	2020	78.54
+04 Almer√≠a	Males	2019	79.16
+04 Almer√≠a	Males	2018	78.34
+04 Almer√≠a	Males	2017	79.36
+04 Almer√≠a	Males	2016	79.21
+04 Almer√≠a	Males	2015	78.45
+04 Almer√≠a	Males	2014	79.06
+04 Almer√≠a	Males	2013	79.23
+04 Almer√≠a	Males	2012	78.36
+04 Almer√≠a	Males	2011	78.06
+04 Almer√≠a	Males	2010	78.36
+04 Almer√≠a	Males	2009	77.45
+04 Almer√≠a	Males	2008	76.79
+04 Almer√≠a	Males	2007	76.74
+04 Almer√≠a	Males	2006	76.16
+04 Almer√≠a	Males	2005	75.75
+04 Almer√≠a	Males	2004	75.54
+04 Almer√≠a	Males	2003	74.89
+04 Almer√≠a	Males	2002	74.81
+04 Almer√≠a	Males	2001	74.88
+04 Almer√≠a	Males	2000	75.27
+04 Almer√≠a	Males	1999	74.21
+04 Almer√≠a	Males	1998	74.64
+04 Almer√≠a	Males	1997	74.48
+04 Almer√≠a	Males	1996	73.74
+04 Almer√≠a	Males	1995	74.43
+04 Almer√≠a	Males	1994	74.23
+04 Almer√≠a	Males	1993	73.41
+04 Almer√≠a	Males	1992	73.63
+04 Almer√≠a	Males	1991	73.43
+04 Almer√≠a	Males	1990	72.53
+04 Almer√≠a	Males	1989	72.55
+04 Almer√≠a	Males	1988	72.71
+04 Almer√≠a	Males	1987	73.09
+04 Almer√≠a	Males	1986	72.88
+04 Almer√≠a	Males	1985	73.67
+04 Almer√≠a	Males	1984	73.58
+04 Almer√≠a	Males	1983	72.62
+04 Almer√≠a	Males	1982	73.60
+04 Almer√≠a	Males	1981	71.90
+04 Almer√≠a	Males	1980	72.37
+04 Almer√≠a	Males	1979	71.13
+04 Almer√≠a	Males	1978	69.93
+04 Almer√≠a	Males	1977	71.40
+04 Almer√≠a	Males	1976	70.59
+04 Almer√≠a	Males	1975	69.66
+04 Almer√≠a	Females	2025	85.53
+04 Almer√≠a	Females	2024	84.90
+04 Almer√≠a	Females	2023	84.69
+04 Almer√≠a	Females	2022	84.10
+04 Almer√≠a	Females	2021	83.60
+04 Almer√≠a	Females	2020	84.02
+04 Almer√≠a	Females	2019	84.86
+04 Almer√≠a	Females	2018	84.13
+04 Almer√≠a	Females	2017	84.22
+04 Almer√≠a	Females	2016	84.29
+04 Almer√≠a	Females	2015	83.91
+04 Almer√≠a	Females	2014	84.70
+04 Almer√≠a	Females	2013	83.97
+04 Almer√≠a	Females	2012	83.81
+04 Almer√≠a	Females	2011	83.69
+04 Almer√≠a	Females	2010	83.64
+04 Almer√≠a	Females	2009	83.18
+04 Almer√≠a	Females	2008	83.34
+04 Almer√≠a	Females	2007	82.44
+04 Almer√≠a	Females	2006	82.98
+04 Almer√≠a	Females	2005	81.95
+04 Almer√≠a	Females	2004	82.35
+04 Almer√≠a	Females	2003	82.12
+04 Almer√≠a	Females	2002	81.28
+04 Almer√≠a	Females	2001	82.00
+04 Almer√≠a	Females	2000	81.80
+04 Almer√≠a	Females	1999	81.73
+04 Almer√≠a	Females	1998	81.50
+04 Almer√≠a	Females	1997	80.85
+04 Almer√≠a	Females	1996	80.77
+04 Almer√≠a	Females	1995	81.16
+04 Almer√≠a	Females	1994	81.04
+04 Almer√≠a	Females	1993	80.49
+04 Almer√≠a	Females	1992	80.70
+04 Almer√≠a	Females	1991	80.08
+04 Almer√≠a	Females	1990	79.88
+04 Almer√≠a	Females	1989	79.34
+04 Almer√≠a	Females	1988	79.54
+04 Almer√≠a	Females	1987	79.33
+04 Almer√≠a	Females	1986	79.41
+04 Almer√≠a	Females	1985	79.47
+04 Almer√≠a	Females	1984	79.82
+04 Almer√≠a	Females	1983	78.93
+04 Almer√≠a	Females	1982	78.37
+04 Almer√≠a	Females	1981	77.53
+04 Almer√≠a	Females	1980	77.49
+04 Almer√≠a	Females	1979	76.87
+04 Almer√≠a	Females	1978	76.43
+04 Almer√≠a	Females	1977	76.23
+04 Almer√≠a	Females	1976	75.72
+04 Almer√≠a	Females	1975	75.65
+01 Araba/√Ålava	Both genders	2025	84.66
+01 Araba/√Ålava	Both genders	2024	85.02
+01 Araba/√Ålava	Both genders	2023	85.07
+01 Araba/√Ålava	Both genders	2022	84.13
+01 Araba/√Ålava	Both genders	2021	84.31
+01 Araba/√Ålava	Both genders	2020	83.59
+01 Araba/√Ålava	Both genders	2019	84.76
+01 Araba/√Ålava	Both genders	2018	84.32
+01 Araba/√Ålava	Both genders	2017	83.89
+01 Araba/√Ålava	Both genders	2016	84.18
+01 Araba/√Ålava	Both genders	2015	83.49
+01 Araba/√Ålava	Both genders	2014	84.38
+01 Araba/√Ålava	Both genders	2013	83.36
+01 Araba/√Ålava	Both genders	2012	83.53
+01 Araba/√Ålava	Both genders	2011	83.04
+01 Araba/√Ålava	Both genders	2010	83.19
+01 Araba/√Ålava	Both genders	2009	82.35
+01 Araba/√Ålava	Both genders	2008	82.55
+01 Araba/√Ålava	Both genders	2007	81.92
+01 Araba/√Ålava	Both genders	2006	82.20
+01 Araba/√Ålava	Both genders	2005	80.85
+01 Araba/√Ålava	Both genders	2004	81.78
+01 Araba/√Ålava	Both genders	2003	81.22
+01 Araba/√Ålava	Both genders	2002	81.44
+01 Araba/√Ålava	Both genders	2001	80.60
+01 Araba/√Ålava	Both genders	2000	80.15
+01 Araba/√Ålava	Both genders	1999	79.87
+01 Araba/√Ålava	Both genders	1998	79.88
+01 Araba/√Ålava	Both genders	1997	79.88
+01 Araba/√Ålava	Both genders	1996	79.22
+01 Araba/√Ålava	Both genders	1995	79.00
+01 Araba/√Ålava	Both genders	1994	79.23
+01 Araba/√Ålava	Both genders	1993	78.99
+01 Araba/√Ålava	Both genders	1992	78.99
+01 Araba/√Ålava	Both genders	1991	77.83
+01 Araba/√Ålava	Both genders	1990	77.51
+01 Araba/√Ålava	Both genders	1989	77.94
+01 Araba/√Ålava	Both genders	1988	77.33
+01 Araba/√Ålava	Both genders	1987	77.78
+01 Araba/√Ålava	Both genders	1986	77.31
+01 Araba/√Ålava	Both genders	1985	77.57
+01 Araba/√Ålava	Both genders	1984	77.86
+01 Araba/√Ålava	Both genders	1983	76.95
+01 Araba/√Ålava	Both genders	1982	77.66
+01 Araba/√Ålava	Both genders	1981	76.67
+01 Araba/√Ålava	Both genders	1980	75.44
+01 Araba/√Ålava	Both genders	1979	74.49
+01 Araba/√Ålava	Both genders	1978	73.43
+01 Araba/√Ålava	Both genders	1977	74.06
+01 Araba/√Ålava	Both genders	1976	73.12
+01 Araba/√Ålava	Both genders	1975	72.99
+01 Araba/√Ålava	Males	2025	82.14
+01 Araba/√Ålava	Males	2024	82.43
+01 Araba/√Ålava	Males	2023	82.37
+01 Araba/√Ålava	Males	2022	81.70
+01 Araba/√Ålava	Males	2021	81.69
+01 Araba/√Ålava	Males	2020	80.73
+01 Araba/√Ålava	Males	2019	81.80
+01 Araba/√Ålava	Males	2018	81.58
+01 Araba/√Ålava	Males	2017	81.16
+01 Araba/√Ålava	Males	2016	81.18
+01 Araba/√Ålava	Males	2015	80.80
+01 Araba/√Ålava	Males	2014	81.76
+01 Araba/√Ålava	Males	2013	80.21
+01 Araba/√Ålava	Males	2012	80.71
+01 Araba/√Ålava	Males	2011	79.95
+01 Araba/√Ålava	Males	2010	80.30
+01 Araba/√Ålava	Males	2009	79.46
+01 Araba/√Ålava	Males	2008	79.52
+01 Araba/√Ålava	Males	2007	78.83
+01 Araba/√Ålava	Males	2006	78.82
+01 Araba/√Ålava	Males	2005	77.13
+01 Araba/√Ålava	Males	2004	78.57
+01 Araba/√Ålava	Males	2003	78.11
+01 Araba/√Ålava	Males	2002	78.44
+01 Araba/√Ålava	Males	2001	77.01
+01 Araba/√Ålava	Males	2000	76.64
+01 Araba/√Ålava	Males	1999	76.36
+01 Araba/√Ålava	Males	1998	76.56
+01 Araba/√Ålava	Males	1997	76.29
+01 Araba/√Ålava	Males	1996	75.74
+01 Araba/√Ålava	Males	1995	75.12
+01 Araba/√Ålava	Males	1994	75.35
+01 Araba/√Ålava	Males	1993	75.09
+01 Araba/√Ålava	Males	1992	75.18
+01 Araba/√Ålava	Males	1991	74.09
+01 Araba/√Ålava	Males	1990	74.28
+01 Araba/√Ålava	Males	1989	74.41
+01 Araba/√Ålava	Males	1988	74.25
+01 Araba/√Ålava	Males	1987	74.55
+01 Araba/√Ålava	Males	1986	74.09
+01 Araba/√Ålava	Males	1985	74.99
+01 Araba/√Ålava	Males	1984	74.98
+01 Araba/√Ålava	Males	1983	74.43
+01 Araba/√Ålava	Males	1982	75.10
+01 Araba/√Ålava	Males	1981	74.13
+01 Araba/√Ålava	Males	1980	72.31
+01 Araba/√Ålava	Males	1979	71.50
+01 Araba/√Ålava	Males	1978	70.10
+01 Araba/√Ålava	Males	1977	70.55
+01 Araba/√Ålava	Males	1976	69.28
+01 Araba/√Ålava	Males	1975	69.04
+01 Araba/√Ålava	Females	2025	87.09
+01 Araba/√Ålava	Females	2024	87.54
+01 Araba/√Ålava	Females	2023	87.67
+01 Araba/√Ålava	Females	2022	86.47
+01 Araba/√Ålava	Females	2021	86.87
+01 Araba/√Ålava	Females	2020	86.50
+01 Araba/√Ålava	Females	2019	87.71
+01 Araba/√Ålava	Females	2018	87.02
+01 Araba/√Ålava	Females	2017	86.60
+01 Araba/√Ålava	Females	2016	87.18
+01 Araba/√Ålava	Females	2015	86.16
+01 Araba/√Ålava	Females	2014	86.87
+01 Araba/√Ålava	Females	2013	86.54
+01 Araba/√Ålava	Females	2012	86.34
+01 Araba/√Ålava	Females	2011	86.21
+01 Araba/√Ålava	Females	2010	86.13
+01 Araba/√Ålava	Females	2009	85.27
+01 Araba/√Ålava	Females	2008	85.62
+01 Araba/√Ålava	Females	2007	85.07
+01 Araba/√Ålava	Females	2006	85.67
+01 Araba/√Ålava	Females	2005	84.83
+01 Araba/√Ålava	Females	2004	85.09
+01 Araba/√Ålava	Females	2003	84.42
+01 Araba/√Ålava	Females	2002	84.38
+01 Araba/√Ålava	Females	2001	84.33
+01 Araba/√Ålava	Females	2000	83.79
+01 Araba/√Ålava	Females	1999	83.46
+01 Araba/√Ålava	Females	1998	83.25
+01 Araba/√Ålava	Females	1997	83.57
+01 Araba/√Ålava	Females	1996	82.82
+01 Araba/√Ålava	Females	1995	83.11
+01 Araba/√Ålava	Females	1994	83.23
+01 Araba/√Ålava	Females	1993	83.05
+01 Araba/√Ålava	Females	1992	82.92
+01 Araba/√Ålava	Females	1991	81.79
+01 Araba/√Ålava	Females	1990	80.86
+01 Araba/√Ålava	Females	1989	81.62
+01 Araba/√Ålava	Females	1988	80.51
+01 Araba/√Ålava	Females	1987	81.04
+01 Araba/√Ålava	Females	1986	80.60
+01 Araba/√Ålava	Females	1985	80.10
+01 Araba/√Ålava	Females	1984	80.72
+01 Araba/√Ålava	Females	1983	79.42
+01 Araba/√Ålava	Females	1982	80.12
+01 Araba/√Ålava	Females	1981	79.14
+01 Araba/√Ålava	Females	1980	78.63
+01 Araba/√Ålava	Females	1979	77.55
+01 Araba/√Ålava	Females	1978	76.94
+01 Araba/√Ålava	Females	1977	77.81
+01 Araba/√Ålava	Females	1976	77.23
+01 Araba/√Ålava	Females	1975	77.21
+33 Asturias	Both genders	2025	83.38
 33 Asturias	Both genders	2024	83.32
 33 Asturias	Both genders	2023	83.11
 33 Asturias	Both genders	2022	82.46
@@ -649,6 +662,7 @@ Provinces	Sex	Period	Total
 33 Asturias	Both genders	1977	73.35
 33 Asturias	Both genders	1976	73.37
 33 Asturias	Both genders	1975	73.15
+33 Asturias	Males	2025	80.63
 33 Asturias	Males	2024	80.35
 33 Asturias	Males	2023	80.30
 33 Asturias	Males	2022	79.65
@@ -699,6 +713,7 @@ Provinces	Sex	Period	Total
 33 Asturias	Males	1977	69.99
 33 Asturias	Males	1976	69.90
 33 Asturias	Males	1975	69.67
+33 Asturias	Females	2025	85.97
 33 Asturias	Females	2024	86.14
 33 Asturias	Females	2023	85.74
 33 Asturias	Females	2022	85.14
@@ -749,156 +764,160 @@ Provinces	Sex	Period	Total
 33 Asturias	Females	1977	76.64
 33 Asturias	Females	1976	76.72
 33 Asturias	Females	1975	76.52
-05 ¡vila	Both genders	2024	84.45
-05 ¡vila	Both genders	2023	84.41
-05 ¡vila	Both genders	2022	83.41
-05 ¡vila	Both genders	2021	83.57
-05 ¡vila	Both genders	2020	82.24
-05 ¡vila	Both genders	2019	83.95
-05 ¡vila	Both genders	2018	83.44
-05 ¡vila	Both genders	2017	83.32
-05 ¡vila	Both genders	2016	83.28
-05 ¡vila	Both genders	2015	82.57
-05 ¡vila	Both genders	2014	83.15
-05 ¡vila	Both genders	2013	82.88
-05 ¡vila	Both genders	2012	83.31
-05 ¡vila	Both genders	2011	82.72
-05 ¡vila	Both genders	2010	82.23
-05 ¡vila	Both genders	2009	82.96
-05 ¡vila	Both genders	2008	82.07
-05 ¡vila	Both genders	2007	81.07
-05 ¡vila	Both genders	2006	81.34
-05 ¡vila	Both genders	2005	81.00
-05 ¡vila	Both genders	2004	81.37
-05 ¡vila	Both genders	2003	81.11
-05 ¡vila	Both genders	2002	80.12
-05 ¡vila	Both genders	2001	80.76
-05 ¡vila	Both genders	2000	80.51
-05 ¡vila	Both genders	1999	80.09
-05 ¡vila	Both genders	1998	79.72
-05 ¡vila	Both genders	1997	80.38
-05 ¡vila	Both genders	1996	79.45
-05 ¡vila	Both genders	1995	79.76
-05 ¡vila	Both genders	1994	79.37
-05 ¡vila	Both genders	1993	79.45
-05 ¡vila	Both genders	1992	79.21
-05 ¡vila	Both genders	1991	78.97
-05 ¡vila	Both genders	1990	78.33
-05 ¡vila	Both genders	1989	78.36
-05 ¡vila	Both genders	1988	78.61
-05 ¡vila	Both genders	1987	78.48
-05 ¡vila	Both genders	1986	78.60
-05 ¡vila	Both genders	1985	78.65
-05 ¡vila	Both genders	1984	78.49
-05 ¡vila	Both genders	1983	78.84
-05 ¡vila	Both genders	1982	78.29
-05 ¡vila	Both genders	1981	77.71
-05 ¡vila	Both genders	1980	78.25
-05 ¡vila	Both genders	1979	76.79
-05 ¡vila	Both genders	1978	76.62
-05 ¡vila	Both genders	1977	75.57
-05 ¡vila	Both genders	1976	75.11
-05 ¡vila	Both genders	1975	73.58
-05 ¡vila	Males	2024	81.99
-05 ¡vila	Males	2023	82.44
-05 ¡vila	Males	2022	81.43
-05 ¡vila	Males	2021	80.73
-05 ¡vila	Males	2020	79.82
-05 ¡vila	Males	2019	81.15
-05 ¡vila	Males	2018	81.08
-05 ¡vila	Males	2017	81.30
-05 ¡vila	Males	2016	81.26
-05 ¡vila	Males	2015	79.77
-05 ¡vila	Males	2014	80.61
-05 ¡vila	Males	2013	80.01
-05 ¡vila	Males	2012	80.73
-05 ¡vila	Males	2011	80.66
-05 ¡vila	Males	2010	79.19
-05 ¡vila	Males	2009	80.38
-05 ¡vila	Males	2008	79.76
-05 ¡vila	Males	2007	78.54
-05 ¡vila	Males	2006	78.16
-05 ¡vila	Males	2005	78.15
-05 ¡vila	Males	2004	78.54
-05 ¡vila	Males	2003	78.18
-05 ¡vila	Males	2002	76.83
-05 ¡vila	Males	2001	77.63
-05 ¡vila	Males	2000	77.36
-05 ¡vila	Males	1999	76.82
-05 ¡vila	Males	1998	76.31
-05 ¡vila	Males	1997	77.48
-05 ¡vila	Males	1996	76.43
-05 ¡vila	Males	1995	76.38
-05 ¡vila	Males	1994	76.32
-05 ¡vila	Males	1993	76.30
-05 ¡vila	Males	1992	77.01
-05 ¡vila	Males	1991	76.03
-05 ¡vila	Males	1990	75.95
-05 ¡vila	Males	1989	76.48
-05 ¡vila	Males	1988	76.38
-05 ¡vila	Males	1987	75.72
-05 ¡vila	Males	1986	76.42
-05 ¡vila	Males	1985	76.58
-05 ¡vila	Males	1984	76.28
-05 ¡vila	Males	1983	77.00
-05 ¡vila	Males	1982	75.75
-05 ¡vila	Males	1981	75.76
-05 ¡vila	Males	1980	75.64
-05 ¡vila	Males	1979	74.64
-05 ¡vila	Males	1978	75.02
-05 ¡vila	Males	1977	74.09
-05 ¡vila	Males	1976	72.88
-05 ¡vila	Males	1975	71.60
-05 ¡vila	Females	2024	87.12
-05 ¡vila	Females	2023	86.46
-05 ¡vila	Females	2022	85.53
-05 ¡vila	Females	2021	86.77
-05 ¡vila	Females	2020	84.94
-05 ¡vila	Females	2019	87.05
-05 ¡vila	Females	2018	85.97
-05 ¡vila	Females	2017	85.49
-05 ¡vila	Females	2016	85.45
-05 ¡vila	Females	2015	85.66
-05 ¡vila	Females	2014	85.95
-05 ¡vila	Females	2013	86.07
-05 ¡vila	Females	2012	86.12
-05 ¡vila	Females	2011	84.91
-05 ¡vila	Females	2010	85.59
-05 ¡vila	Females	2009	85.75
-05 ¡vila	Females	2008	84.50
-05 ¡vila	Females	2007	83.80
-05 ¡vila	Females	2006	84.83
-05 ¡vila	Females	2005	84.11
-05 ¡vila	Females	2004	84.44
-05 ¡vila	Females	2003	84.32
-05 ¡vila	Females	2002	83.75
-05 ¡vila	Females	2001	84.18
-05 ¡vila	Females	2000	83.95
-05 ¡vila	Females	1999	83.65
-05 ¡vila	Females	1998	83.53
-05 ¡vila	Females	1997	83.53
-05 ¡vila	Females	1996	82.68
-05 ¡vila	Females	1995	83.41
-05 ¡vila	Females	1994	82.70
-05 ¡vila	Females	1993	82.87
-05 ¡vila	Females	1992	81.49
-05 ¡vila	Females	1991	82.06
-05 ¡vila	Females	1990	80.81
-05 ¡vila	Females	1989	80.32
-05 ¡vila	Females	1988	80.94
-05 ¡vila	Females	1987	81.42
-05 ¡vila	Females	1986	80.88
-05 ¡vila	Females	1985	80.77
-05 ¡vila	Females	1984	80.74
-05 ¡vila	Females	1983	80.62
-05 ¡vila	Females	1982	80.92
-05 ¡vila	Females	1981	79.63
-05 ¡vila	Females	1980	80.87
-05 ¡vila	Females	1979	78.99
-05 ¡vila	Females	1978	78.22
-05 ¡vila	Females	1977	77.06
-05 ¡vila	Females	1976	77.43
-05 ¡vila	Females	1975	75.61
+05 √Åvila	Both genders	2025	83.79
+05 √Åvila	Both genders	2024	84.45
+05 √Åvila	Both genders	2023	84.41
+05 √Åvila	Both genders	2022	83.41
+05 √Åvila	Both genders	2021	83.57
+05 √Åvila	Both genders	2020	82.24
+05 √Åvila	Both genders	2019	83.95
+05 √Åvila	Both genders	2018	83.44
+05 √Åvila	Both genders	2017	83.32
+05 √Åvila	Both genders	2016	83.28
+05 √Åvila	Both genders	2015	82.57
+05 √Åvila	Both genders	2014	83.15
+05 √Åvila	Both genders	2013	82.88
+05 √Åvila	Both genders	2012	83.31
+05 √Åvila	Both genders	2011	82.72
+05 √Åvila	Both genders	2010	82.23
+05 √Åvila	Both genders	2009	82.96
+05 √Åvila	Both genders	2008	82.07
+05 √Åvila	Both genders	2007	81.07
+05 √Åvila	Both genders	2006	81.34
+05 √Åvila	Both genders	2005	81.00
+05 √Åvila	Both genders	2004	81.37
+05 √Åvila	Both genders	2003	81.11
+05 √Åvila	Both genders	2002	80.12
+05 √Åvila	Both genders	2001	80.76
+05 √Åvila	Both genders	2000	80.51
+05 √Åvila	Both genders	1999	80.09
+05 √Åvila	Both genders	1998	79.72
+05 √Åvila	Both genders	1997	80.38
+05 √Åvila	Both genders	1996	79.45
+05 √Åvila	Both genders	1995	79.76
+05 √Åvila	Both genders	1994	79.37
+05 √Åvila	Both genders	1993	79.45
+05 √Åvila	Both genders	1992	79.21
+05 √Åvila	Both genders	1991	78.97
+05 √Åvila	Both genders	1990	78.33
+05 √Åvila	Both genders	1989	78.36
+05 √Åvila	Both genders	1988	78.61
+05 √Åvila	Both genders	1987	78.48
+05 √Åvila	Both genders	1986	78.60
+05 √Åvila	Both genders	1985	78.65
+05 √Åvila	Both genders	1984	78.49
+05 √Åvila	Both genders	1983	78.84
+05 √Åvila	Both genders	1982	78.29
+05 √Åvila	Both genders	1981	77.71
+05 √Åvila	Both genders	1980	78.25
+05 √Åvila	Both genders	1979	76.79
+05 √Åvila	Both genders	1978	76.62
+05 √Åvila	Both genders	1977	75.57
+05 √Åvila	Both genders	1976	75.11
+05 √Åvila	Both genders	1975	73.58
+05 √Åvila	Males	2025	80.96
+05 √Åvila	Males	2024	81.99
+05 √Åvila	Males	2023	82.44
+05 √Åvila	Males	2022	81.43
+05 √Åvila	Males	2021	80.73
+05 √Åvila	Males	2020	79.82
+05 √Åvila	Males	2019	81.15
+05 √Åvila	Males	2018	81.08
+05 √Åvila	Males	2017	81.30
+05 √Åvila	Males	2016	81.26
+05 √Åvila	Males	2015	79.77
+05 √Åvila	Males	2014	80.61
+05 √Åvila	Males	2013	80.01
+05 √Åvila	Males	2012	80.73
+05 √Åvila	Males	2011	80.66
+05 √Åvila	Males	2010	79.19
+05 √Åvila	Males	2009	80.38
+05 √Åvila	Males	2008	79.76
+05 √Åvila	Males	2007	78.54
+05 √Åvila	Males	2006	78.16
+05 √Åvila	Males	2005	78.15
+05 √Åvila	Males	2004	78.54
+05 √Åvila	Males	2003	78.18
+05 √Åvila	Males	2002	76.83
+05 √Åvila	Males	2001	77.63
+05 √Åvila	Males	2000	77.36
+05 √Åvila	Males	1999	76.82
+05 √Åvila	Males	1998	76.31
+05 √Åvila	Males	1997	77.48
+05 √Åvila	Males	1996	76.43
+05 √Åvila	Males	1995	76.38
+05 √Åvila	Males	1994	76.32
+05 √Åvila	Males	1993	76.30
+05 √Åvila	Males	1992	77.01
+05 √Åvila	Males	1991	76.03
+05 √Åvila	Males	1990	75.95
+05 √Åvila	Males	1989	76.48
+05 √Åvila	Males	1988	76.38
+05 √Åvila	Males	1987	75.72
+05 √Åvila	Males	1986	76.42
+05 √Åvila	Males	1985	76.58
+05 √Åvila	Males	1984	76.28
+05 √Åvila	Males	1983	77.00
+05 √Åvila	Males	1982	75.75
+05 √Åvila	Males	1981	75.76
+05 √Åvila	Males	1980	75.64
+05 √Åvila	Males	1979	74.64
+05 √Åvila	Males	1978	75.02
+05 √Åvila	Males	1977	74.09
+05 √Åvila	Males	1976	72.88
+05 √Åvila	Males	1975	71.60
+05 √Åvila	Females	2025	86.99
+05 √Åvila	Females	2024	87.12
+05 √Åvila	Females	2023	86.46
+05 √Åvila	Females	2022	85.53
+05 √Åvila	Females	2021	86.77
+05 √Åvila	Females	2020	84.94
+05 √Åvila	Females	2019	87.05
+05 √Åvila	Females	2018	85.97
+05 √Åvila	Females	2017	85.49
+05 √Åvila	Females	2016	85.45
+05 √Åvila	Females	2015	85.66
+05 √Åvila	Females	2014	85.95
+05 √Åvila	Females	2013	86.07
+05 √Åvila	Females	2012	86.12
+05 √Åvila	Females	2011	84.91
+05 √Åvila	Females	2010	85.59
+05 √Åvila	Females	2009	85.75
+05 √Åvila	Females	2008	84.50
+05 √Åvila	Females	2007	83.80
+05 √Åvila	Females	2006	84.83
+05 √Åvila	Females	2005	84.11
+05 √Åvila	Females	2004	84.44
+05 √Åvila	Females	2003	84.32
+05 √Åvila	Females	2002	83.75
+05 √Åvila	Females	2001	84.18
+05 √Åvila	Females	2000	83.95
+05 √Åvila	Females	1999	83.65
+05 √Åvila	Females	1998	83.53
+05 √Åvila	Females	1997	83.53
+05 √Åvila	Females	1996	82.68
+05 √Åvila	Females	1995	83.41
+05 √Åvila	Females	1994	82.70
+05 √Åvila	Females	1993	82.87
+05 √Åvila	Females	1992	81.49
+05 √Åvila	Females	1991	82.06
+05 √Åvila	Females	1990	80.81
+05 √Åvila	Females	1989	80.32
+05 √Åvila	Females	1988	80.94
+05 √Åvila	Females	1987	81.42
+05 √Åvila	Females	1986	80.88
+05 √Åvila	Females	1985	80.77
+05 √Åvila	Females	1984	80.74
+05 √Åvila	Females	1983	80.62
+05 √Åvila	Females	1982	80.92
+05 √Åvila	Females	1981	79.63
+05 √Åvila	Females	1980	80.87
+05 √Åvila	Females	1979	78.99
+05 √Åvila	Females	1978	78.22
+05 √Åvila	Females	1977	77.06
+05 √Åvila	Females	1976	77.43
+05 √Åvila	Females	1975	75.61
+06 Badajoz	Both genders	2025	83.10
 06 Badajoz	Both genders	2024	82.83
 06 Badajoz	Both genders	2023	82.90
 06 Badajoz	Both genders	2022	82.29
@@ -949,6 +968,7 @@ Provinces	Sex	Period	Total
 06 Badajoz	Both genders	1977	73.39
 06 Badajoz	Both genders	1976	73.19
 06 Badajoz	Both genders	1975	73.02
+06 Badajoz	Males	2025	80.58
 06 Badajoz	Males	2024	80.06
 06 Badajoz	Males	2023	80.34
 06 Badajoz	Males	2022	79.55
@@ -999,6 +1019,7 @@ Provinces	Sex	Period	Total
 06 Badajoz	Males	1977	70.07
 06 Badajoz	Males	1976	70.25
 06 Badajoz	Males	1975	70.04
+06 Badajoz	Females	2025	85.63
 06 Badajoz	Females	2024	85.66
 06 Badajoz	Females	2023	85.50
 06 Badajoz	Females	2022	85.12
@@ -1049,6 +1070,7 @@ Provinces	Sex	Period	Total
 06 Badajoz	Females	1977	76.77
 06 Badajoz	Females	1976	76.10
 06 Badajoz	Females	1975	75.99
+07 Balears, Illes	Both genders	2025	83.64
 07 Balears, Illes	Both genders	2024	83.46
 07 Balears, Illes	Both genders	2023	83.71
 07 Balears, Illes	Both genders	2022	82.90
@@ -1099,6 +1121,7 @@ Provinces	Sex	Period	Total
 07 Balears, Illes	Both genders	1977	74.11
 07 Balears, Illes	Both genders	1976	73.67
 07 Balears, Illes	Both genders	1975	73.63
+07 Balears, Illes	Males	2025	81.24
 07 Balears, Illes	Males	2024	81.06
 07 Balears, Illes	Males	2023	81.33
 07 Balears, Illes	Males	2022	80.19
@@ -1149,6 +1172,7 @@ Provinces	Sex	Period	Total
 07 Balears, Illes	Males	1977	71.26
 07 Balears, Illes	Males	1976	70.81
 07 Balears, Illes	Males	1975	71.04
+07 Balears, Illes	Females	2025	85.98
 07 Balears, Illes	Females	2024	85.81
 07 Balears, Illes	Females	2023	86.04
 07 Balears, Illes	Females	2022	85.64
@@ -1199,6 +1223,7 @@ Provinces	Sex	Period	Total
 07 Balears, Illes	Females	1977	76.94
 07 Balears, Illes	Females	1976	76.51
 07 Balears, Illes	Females	1975	76.17
+08 Barcelona	Both genders	2025	84.46
 08 Barcelona	Both genders	2024	84.45
 08 Barcelona	Both genders	2023	84.15
 08 Barcelona	Both genders	2022	83.69
@@ -1249,6 +1274,7 @@ Provinces	Sex	Period	Total
 08 Barcelona	Both genders	1977	75.15
 08 Barcelona	Both genders	1976	74.42
 08 Barcelona	Both genders	1975	73.74
+08 Barcelona	Males	2025	81.82
 08 Barcelona	Males	2024	81.84
 08 Barcelona	Males	2023	81.46
 08 Barcelona	Males	2022	80.95
@@ -1299,6 +1325,7 @@ Provinces	Sex	Period	Total
 08 Barcelona	Males	1977	72.26
 08 Barcelona	Males	1976	71.51
 08 Barcelona	Males	1975	70.81
+08 Barcelona	Females	2025	86.91
 08 Barcelona	Females	2024	86.84
 08 Barcelona	Females	2023	86.65
 08 Barcelona	Females	2022	86.24
@@ -1349,6 +1376,7 @@ Provinces	Sex	Period	Total
 08 Barcelona	Females	1977	77.78
 08 Barcelona	Females	1976	77.07
 08 Barcelona	Females	1975	76.44
+48 Bizkaia	Both genders	2025	84.28
 48 Bizkaia	Both genders	2024	84.64
 48 Bizkaia	Both genders	2023	84.42
 48 Bizkaia	Both genders	2022	83.39
@@ -1399,6 +1427,7 @@ Provinces	Sex	Period	Total
 48 Bizkaia	Both genders	1977	73.22
 48 Bizkaia	Both genders	1976	73.11
 48 Bizkaia	Both genders	1975	72.50
+48 Bizkaia	Males	2025	81.73
 48 Bizkaia	Males	2024	81.95
 48 Bizkaia	Males	2023	81.67
 48 Bizkaia	Males	2022	80.66
@@ -1449,6 +1478,7 @@ Provinces	Sex	Period	Total
 48 Bizkaia	Males	1977	69.59
 48 Bizkaia	Males	1976	69.47
 48 Bizkaia	Males	1975	69.02
+48 Bizkaia	Females	2025	86.62
 48 Bizkaia	Females	2024	87.11
 48 Bizkaia	Females	2023	86.95
 48 Bizkaia	Females	2022	85.92
@@ -1499,6 +1529,7 @@ Provinces	Sex	Period	Total
 48 Bizkaia	Females	1977	76.90
 48 Bizkaia	Females	1976	76.79
 48 Bizkaia	Females	1975	76.00
+09 Burgos	Both genders	2025	84.25
 09 Burgos	Both genders	2024	84.56
 09 Burgos	Both genders	2023	84.23
 09 Burgos	Both genders	2022	83.87
@@ -1549,6 +1580,7 @@ Provinces	Sex	Period	Total
 09 Burgos	Both genders	1977	74.18
 09 Burgos	Both genders	1976	73.71
 09 Burgos	Both genders	1975	73.43
+09 Burgos	Males	2025	81.35
 09 Burgos	Males	2024	81.94
 09 Burgos	Males	2023	81.72
 09 Burgos	Males	2022	81.05
@@ -1599,6 +1631,7 @@ Provinces	Sex	Period	Total
 09 Burgos	Males	1977	71.14
 09 Burgos	Males	1976	70.87
 09 Burgos	Males	1975	70.69
+09 Burgos	Females	2025	87.34
 09 Burgos	Females	2024	87.30
 09 Burgos	Females	2023	86.86
 09 Burgos	Females	2022	86.89
@@ -1649,306 +1682,313 @@ Provinces	Sex	Period	Total
 09 Burgos	Females	1977	77.36
 09 Burgos	Females	1976	76.67
 09 Burgos	Females	1975	76.26
-10 C·ceres	Both genders	2024	83.62
-10 C·ceres	Both genders	2023	83.28
-10 C·ceres	Both genders	2022	82.53
-10 C·ceres	Both genders	2021	82.62
-10 C·ceres	Both genders	2020	81.72
-10 C·ceres	Both genders	2019	83.47
-10 C·ceres	Both genders	2018	82.88
-10 C·ceres	Both genders	2017	82.47
-10 C·ceres	Both genders	2016	82.82
-10 C·ceres	Both genders	2015	82.54
-10 C·ceres	Both genders	2014	83.21
-10 C·ceres	Both genders	2013	82.34
-10 C·ceres	Both genders	2012	82.01
-10 C·ceres	Both genders	2011	82.19
-10 C·ceres	Both genders	2010	81.99
-10 C·ceres	Both genders	2009	81.86
-10 C·ceres	Both genders	2008	81.69
-10 C·ceres	Both genders	2007	80.73
-10 C·ceres	Both genders	2006	81.20
-10 C·ceres	Both genders	2005	80.17
-10 C·ceres	Both genders	2004	80.19
-10 C·ceres	Both genders	2003	79.43
-10 C·ceres	Both genders	2002	80.13
-10 C·ceres	Both genders	2001	79.67
-10 C·ceres	Both genders	2000	79.49
-10 C·ceres	Both genders	1999	79.16
-10 C·ceres	Both genders	1998	78.89
-10 C·ceres	Both genders	1997	78.91
-10 C·ceres	Both genders	1996	78.70
-10 C·ceres	Both genders	1995	78.56
-10 C·ceres	Both genders	1994	78.59
-10 C·ceres	Both genders	1993	78.24
-10 C·ceres	Both genders	1992	77.95
-10 C·ceres	Both genders	1991	77.64
-10 C·ceres	Both genders	1990	77.11
-10 C·ceres	Both genders	1989	77.14
-10 C·ceres	Both genders	1988	76.94
-10 C·ceres	Both genders	1987	76.85
-10 C·ceres	Both genders	1986	76.18
-10 C·ceres	Both genders	1985	76.22
-10 C·ceres	Both genders	1984	75.85
-10 C·ceres	Both genders	1983	75.42
-10 C·ceres	Both genders	1982	76.27
-10 C·ceres	Both genders	1981	75.40
-10 C·ceres	Both genders	1980	74.62
-10 C·ceres	Both genders	1979	74.56
-10 C·ceres	Both genders	1978	74.46
-10 C·ceres	Both genders	1977	74.15
-10 C·ceres	Both genders	1976	73.70
-10 C·ceres	Both genders	1975	73.24
-10 C·ceres	Males	2024	80.87
-10 C·ceres	Males	2023	80.80
-10 C·ceres	Males	2022	80.11
-10 C·ceres	Males	2021	79.81
-10 C·ceres	Males	2020	79.15
-10 C·ceres	Males	2019	80.65
-10 C·ceres	Males	2018	79.97
-10 C·ceres	Males	2017	79.68
-10 C·ceres	Males	2016	79.97
-10 C·ceres	Males	2015	79.66
-10 C·ceres	Males	2014	80.48
-10 C·ceres	Males	2013	79.54
-10 C·ceres	Males	2012	78.97
-10 C·ceres	Males	2011	79.34
-10 C·ceres	Males	2010	78.90
-10 C·ceres	Males	2009	78.93
-10 C·ceres	Males	2008	78.50
-10 C·ceres	Males	2007	77.85
-10 C·ceres	Males	2006	77.83
-10 C·ceres	Males	2005	76.91
-10 C·ceres	Males	2004	76.63
-10 C·ceres	Males	2003	76.26
-10 C·ceres	Males	2002	76.74
-10 C·ceres	Males	2001	76.56
-10 C·ceres	Males	2000	76.58
-10 C·ceres	Males	1999	75.90
-10 C·ceres	Males	1998	75.51
-10 C·ceres	Males	1997	75.51
-10 C·ceres	Males	1996	75.49
-10 C·ceres	Males	1995	75.14
-10 C·ceres	Males	1994	75.43
-10 C·ceres	Males	1993	75.03
-10 C·ceres	Males	1992	74.82
-10 C·ceres	Males	1991	74.70
-10 C·ceres	Males	1990	74.09
-10 C·ceres	Males	1989	73.92
-10 C·ceres	Males	1988	74.17
-10 C·ceres	Males	1987	73.79
-10 C·ceres	Males	1986	73.21
-10 C·ceres	Males	1985	73.21
-10 C·ceres	Males	1984	72.95
-10 C·ceres	Males	1983	72.40
-10 C·ceres	Males	1982	73.31
-10 C·ceres	Males	1981	72.61
-10 C·ceres	Males	1980	71.54
-10 C·ceres	Males	1979	71.80
-10 C·ceres	Males	1978	71.62
-10 C·ceres	Males	1977	71.45
-10 C·ceres	Males	1976	71.00
-10 C·ceres	Males	1975	70.50
-10 C·ceres	Females	2024	86.49
-10 C·ceres	Females	2023	85.83
-10 C·ceres	Females	2022	85.05
-10 C·ceres	Females	2021	85.60
-10 C·ceres	Females	2020	84.45
-10 C·ceres	Females	2019	86.40
-10 C·ceres	Females	2018	85.91
-10 C·ceres	Females	2017	85.38
-10 C·ceres	Females	2016	85.78
-10 C·ceres	Females	2015	85.58
-10 C·ceres	Females	2014	86.01
-10 C·ceres	Females	2013	85.30
-10 C·ceres	Females	2012	85.26
-10 C·ceres	Females	2011	85.16
-10 C·ceres	Females	2010	85.25
-10 C·ceres	Females	2009	84.88
-10 C·ceres	Females	2008	85.00
-10 C·ceres	Females	2007	83.73
-10 C·ceres	Females	2006	84.70
-10 C·ceres	Females	2005	83.60
-10 C·ceres	Females	2004	83.93
-10 C·ceres	Females	2003	82.76
-10 C·ceres	Females	2002	83.66
-10 C·ceres	Females	2001	82.92
-10 C·ceres	Females	2000	82.43
-10 C·ceres	Females	1999	82.54
-10 C·ceres	Females	1998	82.40
-10 C·ceres	Females	1997	82.43
-10 C·ceres	Females	1996	81.96
-10 C·ceres	Females	1995	82.07
-10 C·ceres	Females	1994	81.80
-10 C·ceres	Females	1993	81.46
-10 C·ceres	Females	1992	81.09
-10 C·ceres	Females	1991	80.60
-10 C·ceres	Females	1990	80.17
-10 C·ceres	Females	1989	80.38
-10 C·ceres	Females	1988	79.64
-10 C·ceres	Females	1987	79.88
-10 C·ceres	Females	1986	79.12
-10 C·ceres	Females	1985	79.21
-10 C·ceres	Females	1984	78.71
-10 C·ceres	Females	1983	78.44
-10 C·ceres	Females	1982	79.19
-10 C·ceres	Females	1981	78.15
-10 C·ceres	Females	1980	77.71
-10 C·ceres	Females	1979	77.30
-10 C·ceres	Females	1978	77.24
-10 C·ceres	Females	1977	76.79
-10 C·ceres	Females	1976	76.35
-10 C·ceres	Females	1975	75.93
-11 C·diz	Both genders	2024	82.55
-11 C·diz	Both genders	2023	82.01
-11 C·diz	Both genders	2022	81.44
-11 C·diz	Both genders	2021	80.75
-11 C·diz	Both genders	2020	81.08
-11 C·diz	Both genders	2019	81.71
-11 C·diz	Both genders	2018	81.01
-11 C·diz	Both genders	2017	81.27
-11 C·diz	Both genders	2016	81.05
-11 C·diz	Both genders	2015	80.82
-11 C·diz	Both genders	2014	81.17
-11 C·diz	Both genders	2013	80.66
-11 C·diz	Both genders	2012	80.02
-11 C·diz	Both genders	2011	80.26
-11 C·diz	Both genders	2010	80.18
-11 C·diz	Both genders	2009	79.75
-11 C·diz	Both genders	2008	79.57
-11 C·diz	Both genders	2007	79.86
-11 C·diz	Both genders	2006	79.34
-11 C·diz	Both genders	2005	78.09
-11 C·diz	Both genders	2004	78.02
-11 C·diz	Both genders	2003	77.69
-11 C·diz	Both genders	2002	77.88
-11 C·diz	Both genders	2001	77.84
-11 C·diz	Both genders	2000	77.32
-11 C·diz	Both genders	1999	76.93
-11 C·diz	Both genders	1998	76.89
-11 C·diz	Both genders	1997	76.77
-11 C·diz	Both genders	1996	76.19
-11 C·diz	Both genders	1995	75.59
-11 C·diz	Both genders	1994	76.35
-11 C·diz	Both genders	1993	75.77
-11 C·diz	Both genders	1992	75.80
-11 C·diz	Both genders	1991	75.04
-11 C·diz	Both genders	1990	74.37
-11 C·diz	Both genders	1989	75.07
-11 C·diz	Both genders	1988	74.81
-11 C·diz	Both genders	1987	74.66
-11 C·diz	Both genders	1986	74.61
-11 C·diz	Both genders	1985	74.31
-11 C·diz	Both genders	1984	74.13
-11 C·diz	Both genders	1983	74.33
-11 C·diz	Both genders	1982	73.66
-11 C·diz	Both genders	1981	73.78
-11 C·diz	Both genders	1980	73.30
-11 C·diz	Both genders	1979	73.02
-11 C·diz	Both genders	1978	72.38
-11 C·diz	Both genders	1977	71.76
-11 C·diz	Both genders	1976	71.46
-11 C·diz	Both genders	1975	71.49
-11 C·diz	Males	2024	79.89
-11 C·diz	Males	2023	79.24
-11 C·diz	Males	2022	78.75
-11 C·diz	Males	2021	78.05
-11 C·diz	Males	2020	78.25
-11 C·diz	Males	2019	78.98
-11 C·diz	Males	2018	78.29
-11 C·diz	Males	2017	78.74
-11 C·diz	Males	2016	78.33
-11 C·diz	Males	2015	78.24
-11 C·diz	Males	2014	78.44
-11 C·diz	Males	2013	77.88
-11 C·diz	Males	2012	77.19
-11 C·diz	Males	2011	77.39
-11 C·diz	Males	2010	77.24
-11 C·diz	Males	2009	76.80
-11 C·diz	Males	2008	76.54
-11 C·diz	Males	2007	76.97
-11 C·diz	Males	2006	76.42
-11 C·diz	Males	2005	74.69
-11 C·diz	Males	2004	74.54
-11 C·diz	Males	2003	74.37
-11 C·diz	Males	2002	74.64
-11 C·diz	Males	2001	74.47
-11 C·diz	Males	2000	74.03
-11 C·diz	Males	1999	73.43
-11 C·diz	Males	1998	73.47
-11 C·diz	Males	1997	73.47
-11 C·diz	Males	1996	72.34
-11 C·diz	Males	1995	71.98
-11 C·diz	Males	1994	72.93
-11 C·diz	Males	1993	72.13
-11 C·diz	Males	1992	72.11
-11 C·diz	Males	1991	71.20
-11 C·diz	Males	1990	70.83
-11 C·diz	Males	1989	71.59
-11 C·diz	Males	1988	71.43
-11 C·diz	Males	1987	71.16
-11 C·diz	Males	1986	71.03
-11 C·diz	Males	1985	70.46
-11 C·diz	Males	1984	70.79
-11 C·diz	Males	1983	70.81
-11 C·diz	Males	1982	70.24
-11 C·diz	Males	1981	70.20
-11 C·diz	Males	1980	70.17
-11 C·diz	Males	1979	69.49
-11 C·diz	Males	1978	68.91
-11 C·diz	Males	1977	68.13
-11 C·diz	Males	1976	68.17
-11 C·diz	Males	1975	68.09
-11 C·diz	Females	2024	85.18
-11 C·diz	Females	2023	84.77
-11 C·diz	Females	2022	84.16
-11 C·diz	Females	2021	83.48
-11 C·diz	Females	2020	83.97
-11 C·diz	Females	2019	84.45
-11 C·diz	Females	2018	83.74
-11 C·diz	Females	2017	83.78
-11 C·diz	Females	2016	83.79
-11 C·diz	Females	2015	83.43
-11 C·diz	Females	2014	83.90
-11 C·diz	Females	2013	83.45
-11 C·diz	Females	2012	82.90
-11 C·diz	Females	2011	83.16
-11 C·diz	Females	2010	83.18
-11 C·diz	Females	2009	82.74
-11 C·diz	Females	2008	82.63
-11 C·diz	Females	2007	82.72
-11 C·diz	Females	2006	82.23
-11 C·diz	Females	2005	81.61
-11 C·diz	Females	2004	81.62
-11 C·diz	Females	2003	81.11
-11 C·diz	Females	2002	81.18
-11 C·diz	Females	2001	81.26
-11 C·diz	Females	2000	80.66
-11 C·diz	Females	1999	80.56
-11 C·diz	Females	1998	80.40
-11 C·diz	Females	1997	80.12
-11 C·diz	Females	1996	80.24
-11 C·diz	Females	1995	79.34
-11 C·diz	Females	1994	79.81
-11 C·diz	Females	1993	79.50
-11 C·diz	Females	1992	79.58
-11 C·diz	Females	1991	79.05
-11 C·diz	Females	1990	78.02
-11 C·diz	Females	1989	78.59
-11 C·diz	Females	1988	78.21
-11 C·diz	Females	1987	78.21
-11 C·diz	Females	1986	78.25
-11 C·diz	Females	1985	78.26
-11 C·diz	Females	1984	77.44
-11 C·diz	Females	1983	77.83
-11 C·diz	Females	1982	77.09
-11 C·diz	Females	1981	77.38
-11 C·diz	Females	1980	76.34
-11 C·diz	Females	1979	76.52
-11 C·diz	Females	1978	75.86
-11 C·diz	Females	1977	75.46
-11 C·diz	Females	1976	74.73
-11 C·diz	Females	1975	74.87
+10 C√°ceres	Both genders	2025	83.72
+10 C√°ceres	Both genders	2024	83.62
+10 C√°ceres	Both genders	2023	83.28
+10 C√°ceres	Both genders	2022	82.53
+10 C√°ceres	Both genders	2021	82.62
+10 C√°ceres	Both genders	2020	81.72
+10 C√°ceres	Both genders	2019	83.47
+10 C√°ceres	Both genders	2018	82.88
+10 C√°ceres	Both genders	2017	82.47
+10 C√°ceres	Both genders	2016	82.82
+10 C√°ceres	Both genders	2015	82.54
+10 C√°ceres	Both genders	2014	83.21
+10 C√°ceres	Both genders	2013	82.34
+10 C√°ceres	Both genders	2012	82.01
+10 C√°ceres	Both genders	2011	82.19
+10 C√°ceres	Both genders	2010	81.99
+10 C√°ceres	Both genders	2009	81.86
+10 C√°ceres	Both genders	2008	81.69
+10 C√°ceres	Both genders	2007	80.73
+10 C√°ceres	Both genders	2006	81.20
+10 C√°ceres	Both genders	2005	80.17
+10 C√°ceres	Both genders	2004	80.19
+10 C√°ceres	Both genders	2003	79.43
+10 C√°ceres	Both genders	2002	80.13
+10 C√°ceres	Both genders	2001	79.67
+10 C√°ceres	Both genders	2000	79.49
+10 C√°ceres	Both genders	1999	79.16
+10 C√°ceres	Both genders	1998	78.89
+10 C√°ceres	Both genders	1997	78.91
+10 C√°ceres	Both genders	1996	78.70
+10 C√°ceres	Both genders	1995	78.56
+10 C√°ceres	Both genders	1994	78.59
+10 C√°ceres	Both genders	1993	78.24
+10 C√°ceres	Both genders	1992	77.95
+10 C√°ceres	Both genders	1991	77.64
+10 C√°ceres	Both genders	1990	77.11
+10 C√°ceres	Both genders	1989	77.14
+10 C√°ceres	Both genders	1988	76.94
+10 C√°ceres	Both genders	1987	76.85
+10 C√°ceres	Both genders	1986	76.18
+10 C√°ceres	Both genders	1985	76.22
+10 C√°ceres	Both genders	1984	75.85
+10 C√°ceres	Both genders	1983	75.42
+10 C√°ceres	Both genders	1982	76.27
+10 C√°ceres	Both genders	1981	75.40
+10 C√°ceres	Both genders	1980	74.62
+10 C√°ceres	Both genders	1979	74.56
+10 C√°ceres	Both genders	1978	74.46
+10 C√°ceres	Both genders	1977	74.15
+10 C√°ceres	Both genders	1976	73.70
+10 C√°ceres	Both genders	1975	73.24
+10 C√°ceres	Males	2025	81.08
+10 C√°ceres	Males	2024	80.87
+10 C√°ceres	Males	2023	80.80
+10 C√°ceres	Males	2022	80.11
+10 C√°ceres	Males	2021	79.81
+10 C√°ceres	Males	2020	79.15
+10 C√°ceres	Males	2019	80.65
+10 C√°ceres	Males	2018	79.97
+10 C√°ceres	Males	2017	79.68
+10 C√°ceres	Males	2016	79.97
+10 C√°ceres	Males	2015	79.66
+10 C√°ceres	Males	2014	80.48
+10 C√°ceres	Males	2013	79.54
+10 C√°ceres	Males	2012	78.97
+10 C√°ceres	Males	2011	79.34
+10 C√°ceres	Males	2010	78.90
+10 C√°ceres	Males	2009	78.93
+10 C√°ceres	Males	2008	78.50
+10 C√°ceres	Males	2007	77.85
+10 C√°ceres	Males	2006	77.83
+10 C√°ceres	Males	2005	76.91
+10 C√°ceres	Males	2004	76.63
+10 C√°ceres	Males	2003	76.26
+10 C√°ceres	Males	2002	76.74
+10 C√°ceres	Males	2001	76.56
+10 C√°ceres	Males	2000	76.58
+10 C√°ceres	Males	1999	75.90
+10 C√°ceres	Males	1998	75.51
+10 C√°ceres	Males	1997	75.51
+10 C√°ceres	Males	1996	75.49
+10 C√°ceres	Males	1995	75.14
+10 C√°ceres	Males	1994	75.43
+10 C√°ceres	Males	1993	75.03
+10 C√°ceres	Males	1992	74.82
+10 C√°ceres	Males	1991	74.70
+10 C√°ceres	Males	1990	74.09
+10 C√°ceres	Males	1989	73.92
+10 C√°ceres	Males	1988	74.17
+10 C√°ceres	Males	1987	73.79
+10 C√°ceres	Males	1986	73.21
+10 C√°ceres	Males	1985	73.21
+10 C√°ceres	Males	1984	72.95
+10 C√°ceres	Males	1983	72.40
+10 C√°ceres	Males	1982	73.31
+10 C√°ceres	Males	1981	72.61
+10 C√°ceres	Males	1980	71.54
+10 C√°ceres	Males	1979	71.80
+10 C√°ceres	Males	1978	71.62
+10 C√°ceres	Males	1977	71.45
+10 C√°ceres	Males	1976	71.00
+10 C√°ceres	Males	1975	70.50
+10 C√°ceres	Females	2025	86.45
+10 C√°ceres	Females	2024	86.49
+10 C√°ceres	Females	2023	85.83
+10 C√°ceres	Females	2022	85.05
+10 C√°ceres	Females	2021	85.60
+10 C√°ceres	Females	2020	84.45
+10 C√°ceres	Females	2019	86.40
+10 C√°ceres	Females	2018	85.91
+10 C√°ceres	Females	2017	85.38
+10 C√°ceres	Females	2016	85.78
+10 C√°ceres	Females	2015	85.58
+10 C√°ceres	Females	2014	86.01
+10 C√°ceres	Females	2013	85.30
+10 C√°ceres	Females	2012	85.26
+10 C√°ceres	Females	2011	85.16
+10 C√°ceres	Females	2010	85.25
+10 C√°ceres	Females	2009	84.88
+10 C√°ceres	Females	2008	85.00
+10 C√°ceres	Females	2007	83.73
+10 C√°ceres	Females	2006	84.70
+10 C√°ceres	Females	2005	83.60
+10 C√°ceres	Females	2004	83.93
+10 C√°ceres	Females	2003	82.76
+10 C√°ceres	Females	2002	83.66
+10 C√°ceres	Females	2001	82.92
+10 C√°ceres	Females	2000	82.43
+10 C√°ceres	Females	1999	82.54
+10 C√°ceres	Females	1998	82.40
+10 C√°ceres	Females	1997	82.43
+10 C√°ceres	Females	1996	81.96
+10 C√°ceres	Females	1995	82.07
+10 C√°ceres	Females	1994	81.80
+10 C√°ceres	Females	1993	81.46
+10 C√°ceres	Females	1992	81.09
+10 C√°ceres	Females	1991	80.60
+10 C√°ceres	Females	1990	80.17
+10 C√°ceres	Females	1989	80.38
+10 C√°ceres	Females	1988	79.64
+10 C√°ceres	Females	1987	79.88
+10 C√°ceres	Females	1986	79.12
+10 C√°ceres	Females	1985	79.21
+10 C√°ceres	Females	1984	78.71
+10 C√°ceres	Females	1983	78.44
+10 C√°ceres	Females	1982	79.19
+10 C√°ceres	Females	1981	78.15
+10 C√°ceres	Females	1980	77.71
+10 C√°ceres	Females	1979	77.30
+10 C√°ceres	Females	1978	77.24
+10 C√°ceres	Females	1977	76.79
+10 C√°ceres	Females	1976	76.35
+10 C√°ceres	Females	1975	75.93
+11 C√°diz	Both genders	2025	82.21
+11 C√°diz	Both genders	2024	82.55
+11 C√°diz	Both genders	2023	82.01
+11 C√°diz	Both genders	2022	81.44
+11 C√°diz	Both genders	2021	80.75
+11 C√°diz	Both genders	2020	81.08
+11 C√°diz	Both genders	2019	81.71
+11 C√°diz	Both genders	2018	81.01
+11 C√°diz	Both genders	2017	81.27
+11 C√°diz	Both genders	2016	81.05
+11 C√°diz	Both genders	2015	80.82
+11 C√°diz	Both genders	2014	81.17
+11 C√°diz	Both genders	2013	80.66
+11 C√°diz	Both genders	2012	80.02
+11 C√°diz	Both genders	2011	80.26
+11 C√°diz	Both genders	2010	80.18
+11 C√°diz	Both genders	2009	79.75
+11 C√°diz	Both genders	2008	79.57
+11 C√°diz	Both genders	2007	79.86
+11 C√°diz	Both genders	2006	79.34
+11 C√°diz	Both genders	2005	78.09
+11 C√°diz	Both genders	2004	78.02
+11 C√°diz	Both genders	2003	77.69
+11 C√°diz	Both genders	2002	77.88
+11 C√°diz	Both genders	2001	77.84
+11 C√°diz	Both genders	2000	77.32
+11 C√°diz	Both genders	1999	76.93
+11 C√°diz	Both genders	1998	76.89
+11 C√°diz	Both genders	1997	76.77
+11 C√°diz	Both genders	1996	76.19
+11 C√°diz	Both genders	1995	75.59
+11 C√°diz	Both genders	1994	76.35
+11 C√°diz	Both genders	1993	75.77
+11 C√°diz	Both genders	1992	75.80
+11 C√°diz	Both genders	1991	75.04
+11 C√°diz	Both genders	1990	74.37
+11 C√°diz	Both genders	1989	75.07
+11 C√°diz	Both genders	1988	74.81
+11 C√°diz	Both genders	1987	74.66
+11 C√°diz	Both genders	1986	74.61
+11 C√°diz	Both genders	1985	74.31
+11 C√°diz	Both genders	1984	74.13
+11 C√°diz	Both genders	1983	74.33
+11 C√°diz	Both genders	1982	73.66
+11 C√°diz	Both genders	1981	73.78
+11 C√°diz	Both genders	1980	73.30
+11 C√°diz	Both genders	1979	73.02
+11 C√°diz	Both genders	1978	72.38
+11 C√°diz	Both genders	1977	71.76
+11 C√°diz	Both genders	1976	71.46
+11 C√°diz	Both genders	1975	71.49
+11 C√°diz	Males	2025	79.64
+11 C√°diz	Males	2024	79.89
+11 C√°diz	Males	2023	79.24
+11 C√°diz	Males	2022	78.75
+11 C√°diz	Males	2021	78.05
+11 C√°diz	Males	2020	78.25
+11 C√°diz	Males	2019	78.98
+11 C√°diz	Males	2018	78.29
+11 C√°diz	Males	2017	78.74
+11 C√°diz	Males	2016	78.33
+11 C√°diz	Males	2015	78.24
+11 C√°diz	Males	2014	78.44
+11 C√°diz	Males	2013	77.88
+11 C√°diz	Males	2012	77.19
+11 C√°diz	Males	2011	77.39
+11 C√°diz	Males	2010	77.24
+11 C√°diz	Males	2009	76.80
+11 C√°diz	Males	2008	76.54
+11 C√°diz	Males	2007	76.97
+11 C√°diz	Males	2006	76.42
+11 C√°diz	Males	2005	74.69
+11 C√°diz	Males	2004	74.54
+11 C√°diz	Males	2003	74.37
+11 C√°diz	Males	2002	74.64
+11 C√°diz	Males	2001	74.47
+11 C√°diz	Males	2000	74.03
+11 C√°diz	Males	1999	73.43
+11 C√°diz	Males	1998	73.47
+11 C√°diz	Males	1997	73.47
+11 C√°diz	Males	1996	72.34
+11 C√°diz	Males	1995	71.98
+11 C√°diz	Males	1994	72.93
+11 C√°diz	Males	1993	72.13
+11 C√°diz	Males	1992	72.11
+11 C√°diz	Males	1991	71.20
+11 C√°diz	Males	1990	70.83
+11 C√°diz	Males	1989	71.59
+11 C√°diz	Males	1988	71.43
+11 C√°diz	Males	1987	71.16
+11 C√°diz	Males	1986	71.03
+11 C√°diz	Males	1985	70.46
+11 C√°diz	Males	1984	70.79
+11 C√°diz	Males	1983	70.81
+11 C√°diz	Males	1982	70.24
+11 C√°diz	Males	1981	70.20
+11 C√°diz	Males	1980	70.17
+11 C√°diz	Males	1979	69.49
+11 C√°diz	Males	1978	68.91
+11 C√°diz	Males	1977	68.13
+11 C√°diz	Males	1976	68.17
+11 C√°diz	Males	1975	68.09
+11 C√°diz	Females	2025	84.75
+11 C√°diz	Females	2024	85.18
+11 C√°diz	Females	2023	84.77
+11 C√°diz	Females	2022	84.16
+11 C√°diz	Females	2021	83.48
+11 C√°diz	Females	2020	83.97
+11 C√°diz	Females	2019	84.45
+11 C√°diz	Females	2018	83.74
+11 C√°diz	Females	2017	83.78
+11 C√°diz	Females	2016	83.79
+11 C√°diz	Females	2015	83.43
+11 C√°diz	Females	2014	83.90
+11 C√°diz	Females	2013	83.45
+11 C√°diz	Females	2012	82.90
+11 C√°diz	Females	2011	83.16
+11 C√°diz	Females	2010	83.18
+11 C√°diz	Females	2009	82.74
+11 C√°diz	Females	2008	82.63
+11 C√°diz	Females	2007	82.72
+11 C√°diz	Females	2006	82.23
+11 C√°diz	Females	2005	81.61
+11 C√°diz	Females	2004	81.62
+11 C√°diz	Females	2003	81.11
+11 C√°diz	Females	2002	81.18
+11 C√°diz	Females	2001	81.26
+11 C√°diz	Females	2000	80.66
+11 C√°diz	Females	1999	80.56
+11 C√°diz	Females	1998	80.40
+11 C√°diz	Females	1997	80.12
+11 C√°diz	Females	1996	80.24
+11 C√°diz	Females	1995	79.34
+11 C√°diz	Females	1994	79.81
+11 C√°diz	Females	1993	79.50
+11 C√°diz	Females	1992	79.58
+11 C√°diz	Females	1991	79.05
+11 C√°diz	Females	1990	78.02
+11 C√°diz	Females	1989	78.59
+11 C√°diz	Females	1988	78.21
+11 C√°diz	Females	1987	78.21
+11 C√°diz	Females	1986	78.25
+11 C√°diz	Females	1985	78.26
+11 C√°diz	Females	1984	77.44
+11 C√°diz	Females	1983	77.83
+11 C√°diz	Females	1982	77.09
+11 C√°diz	Females	1981	77.38
+11 C√°diz	Females	1980	76.34
+11 C√°diz	Females	1979	76.52
+11 C√°diz	Females	1978	75.86
+11 C√°diz	Females	1977	75.46
+11 C√°diz	Females	1976	74.73
+11 C√°diz	Females	1975	74.87
+39 Cantabria	Both genders	2025	84.05
 39 Cantabria	Both genders	2024	83.89
 39 Cantabria	Both genders	2023	84.20
 39 Cantabria	Both genders	2022	83.06
@@ -1999,6 +2039,7 @@ Provinces	Sex	Period	Total
 39 Cantabria	Both genders	1977	74.13
 39 Cantabria	Both genders	1976	73.68
 39 Cantabria	Both genders	1975	73.07
+39 Cantabria	Males	2025	81.43
 39 Cantabria	Males	2024	81.01
 39 Cantabria	Males	2023	81.37
 39 Cantabria	Males	2022	80.43
@@ -2049,6 +2090,7 @@ Provinces	Sex	Period	Total
 39 Cantabria	Males	1977	70.74
 39 Cantabria	Males	1976	70.34
 39 Cantabria	Males	1975	69.43
+39 Cantabria	Females	2025	86.53
 39 Cantabria	Females	2024	86.62
 39 Cantabria	Females	2023	86.91
 39 Cantabria	Females	2022	85.57
@@ -2099,156 +2141,160 @@ Provinces	Sex	Period	Total
 39 Cantabria	Females	1977	77.42
 39 Cantabria	Females	1976	76.90
 39 Cantabria	Females	1975	76.63
-12 CastellÛn/CastellÛ	Both genders	2024	83.27
-12 CastellÛn/CastellÛ	Both genders	2023	83.29
-12 CastellÛn/CastellÛ	Both genders	2022	82.57
-12 CastellÛn/CastellÛ	Both genders	2021	82.15
-12 CastellÛn/CastellÛ	Both genders	2020	82.70
-12 CastellÛn/CastellÛ	Both genders	2019	82.83
-12 CastellÛn/CastellÛ	Both genders	2018	82.40
-12 CastellÛn/CastellÛ	Both genders	2017	82.72
-12 CastellÛn/CastellÛ	Both genders	2016	82.68
-12 CastellÛn/CastellÛ	Both genders	2015	82.32
-12 CastellÛn/CastellÛ	Both genders	2014	82.41
-12 CastellÛn/CastellÛ	Both genders	2013	82.43
-12 CastellÛn/CastellÛ	Both genders	2012	82.48
-12 CastellÛn/CastellÛ	Both genders	2011	81.91
-12 CastellÛn/CastellÛ	Both genders	2010	81.91
-12 CastellÛn/CastellÛ	Both genders	2009	80.94
-12 CastellÛn/CastellÛ	Both genders	2008	80.98
-12 CastellÛn/CastellÛ	Both genders	2007	80.66
-12 CastellÛn/CastellÛ	Both genders	2006	80.46
-12 CastellÛn/CastellÛ	Both genders	2005	79.68
-12 CastellÛn/CastellÛ	Both genders	2004	80.07
-12 CastellÛn/CastellÛ	Both genders	2003	79.35
-12 CastellÛn/CastellÛ	Both genders	2002	79.29
-12 CastellÛn/CastellÛ	Both genders	2001	78.98
-12 CastellÛn/CastellÛ	Both genders	2000	79.17
-12 CastellÛn/CastellÛ	Both genders	1999	78.41
-12 CastellÛn/CastellÛ	Both genders	1998	78.40
-12 CastellÛn/CastellÛ	Both genders	1997	78.29
-12 CastellÛn/CastellÛ	Both genders	1996	77.71
-12 CastellÛn/CastellÛ	Both genders	1995	77.82
-12 CastellÛn/CastellÛ	Both genders	1994	77.84
-12 CastellÛn/CastellÛ	Both genders	1993	77.99
-12 CastellÛn/CastellÛ	Both genders	1992	77.74
-12 CastellÛn/CastellÛ	Both genders	1991	76.80
-12 CastellÛn/CastellÛ	Both genders	1990	76.90
-12 CastellÛn/CastellÛ	Both genders	1989	76.95
-12 CastellÛn/CastellÛ	Both genders	1988	76.99
-12 CastellÛn/CastellÛ	Both genders	1987	76.85
-12 CastellÛn/CastellÛ	Both genders	1986	76.66
-12 CastellÛn/CastellÛ	Both genders	1985	76.30
-12 CastellÛn/CastellÛ	Both genders	1984	76.49
-12 CastellÛn/CastellÛ	Both genders	1983	76.03
-12 CastellÛn/CastellÛ	Both genders	1982	76.07
-12 CastellÛn/CastellÛ	Both genders	1981	75.63
-12 CastellÛn/CastellÛ	Both genders	1980	75.63
-12 CastellÛn/CastellÛ	Both genders	1979	74.49
-12 CastellÛn/CastellÛ	Both genders	1978	74.09
-12 CastellÛn/CastellÛ	Both genders	1977	74.44
-12 CastellÛn/CastellÛ	Both genders	1976	74.28
-12 CastellÛn/CastellÛ	Both genders	1975	73.58
-12 CastellÛn/CastellÛ	Males	2024	80.62
-12 CastellÛn/CastellÛ	Males	2023	80.69
-12 CastellÛn/CastellÛ	Males	2022	79.82
-12 CastellÛn/CastellÛ	Males	2021	79.35
-12 CastellÛn/CastellÛ	Males	2020	80.37
-12 CastellÛn/CastellÛ	Males	2019	80.15
-12 CastellÛn/CastellÛ	Males	2018	79.94
-12 CastellÛn/CastellÛ	Males	2017	80.18
-12 CastellÛn/CastellÛ	Males	2016	79.90
-12 CastellÛn/CastellÛ	Males	2015	79.53
-12 CastellÛn/CastellÛ	Males	2014	79.78
-12 CastellÛn/CastellÛ	Males	2013	79.75
-12 CastellÛn/CastellÛ	Males	2012	79.67
-12 CastellÛn/CastellÛ	Males	2011	79.08
-12 CastellÛn/CastellÛ	Males	2010	79.28
-12 CastellÛn/CastellÛ	Males	2009	77.67
-12 CastellÛn/CastellÛ	Males	2008	78.32
-12 CastellÛn/CastellÛ	Males	2007	77.64
-12 CastellÛn/CastellÛ	Males	2006	77.27
-12 CastellÛn/CastellÛ	Males	2005	76.75
-12 CastellÛn/CastellÛ	Males	2004	77.09
-12 CastellÛn/CastellÛ	Males	2003	76.38
-12 CastellÛn/CastellÛ	Males	2002	76.47
-12 CastellÛn/CastellÛ	Males	2001	75.85
-12 CastellÛn/CastellÛ	Males	2000	75.95
-12 CastellÛn/CastellÛ	Males	1999	75.25
-12 CastellÛn/CastellÛ	Males	1998	75.26
-12 CastellÛn/CastellÛ	Males	1997	75.24
-12 CastellÛn/CastellÛ	Males	1996	74.23
-12 CastellÛn/CastellÛ	Males	1995	74.74
-12 CastellÛn/CastellÛ	Males	1994	75.26
-12 CastellÛn/CastellÛ	Males	1993	75.14
-12 CastellÛn/CastellÛ	Males	1992	74.68
-12 CastellÛn/CastellÛ	Males	1991	73.67
-12 CastellÛn/CastellÛ	Males	1990	74.00
-12 CastellÛn/CastellÛ	Males	1989	74.11
-12 CastellÛn/CastellÛ	Males	1988	74.11
-12 CastellÛn/CastellÛ	Males	1987	73.85
-12 CastellÛn/CastellÛ	Males	1986	74.46
-12 CastellÛn/CastellÛ	Males	1985	73.80
-12 CastellÛn/CastellÛ	Males	1984	73.90
-12 CastellÛn/CastellÛ	Males	1983	73.49
-12 CastellÛn/CastellÛ	Males	1982	73.55
-12 CastellÛn/CastellÛ	Males	1981	73.43
-12 CastellÛn/CastellÛ	Males	1980	73.23
-12 CastellÛn/CastellÛ	Males	1979	71.93
-12 CastellÛn/CastellÛ	Males	1978	71.58
-12 CastellÛn/CastellÛ	Males	1977	72.26
-12 CastellÛn/CastellÛ	Males	1976	71.66
-12 CastellÛn/CastellÛ	Males	1975	71.07
-12 CastellÛn/CastellÛ	Females	2024	85.95
-12 CastellÛn/CastellÛ	Females	2023	85.92
-12 CastellÛn/CastellÛ	Females	2022	85.41
-12 CastellÛn/CastellÛ	Females	2021	85.04
-12 CastellÛn/CastellÛ	Females	2020	85.05
-12 CastellÛn/CastellÛ	Females	2019	85.57
-12 CastellÛn/CastellÛ	Females	2018	84.91
-12 CastellÛn/CastellÛ	Females	2017	85.28
-12 CastellÛn/CastellÛ	Females	2016	85.53
-12 CastellÛn/CastellÛ	Females	2015	85.20
-12 CastellÛn/CastellÛ	Females	2014	85.11
-12 CastellÛn/CastellÛ	Females	2013	85.19
-12 CastellÛn/CastellÛ	Females	2012	85.37
-12 CastellÛn/CastellÛ	Females	2011	84.81
-12 CastellÛn/CastellÛ	Females	2010	84.55
-12 CastellÛn/CastellÛ	Females	2009	84.39
-12 CastellÛn/CastellÛ	Females	2008	83.76
-12 CastellÛn/CastellÛ	Females	2007	83.80
-12 CastellÛn/CastellÛ	Females	2006	83.80
-12 CastellÛn/CastellÛ	Females	2005	82.73
-12 CastellÛn/CastellÛ	Females	2004	83.17
-12 CastellÛn/CastellÛ	Females	2003	82.44
-12 CastellÛn/CastellÛ	Females	2002	82.18
-12 CastellÛn/CastellÛ	Females	2001	82.25
-12 CastellÛn/CastellÛ	Females	2000	82.54
-12 CastellÛn/CastellÛ	Females	1999	81.73
-12 CastellÛn/CastellÛ	Females	1998	81.66
-12 CastellÛn/CastellÛ	Females	1997	81.45
-12 CastellÛn/CastellÛ	Females	1996	81.42
-12 CastellÛn/CastellÛ	Females	1995	81.02
-12 CastellÛn/CastellÛ	Females	1994	80.45
-12 CastellÛn/CastellÛ	Females	1993	80.90
-12 CastellÛn/CastellÛ	Females	1992	80.86
-12 CastellÛn/CastellÛ	Females	1991	80.05
-12 CastellÛn/CastellÛ	Females	1990	79.87
-12 CastellÛn/CastellÛ	Females	1989	79.82
-12 CastellÛn/CastellÛ	Females	1988	79.92
-12 CastellÛn/CastellÛ	Females	1987	79.94
-12 CastellÛn/CastellÛ	Females	1986	78.80
-12 CastellÛn/CastellÛ	Females	1985	78.79
-12 CastellÛn/CastellÛ	Females	1984	79.08
-12 CastellÛn/CastellÛ	Females	1983	78.55
-12 CastellÛn/CastellÛ	Females	1982	78.58
-12 CastellÛn/CastellÛ	Females	1981	77.75
-12 CastellÛn/CastellÛ	Females	1980	78.01
-12 CastellÛn/CastellÛ	Females	1979	77.06
-12 CastellÛn/CastellÛ	Females	1978	76.61
-12 CastellÛn/CastellÛ	Females	1977	76.59
-12 CastellÛn/CastellÛ	Females	1976	76.92
-12 CastellÛn/CastellÛ	Females	1975	76.09
+12 Castell√≥n/Castell√≥	Both genders	2025	83.55
+12 Castell√≥n/Castell√≥	Both genders	2024	83.27
+12 Castell√≥n/Castell√≥	Both genders	2023	83.29
+12 Castell√≥n/Castell√≥	Both genders	2022	82.57
+12 Castell√≥n/Castell√≥	Both genders	2021	82.15
+12 Castell√≥n/Castell√≥	Both genders	2020	82.70
+12 Castell√≥n/Castell√≥	Both genders	2019	82.83
+12 Castell√≥n/Castell√≥	Both genders	2018	82.40
+12 Castell√≥n/Castell√≥	Both genders	2017	82.72
+12 Castell√≥n/Castell√≥	Both genders	2016	82.68
+12 Castell√≥n/Castell√≥	Both genders	2015	82.32
+12 Castell√≥n/Castell√≥	Both genders	2014	82.41
+12 Castell√≥n/Castell√≥	Both genders	2013	82.43
+12 Castell√≥n/Castell√≥	Both genders	2012	82.48
+12 Castell√≥n/Castell√≥	Both genders	2011	81.91
+12 Castell√≥n/Castell√≥	Both genders	2010	81.91
+12 Castell√≥n/Castell√≥	Both genders	2009	80.94
+12 Castell√≥n/Castell√≥	Both genders	2008	80.98
+12 Castell√≥n/Castell√≥	Both genders	2007	80.66
+12 Castell√≥n/Castell√≥	Both genders	2006	80.46
+12 Castell√≥n/Castell√≥	Both genders	2005	79.68
+12 Castell√≥n/Castell√≥	Both genders	2004	80.07
+12 Castell√≥n/Castell√≥	Both genders	2003	79.35
+12 Castell√≥n/Castell√≥	Both genders	2002	79.29
+12 Castell√≥n/Castell√≥	Both genders	2001	78.98
+12 Castell√≥n/Castell√≥	Both genders	2000	79.17
+12 Castell√≥n/Castell√≥	Both genders	1999	78.41
+12 Castell√≥n/Castell√≥	Both genders	1998	78.40
+12 Castell√≥n/Castell√≥	Both genders	1997	78.29
+12 Castell√≥n/Castell√≥	Both genders	1996	77.71
+12 Castell√≥n/Castell√≥	Both genders	1995	77.82
+12 Castell√≥n/Castell√≥	Both genders	1994	77.84
+12 Castell√≥n/Castell√≥	Both genders	1993	77.99
+12 Castell√≥n/Castell√≥	Both genders	1992	77.74
+12 Castell√≥n/Castell√≥	Both genders	1991	76.80
+12 Castell√≥n/Castell√≥	Both genders	1990	76.90
+12 Castell√≥n/Castell√≥	Both genders	1989	76.95
+12 Castell√≥n/Castell√≥	Both genders	1988	76.99
+12 Castell√≥n/Castell√≥	Both genders	1987	76.85
+12 Castell√≥n/Castell√≥	Both genders	1986	76.66
+12 Castell√≥n/Castell√≥	Both genders	1985	76.30
+12 Castell√≥n/Castell√≥	Both genders	1984	76.49
+12 Castell√≥n/Castell√≥	Both genders	1983	76.03
+12 Castell√≥n/Castell√≥	Both genders	1982	76.07
+12 Castell√≥n/Castell√≥	Both genders	1981	75.63
+12 Castell√≥n/Castell√≥	Both genders	1980	75.63
+12 Castell√≥n/Castell√≥	Both genders	1979	74.49
+12 Castell√≥n/Castell√≥	Both genders	1978	74.09
+12 Castell√≥n/Castell√≥	Both genders	1977	74.44
+12 Castell√≥n/Castell√≥	Both genders	1976	74.28
+12 Castell√≥n/Castell√≥	Both genders	1975	73.58
+12 Castell√≥n/Castell√≥	Males	2025	81.25
+12 Castell√≥n/Castell√≥	Males	2024	80.62
+12 Castell√≥n/Castell√≥	Males	2023	80.69
+12 Castell√≥n/Castell√≥	Males	2022	79.82
+12 Castell√≥n/Castell√≥	Males	2021	79.35
+12 Castell√≥n/Castell√≥	Males	2020	80.37
+12 Castell√≥n/Castell√≥	Males	2019	80.15
+12 Castell√≥n/Castell√≥	Males	2018	79.94
+12 Castell√≥n/Castell√≥	Males	2017	80.18
+12 Castell√≥n/Castell√≥	Males	2016	79.90
+12 Castell√≥n/Castell√≥	Males	2015	79.53
+12 Castell√≥n/Castell√≥	Males	2014	79.78
+12 Castell√≥n/Castell√≥	Males	2013	79.75
+12 Castell√≥n/Castell√≥	Males	2012	79.67
+12 Castell√≥n/Castell√≥	Males	2011	79.08
+12 Castell√≥n/Castell√≥	Males	2010	79.28
+12 Castell√≥n/Castell√≥	Males	2009	77.67
+12 Castell√≥n/Castell√≥	Males	2008	78.32
+12 Castell√≥n/Castell√≥	Males	2007	77.64
+12 Castell√≥n/Castell√≥	Males	2006	77.27
+12 Castell√≥n/Castell√≥	Males	2005	76.75
+12 Castell√≥n/Castell√≥	Males	2004	77.09
+12 Castell√≥n/Castell√≥	Males	2003	76.38
+12 Castell√≥n/Castell√≥	Males	2002	76.47
+12 Castell√≥n/Castell√≥	Males	2001	75.85
+12 Castell√≥n/Castell√≥	Males	2000	75.95
+12 Castell√≥n/Castell√≥	Males	1999	75.25
+12 Castell√≥n/Castell√≥	Males	1998	75.26
+12 Castell√≥n/Castell√≥	Males	1997	75.24
+12 Castell√≥n/Castell√≥	Males	1996	74.23
+12 Castell√≥n/Castell√≥	Males	1995	74.74
+12 Castell√≥n/Castell√≥	Males	1994	75.26
+12 Castell√≥n/Castell√≥	Males	1993	75.14
+12 Castell√≥n/Castell√≥	Males	1992	74.68
+12 Castell√≥n/Castell√≥	Males	1991	73.67
+12 Castell√≥n/Castell√≥	Males	1990	74.00
+12 Castell√≥n/Castell√≥	Males	1989	74.11
+12 Castell√≥n/Castell√≥	Males	1988	74.11
+12 Castell√≥n/Castell√≥	Males	1987	73.85
+12 Castell√≥n/Castell√≥	Males	1986	74.46
+12 Castell√≥n/Castell√≥	Males	1985	73.80
+12 Castell√≥n/Castell√≥	Males	1984	73.90
+12 Castell√≥n/Castell√≥	Males	1983	73.49
+12 Castell√≥n/Castell√≥	Males	1982	73.55
+12 Castell√≥n/Castell√≥	Males	1981	73.43
+12 Castell√≥n/Castell√≥	Males	1980	73.23
+12 Castell√≥n/Castell√≥	Males	1979	71.93
+12 Castell√≥n/Castell√≥	Males	1978	71.58
+12 Castell√≥n/Castell√≥	Males	1977	72.26
+12 Castell√≥n/Castell√≥	Males	1976	71.66
+12 Castell√≥n/Castell√≥	Males	1975	71.07
+12 Castell√≥n/Castell√≥	Females	2025	85.84
+12 Castell√≥n/Castell√≥	Females	2024	85.95
+12 Castell√≥n/Castell√≥	Females	2023	85.92
+12 Castell√≥n/Castell√≥	Females	2022	85.41
+12 Castell√≥n/Castell√≥	Females	2021	85.04
+12 Castell√≥n/Castell√≥	Females	2020	85.05
+12 Castell√≥n/Castell√≥	Females	2019	85.57
+12 Castell√≥n/Castell√≥	Females	2018	84.91
+12 Castell√≥n/Castell√≥	Females	2017	85.28
+12 Castell√≥n/Castell√≥	Females	2016	85.53
+12 Castell√≥n/Castell√≥	Females	2015	85.20
+12 Castell√≥n/Castell√≥	Females	2014	85.11
+12 Castell√≥n/Castell√≥	Females	2013	85.19
+12 Castell√≥n/Castell√≥	Females	2012	85.37
+12 Castell√≥n/Castell√≥	Females	2011	84.81
+12 Castell√≥n/Castell√≥	Females	2010	84.55
+12 Castell√≥n/Castell√≥	Females	2009	84.39
+12 Castell√≥n/Castell√≥	Females	2008	83.76
+12 Castell√≥n/Castell√≥	Females	2007	83.80
+12 Castell√≥n/Castell√≥	Females	2006	83.80
+12 Castell√≥n/Castell√≥	Females	2005	82.73
+12 Castell√≥n/Castell√≥	Females	2004	83.17
+12 Castell√≥n/Castell√≥	Females	2003	82.44
+12 Castell√≥n/Castell√≥	Females	2002	82.18
+12 Castell√≥n/Castell√≥	Females	2001	82.25
+12 Castell√≥n/Castell√≥	Females	2000	82.54
+12 Castell√≥n/Castell√≥	Females	1999	81.73
+12 Castell√≥n/Castell√≥	Females	1998	81.66
+12 Castell√≥n/Castell√≥	Females	1997	81.45
+12 Castell√≥n/Castell√≥	Females	1996	81.42
+12 Castell√≥n/Castell√≥	Females	1995	81.02
+12 Castell√≥n/Castell√≥	Females	1994	80.45
+12 Castell√≥n/Castell√≥	Females	1993	80.90
+12 Castell√≥n/Castell√≥	Females	1992	80.86
+12 Castell√≥n/Castell√≥	Females	1991	80.05
+12 Castell√≥n/Castell√≥	Females	1990	79.87
+12 Castell√≥n/Castell√≥	Females	1989	79.82
+12 Castell√≥n/Castell√≥	Females	1988	79.92
+12 Castell√≥n/Castell√≥	Females	1987	79.94
+12 Castell√≥n/Castell√≥	Females	1986	78.80
+12 Castell√≥n/Castell√≥	Females	1985	78.79
+12 Castell√≥n/Castell√≥	Females	1984	79.08
+12 Castell√≥n/Castell√≥	Females	1983	78.55
+12 Castell√≥n/Castell√≥	Females	1982	78.58
+12 Castell√≥n/Castell√≥	Females	1981	77.75
+12 Castell√≥n/Castell√≥	Females	1980	78.01
+12 Castell√≥n/Castell√≥	Females	1979	77.06
+12 Castell√≥n/Castell√≥	Females	1978	76.61
+12 Castell√≥n/Castell√≥	Females	1977	76.59
+12 Castell√≥n/Castell√≥	Females	1976	76.92
+12 Castell√≥n/Castell√≥	Females	1975	76.09
+13 Ciudad Real	Both genders	2025	83.38
 13 Ciudad Real	Both genders	2024	83.04
 13 Ciudad Real	Both genders	2023	83.05
 13 Ciudad Real	Both genders	2022	82.95
@@ -2299,6 +2345,7 @@ Provinces	Sex	Period	Total
 13 Ciudad Real	Both genders	1977	74.09
 13 Ciudad Real	Both genders	1976	73.95
 13 Ciudad Real	Both genders	1975	72.98
+13 Ciudad Real	Males	2025	80.65
 13 Ciudad Real	Males	2024	80.54
 13 Ciudad Real	Males	2023	80.49
 13 Ciudad Real	Males	2022	80.25
@@ -2349,6 +2396,7 @@ Provinces	Sex	Period	Total
 13 Ciudad Real	Males	1977	71.63
 13 Ciudad Real	Males	1976	71.52
 13 Ciudad Real	Males	1975	70.41
+13 Ciudad Real	Females	2025	86.12
 13 Ciudad Real	Females	2024	85.51
 13 Ciudad Real	Females	2023	85.60
 13 Ciudad Real	Females	2022	85.67
@@ -2399,306 +2447,313 @@ Provinces	Sex	Period	Total
 13 Ciudad Real	Females	1977	76.40
 13 Ciudad Real	Females	1976	76.24
 13 Ciudad Real	Females	1975	75.45
-14 CÛrdoba	Both genders	2024	83.18
-14 CÛrdoba	Both genders	2023	82.63
-14 CÛrdoba	Both genders	2022	81.94
-14 CÛrdoba	Both genders	2021	82.12
-14 CÛrdoba	Both genders	2020	82.25
-14 CÛrdoba	Both genders	2019	82.75
-14 CÛrdoba	Both genders	2018	82.51
-14 CÛrdoba	Both genders	2017	82.22
-14 CÛrdoba	Both genders	2016	82.49
-14 CÛrdoba	Both genders	2015	82.01
-14 CÛrdoba	Both genders	2014	82.39
-14 CÛrdoba	Both genders	2013	82.11
-14 CÛrdoba	Both genders	2012	81.46
-14 CÛrdoba	Both genders	2011	81.67
-14 CÛrdoba	Both genders	2010	81.55
-14 CÛrdoba	Both genders	2009	81.06
-14 CÛrdoba	Both genders	2008	80.74
-14 CÛrdoba	Both genders	2007	80.38
-14 CÛrdoba	Both genders	2006	80.49
-14 CÛrdoba	Both genders	2005	79.65
-14 CÛrdoba	Both genders	2004	79.76
-14 CÛrdoba	Both genders	2003	79.20
-14 CÛrdoba	Both genders	2002	79.06
-14 CÛrdoba	Both genders	2001	79.32
-14 CÛrdoba	Both genders	2000	79.20
-14 CÛrdoba	Both genders	1999	78.55
-14 CÛrdoba	Both genders	1998	78.28
-14 CÛrdoba	Both genders	1997	78.80
-14 CÛrdoba	Both genders	1996	78.09
-14 CÛrdoba	Both genders	1995	77.65
-14 CÛrdoba	Both genders	1994	77.74
-14 CÛrdoba	Both genders	1993	77.11
-14 CÛrdoba	Both genders	1992	77.66
-14 CÛrdoba	Both genders	1991	76.82
-14 CÛrdoba	Both genders	1990	76.63
-14 CÛrdoba	Both genders	1989	76.65
-14 CÛrdoba	Both genders	1988	76.77
-14 CÛrdoba	Both genders	1987	76.55
-14 CÛrdoba	Both genders	1986	76.33
-14 CÛrdoba	Both genders	1985	76.13
-14 CÛrdoba	Both genders	1984	76.11
-14 CÛrdoba	Both genders	1983	76.17
-14 CÛrdoba	Both genders	1982	76.12
-14 CÛrdoba	Both genders	1981	75.19
-14 CÛrdoba	Both genders	1980	75.01
-14 CÛrdoba	Both genders	1979	75.01
-14 CÛrdoba	Both genders	1978	74.42
-14 CÛrdoba	Both genders	1977	74.53
-14 CÛrdoba	Both genders	1976	73.94
-14 CÛrdoba	Both genders	1975	73.60
-14 CÛrdoba	Males	2024	80.39
-14 CÛrdoba	Males	2023	80.00
-14 CÛrdoba	Males	2022	79.02
-14 CÛrdoba	Males	2021	79.07
-14 CÛrdoba	Males	2020	79.54
-14 CÛrdoba	Males	2019	79.99
-14 CÛrdoba	Males	2018	79.73
-14 CÛrdoba	Males	2017	79.16
-14 CÛrdoba	Males	2016	79.36
-14 CÛrdoba	Males	2015	79.16
-14 CÛrdoba	Males	2014	79.21
-14 CÛrdoba	Males	2013	79.07
-14 CÛrdoba	Males	2012	78.45
-14 CÛrdoba	Males	2011	78.71
-14 CÛrdoba	Males	2010	78.38
-14 CÛrdoba	Males	2009	77.88
-14 CÛrdoba	Males	2008	77.59
-14 CÛrdoba	Males	2007	77.21
-14 CÛrdoba	Males	2006	77.17
-14 CÛrdoba	Males	2005	76.26
-14 CÛrdoba	Males	2004	76.47
-14 CÛrdoba	Males	2003	75.89
-14 CÛrdoba	Males	2002	75.90
-14 CÛrdoba	Males	2001	76.03
-14 CÛrdoba	Males	2000	76.05
-14 CÛrdoba	Males	1999	75.18
-14 CÛrdoba	Males	1998	74.97
-14 CÛrdoba	Males	1997	75.52
-14 CÛrdoba	Males	1996	74.49
-14 CÛrdoba	Males	1995	74.10
-14 CÛrdoba	Males	1994	74.19
-14 CÛrdoba	Males	1993	73.28
-14 CÛrdoba	Males	1992	74.20
-14 CÛrdoba	Males	1991	73.28
-14 CÛrdoba	Males	1990	73.07
-14 CÛrdoba	Males	1989	73.31
-14 CÛrdoba	Males	1988	73.77
-14 CÛrdoba	Males	1987	73.35
-14 CÛrdoba	Males	1986	73.10
-14 CÛrdoba	Males	1985	73.04
-14 CÛrdoba	Males	1984	72.70
-14 CÛrdoba	Males	1983	73.19
-14 CÛrdoba	Males	1982	72.92
-14 CÛrdoba	Males	1981	72.16
-14 CÛrdoba	Males	1980	71.96
-14 CÛrdoba	Males	1979	72.10
-14 CÛrdoba	Males	1978	71.47
-14 CÛrdoba	Males	1977	71.25
-14 CÛrdoba	Males	1976	70.89
-14 CÛrdoba	Males	1975	70.89
-14 CÛrdoba	Females	2024	85.88
-14 CÛrdoba	Females	2023	85.18
-14 CÛrdoba	Females	2022	84.85
-14 CÛrdoba	Females	2021	85.18
-14 CÛrdoba	Females	2020	84.90
-14 CÛrdoba	Females	2019	85.44
-14 CÛrdoba	Females	2018	85.23
-14 CÛrdoba	Females	2017	85.26
-14 CÛrdoba	Females	2016	85.57
-14 CÛrdoba	Females	2015	84.79
-14 CÛrdoba	Females	2014	85.51
-14 CÛrdoba	Females	2013	85.08
-14 CÛrdoba	Females	2012	84.41
-14 CÛrdoba	Females	2011	84.56
-14 CÛrdoba	Females	2010	84.67
-14 CÛrdoba	Females	2009	84.18
-14 CÛrdoba	Females	2008	83.85
-14 CÛrdoba	Females	2007	83.52
-14 CÛrdoba	Females	2006	83.79
-14 CÛrdoba	Females	2005	83.05
-14 CÛrdoba	Females	2004	83.01
-14 CÛrdoba	Females	2003	82.51
-14 CÛrdoba	Females	2002	82.18
-14 CÛrdoba	Females	2001	82.55
-14 CÛrdoba	Females	2000	82.25
-14 CÛrdoba	Females	1999	81.90
-14 CÛrdoba	Females	1998	81.56
-14 CÛrdoba	Females	1997	82.03
-14 CÛrdoba	Females	1996	81.69
-14 CÛrdoba	Females	1995	81.20
-14 CÛrdoba	Females	1994	81.28
-14 CÛrdoba	Females	1993	80.97
-14 CÛrdoba	Females	1992	81.07
-14 CÛrdoba	Females	1991	80.34
-14 CÛrdoba	Females	1990	80.15
-14 CÛrdoba	Females	1989	79.94
-14 CÛrdoba	Females	1988	79.65
-14 CÛrdoba	Females	1987	79.64
-14 CÛrdoba	Females	1986	79.46
-14 CÛrdoba	Females	1985	79.13
-14 CÛrdoba	Females	1984	79.41
-14 CÛrdoba	Females	1983	78.99
-14 CÛrdoba	Females	1982	79.19
-14 CÛrdoba	Females	1981	78.09
-14 CÛrdoba	Females	1980	77.92
-14 CÛrdoba	Females	1979	77.72
-14 CÛrdoba	Females	1978	77.20
-14 CÛrdoba	Females	1977	77.67
-14 CÛrdoba	Females	1976	76.86
-14 CÛrdoba	Females	1975	76.14
-15 CoruÒa, A	Both genders	2024	84.10
-15 CoruÒa, A	Both genders	2023	83.72
-15 CoruÒa, A	Both genders	2022	83.11
-15 CoruÒa, A	Both genders	2021	83.14
-15 CoruÒa, A	Both genders	2020	83.43
-15 CoruÒa, A	Both genders	2019	83.35
-15 CoruÒa, A	Both genders	2018	82.76
-15 CoruÒa, A	Both genders	2017	82.92
-15 CoruÒa, A	Both genders	2016	82.53
-15 CoruÒa, A	Both genders	2015	82.32
-15 CoruÒa, A	Both genders	2014	82.62
-15 CoruÒa, A	Both genders	2013	82.34
-15 CoruÒa, A	Both genders	2012	82.22
-15 CoruÒa, A	Both genders	2011	81.96
-15 CoruÒa, A	Both genders	2010	81.69
-15 CoruÒa, A	Both genders	2009	81.16
-15 CoruÒa, A	Both genders	2008	81.07
-15 CoruÒa, A	Both genders	2007	80.54
-15 CoruÒa, A	Both genders	2006	80.66
-15 CoruÒa, A	Both genders	2005	80.29
-15 CoruÒa, A	Both genders	2004	80.33
-15 CoruÒa, A	Both genders	2003	79.56
-15 CoruÒa, A	Both genders	2002	80.03
-15 CoruÒa, A	Both genders	2001	79.75
-15 CoruÒa, A	Both genders	2000	79.10
-15 CoruÒa, A	Both genders	1999	78.78
-15 CoruÒa, A	Both genders	1998	78.86
-15 CoruÒa, A	Both genders	1997	78.52
-15 CoruÒa, A	Both genders	1996	77.62
-15 CoruÒa, A	Both genders	1995	77.67
-15 CoruÒa, A	Both genders	1994	77.54
-15 CoruÒa, A	Both genders	1993	77.25
-15 CoruÒa, A	Both genders	1992	77.04
-15 CoruÒa, A	Both genders	1991	76.65
-15 CoruÒa, A	Both genders	1990	76.23
-15 CoruÒa, A	Both genders	1989	76.49
-15 CoruÒa, A	Both genders	1988	76.10
-15 CoruÒa, A	Both genders	1987	76.19
-15 CoruÒa, A	Both genders	1986	75.75
-15 CoruÒa, A	Both genders	1985	75.76
-15 CoruÒa, A	Both genders	1984	75.88
-15 CoruÒa, A	Both genders	1983	75.69
-15 CoruÒa, A	Both genders	1982	75.39
-15 CoruÒa, A	Both genders	1981	74.97
-15 CoruÒa, A	Both genders	1980	75.05
-15 CoruÒa, A	Both genders	1979	74.33
-15 CoruÒa, A	Both genders	1978	73.79
-15 CoruÒa, A	Both genders	1977	73.24
-15 CoruÒa, A	Both genders	1976	73.24
-15 CoruÒa, A	Both genders	1975	72.69
-15 CoruÒa, A	Males	2024	81.17
-15 CoruÒa, A	Males	2023	80.78
-15 CoruÒa, A	Males	2022	80.13
-15 CoruÒa, A	Males	2021	80.28
-15 CoruÒa, A	Males	2020	80.48
-15 CoruÒa, A	Males	2019	80.51
-15 CoruÒa, A	Males	2018	79.74
-15 CoruÒa, A	Males	2017	79.96
-15 CoruÒa, A	Males	2016	79.17
-15 CoruÒa, A	Males	2015	79.25
-15 CoruÒa, A	Males	2014	79.42
-15 CoruÒa, A	Males	2013	79.38
-15 CoruÒa, A	Males	2012	79.04
-15 CoruÒa, A	Males	2011	78.66
-15 CoruÒa, A	Males	2010	78.40
-15 CoruÒa, A	Males	2009	77.85
-15 CoruÒa, A	Males	2008	77.53
-15 CoruÒa, A	Males	2007	76.95
-15 CoruÒa, A	Males	2006	77.09
-15 CoruÒa, A	Males	2005	76.51
-15 CoruÒa, A	Males	2004	76.71
-15 CoruÒa, A	Males	2003	76.03
-15 CoruÒa, A	Males	2002	76.36
-15 CoruÒa, A	Males	2001	76.14
-15 CoruÒa, A	Males	2000	75.38
-15 CoruÒa, A	Males	1999	74.93
-15 CoruÒa, A	Males	1998	75.13
-15 CoruÒa, A	Males	1997	74.70
-15 CoruÒa, A	Males	1996	73.41
-15 CoruÒa, A	Males	1995	73.63
-15 CoruÒa, A	Males	1994	73.40
-15 CoruÒa, A	Males	1993	73.27
-15 CoruÒa, A	Males	1992	73.22
-15 CoruÒa, A	Males	1991	72.60
-15 CoruÒa, A	Males	1990	72.38
-15 CoruÒa, A	Males	1989	72.82
-15 CoruÒa, A	Males	1988	72.11
-15 CoruÒa, A	Males	1987	72.49
-15 CoruÒa, A	Males	1986	72.15
-15 CoruÒa, A	Males	1985	72.13
-15 CoruÒa, A	Males	1984	72.23
-15 CoruÒa, A	Males	1983	72.38
-15 CoruÒa, A	Males	1982	71.59
-15 CoruÒa, A	Males	1981	71.59
-15 CoruÒa, A	Males	1980	71.77
-15 CoruÒa, A	Males	1979	70.91
-15 CoruÒa, A	Males	1978	70.44
-15 CoruÒa, A	Males	1977	69.78
-15 CoruÒa, A	Males	1976	69.82
-15 CoruÒa, A	Males	1975	69.33
-15 CoruÒa, A	Females	2024	86.88
-15 CoruÒa, A	Females	2023	86.53
-15 CoruÒa, A	Females	2022	85.99
-15 CoruÒa, A	Females	2021	85.88
-15 CoruÒa, A	Females	2020	86.25
-15 CoruÒa, A	Females	2019	86.04
-15 CoruÒa, A	Females	2018	85.67
-15 CoruÒa, A	Females	2017	85.74
-15 CoruÒa, A	Females	2016	85.83
-15 CoruÒa, A	Females	2015	85.28
-15 CoruÒa, A	Females	2014	85.72
-15 CoruÒa, A	Females	2013	85.17
-15 CoruÒa, A	Females	2012	85.29
-15 CoruÒa, A	Females	2011	85.13
-15 CoruÒa, A	Females	2010	84.88
-15 CoruÒa, A	Females	2009	84.36
-15 CoruÒa, A	Females	2008	84.51
-15 CoruÒa, A	Females	2007	84.04
-15 CoruÒa, A	Females	2006	84.11
-15 CoruÒa, A	Females	2005	84.00
-15 CoruÒa, A	Females	2004	83.82
-15 CoruÒa, A	Females	2003	82.98
-15 CoruÒa, A	Females	2002	83.56
-15 CoruÒa, A	Females	2001	83.20
-15 CoruÒa, A	Females	2000	82.70
-15 CoruÒa, A	Females	1999	82.56
-15 CoruÒa, A	Females	1998	82.46
-15 CoruÒa, A	Females	1997	82.22
-15 CoruÒa, A	Females	1996	81.80
-15 CoruÒa, A	Females	1995	81.63
-15 CoruÒa, A	Females	1994	81.61
-15 CoruÒa, A	Females	1993	81.13
-15 CoruÒa, A	Females	1992	80.75
-15 CoruÒa, A	Females	1991	80.62
-15 CoruÒa, A	Females	1990	79.97
-15 CoruÒa, A	Females	1989	80.00
-15 CoruÒa, A	Females	1988	80.01
-15 CoruÒa, A	Females	1987	79.71
-15 CoruÒa, A	Females	1986	79.15
-15 CoruÒa, A	Females	1985	79.20
-15 CoruÒa, A	Females	1984	79.33
-15 CoruÒa, A	Females	1983	78.72
-15 CoruÒa, A	Females	1982	78.99
-15 CoruÒa, A	Females	1981	78.11
-15 CoruÒa, A	Females	1980	78.03
-15 CoruÒa, A	Females	1979	77.50
-15 CoruÒa, A	Females	1978	76.87
-15 CoruÒa, A	Females	1977	76.42
-15 CoruÒa, A	Females	1976	76.39
-15 CoruÒa, A	Females	1975	75.78
+14 C√≥rdoba	Both genders	2025	83.29
+14 C√≥rdoba	Both genders	2024	83.18
+14 C√≥rdoba	Both genders	2023	82.63
+14 C√≥rdoba	Both genders	2022	81.94
+14 C√≥rdoba	Both genders	2021	82.12
+14 C√≥rdoba	Both genders	2020	82.25
+14 C√≥rdoba	Both genders	2019	82.75
+14 C√≥rdoba	Both genders	2018	82.51
+14 C√≥rdoba	Both genders	2017	82.22
+14 C√≥rdoba	Both genders	2016	82.49
+14 C√≥rdoba	Both genders	2015	82.01
+14 C√≥rdoba	Both genders	2014	82.39
+14 C√≥rdoba	Both genders	2013	82.11
+14 C√≥rdoba	Both genders	2012	81.46
+14 C√≥rdoba	Both genders	2011	81.67
+14 C√≥rdoba	Both genders	2010	81.55
+14 C√≥rdoba	Both genders	2009	81.06
+14 C√≥rdoba	Both genders	2008	80.74
+14 C√≥rdoba	Both genders	2007	80.38
+14 C√≥rdoba	Both genders	2006	80.49
+14 C√≥rdoba	Both genders	2005	79.65
+14 C√≥rdoba	Both genders	2004	79.76
+14 C√≥rdoba	Both genders	2003	79.20
+14 C√≥rdoba	Both genders	2002	79.06
+14 C√≥rdoba	Both genders	2001	79.32
+14 C√≥rdoba	Both genders	2000	79.20
+14 C√≥rdoba	Both genders	1999	78.55
+14 C√≥rdoba	Both genders	1998	78.28
+14 C√≥rdoba	Both genders	1997	78.80
+14 C√≥rdoba	Both genders	1996	78.09
+14 C√≥rdoba	Both genders	1995	77.65
+14 C√≥rdoba	Both genders	1994	77.74
+14 C√≥rdoba	Both genders	1993	77.11
+14 C√≥rdoba	Both genders	1992	77.66
+14 C√≥rdoba	Both genders	1991	76.82
+14 C√≥rdoba	Both genders	1990	76.63
+14 C√≥rdoba	Both genders	1989	76.65
+14 C√≥rdoba	Both genders	1988	76.77
+14 C√≥rdoba	Both genders	1987	76.55
+14 C√≥rdoba	Both genders	1986	76.33
+14 C√≥rdoba	Both genders	1985	76.13
+14 C√≥rdoba	Both genders	1984	76.11
+14 C√≥rdoba	Both genders	1983	76.17
+14 C√≥rdoba	Both genders	1982	76.12
+14 C√≥rdoba	Both genders	1981	75.19
+14 C√≥rdoba	Both genders	1980	75.01
+14 C√≥rdoba	Both genders	1979	75.01
+14 C√≥rdoba	Both genders	1978	74.42
+14 C√≥rdoba	Both genders	1977	74.53
+14 C√≥rdoba	Both genders	1976	73.94
+14 C√≥rdoba	Both genders	1975	73.60
+14 C√≥rdoba	Males	2025	80.62
+14 C√≥rdoba	Males	2024	80.39
+14 C√≥rdoba	Males	2023	80.00
+14 C√≥rdoba	Males	2022	79.02
+14 C√≥rdoba	Males	2021	79.07
+14 C√≥rdoba	Males	2020	79.54
+14 C√≥rdoba	Males	2019	79.99
+14 C√≥rdoba	Males	2018	79.73
+14 C√≥rdoba	Males	2017	79.16
+14 C√≥rdoba	Males	2016	79.36
+14 C√≥rdoba	Males	2015	79.16
+14 C√≥rdoba	Males	2014	79.21
+14 C√≥rdoba	Males	2013	79.07
+14 C√≥rdoba	Males	2012	78.45
+14 C√≥rdoba	Males	2011	78.71
+14 C√≥rdoba	Males	2010	78.38
+14 C√≥rdoba	Males	2009	77.88
+14 C√≥rdoba	Males	2008	77.59
+14 C√≥rdoba	Males	2007	77.21
+14 C√≥rdoba	Males	2006	77.17
+14 C√≥rdoba	Males	2005	76.26
+14 C√≥rdoba	Males	2004	76.47
+14 C√≥rdoba	Males	2003	75.89
+14 C√≥rdoba	Males	2002	75.90
+14 C√≥rdoba	Males	2001	76.03
+14 C√≥rdoba	Males	2000	76.05
+14 C√≥rdoba	Males	1999	75.18
+14 C√≥rdoba	Males	1998	74.97
+14 C√≥rdoba	Males	1997	75.52
+14 C√≥rdoba	Males	1996	74.49
+14 C√≥rdoba	Males	1995	74.10
+14 C√≥rdoba	Males	1994	74.19
+14 C√≥rdoba	Males	1993	73.28
+14 C√≥rdoba	Males	1992	74.20
+14 C√≥rdoba	Males	1991	73.28
+14 C√≥rdoba	Males	1990	73.07
+14 C√≥rdoba	Males	1989	73.31
+14 C√≥rdoba	Males	1988	73.77
+14 C√≥rdoba	Males	1987	73.35
+14 C√≥rdoba	Males	1986	73.10
+14 C√≥rdoba	Males	1985	73.04
+14 C√≥rdoba	Males	1984	72.70
+14 C√≥rdoba	Males	1983	73.19
+14 C√≥rdoba	Males	1982	72.92
+14 C√≥rdoba	Males	1981	72.16
+14 C√≥rdoba	Males	1980	71.96
+14 C√≥rdoba	Males	1979	72.10
+14 C√≥rdoba	Males	1978	71.47
+14 C√≥rdoba	Males	1977	71.25
+14 C√≥rdoba	Males	1976	70.89
+14 C√≥rdoba	Males	1975	70.89
+14 C√≥rdoba	Females	2025	85.88
+14 C√≥rdoba	Females	2024	85.88
+14 C√≥rdoba	Females	2023	85.18
+14 C√≥rdoba	Females	2022	84.85
+14 C√≥rdoba	Females	2021	85.18
+14 C√≥rdoba	Females	2020	84.90
+14 C√≥rdoba	Females	2019	85.44
+14 C√≥rdoba	Females	2018	85.23
+14 C√≥rdoba	Females	2017	85.26
+14 C√≥rdoba	Females	2016	85.57
+14 C√≥rdoba	Females	2015	84.79
+14 C√≥rdoba	Females	2014	85.51
+14 C√≥rdoba	Females	2013	85.08
+14 C√≥rdoba	Females	2012	84.41
+14 C√≥rdoba	Females	2011	84.56
+14 C√≥rdoba	Females	2010	84.67
+14 C√≥rdoba	Females	2009	84.18
+14 C√≥rdoba	Females	2008	83.85
+14 C√≥rdoba	Females	2007	83.52
+14 C√≥rdoba	Females	2006	83.79
+14 C√≥rdoba	Females	2005	83.05
+14 C√≥rdoba	Females	2004	83.01
+14 C√≥rdoba	Females	2003	82.51
+14 C√≥rdoba	Females	2002	82.18
+14 C√≥rdoba	Females	2001	82.55
+14 C√≥rdoba	Females	2000	82.25
+14 C√≥rdoba	Females	1999	81.90
+14 C√≥rdoba	Females	1998	81.56
+14 C√≥rdoba	Females	1997	82.03
+14 C√≥rdoba	Females	1996	81.69
+14 C√≥rdoba	Females	1995	81.20
+14 C√≥rdoba	Females	1994	81.28
+14 C√≥rdoba	Females	1993	80.97
+14 C√≥rdoba	Females	1992	81.07
+14 C√≥rdoba	Females	1991	80.34
+14 C√≥rdoba	Females	1990	80.15
+14 C√≥rdoba	Females	1989	79.94
+14 C√≥rdoba	Females	1988	79.65
+14 C√≥rdoba	Females	1987	79.64
+14 C√≥rdoba	Females	1986	79.46
+14 C√≥rdoba	Females	1985	79.13
+14 C√≥rdoba	Females	1984	79.41
+14 C√≥rdoba	Females	1983	78.99
+14 C√≥rdoba	Females	1982	79.19
+14 C√≥rdoba	Females	1981	78.09
+14 C√≥rdoba	Females	1980	77.92
+14 C√≥rdoba	Females	1979	77.72
+14 C√≥rdoba	Females	1978	77.20
+14 C√≥rdoba	Females	1977	77.67
+14 C√≥rdoba	Females	1976	76.86
+14 C√≥rdoba	Females	1975	76.14
+15 Coru√±a, A	Both genders	2025	84.08
+15 Coru√±a, A	Both genders	2024	84.10
+15 Coru√±a, A	Both genders	2023	83.72
+15 Coru√±a, A	Both genders	2022	83.11
+15 Coru√±a, A	Both genders	2021	83.14
+15 Coru√±a, A	Both genders	2020	83.43
+15 Coru√±a, A	Both genders	2019	83.35
+15 Coru√±a, A	Both genders	2018	82.76
+15 Coru√±a, A	Both genders	2017	82.92
+15 Coru√±a, A	Both genders	2016	82.53
+15 Coru√±a, A	Both genders	2015	82.32
+15 Coru√±a, A	Both genders	2014	82.62
+15 Coru√±a, A	Both genders	2013	82.34
+15 Coru√±a, A	Both genders	2012	82.22
+15 Coru√±a, A	Both genders	2011	81.96
+15 Coru√±a, A	Both genders	2010	81.69
+15 Coru√±a, A	Both genders	2009	81.16
+15 Coru√±a, A	Both genders	2008	81.07
+15 Coru√±a, A	Both genders	2007	80.54
+15 Coru√±a, A	Both genders	2006	80.66
+15 Coru√±a, A	Both genders	2005	80.29
+15 Coru√±a, A	Both genders	2004	80.33
+15 Coru√±a, A	Both genders	2003	79.56
+15 Coru√±a, A	Both genders	2002	80.03
+15 Coru√±a, A	Both genders	2001	79.75
+15 Coru√±a, A	Both genders	2000	79.10
+15 Coru√±a, A	Both genders	1999	78.78
+15 Coru√±a, A	Both genders	1998	78.86
+15 Coru√±a, A	Both genders	1997	78.52
+15 Coru√±a, A	Both genders	1996	77.62
+15 Coru√±a, A	Both genders	1995	77.67
+15 Coru√±a, A	Both genders	1994	77.54
+15 Coru√±a, A	Both genders	1993	77.25
+15 Coru√±a, A	Both genders	1992	77.04
+15 Coru√±a, A	Both genders	1991	76.65
+15 Coru√±a, A	Both genders	1990	76.23
+15 Coru√±a, A	Both genders	1989	76.49
+15 Coru√±a, A	Both genders	1988	76.10
+15 Coru√±a, A	Both genders	1987	76.19
+15 Coru√±a, A	Both genders	1986	75.75
+15 Coru√±a, A	Both genders	1985	75.76
+15 Coru√±a, A	Both genders	1984	75.88
+15 Coru√±a, A	Both genders	1983	75.69
+15 Coru√±a, A	Both genders	1982	75.39
+15 Coru√±a, A	Both genders	1981	74.97
+15 Coru√±a, A	Both genders	1980	75.05
+15 Coru√±a, A	Both genders	1979	74.33
+15 Coru√±a, A	Both genders	1978	73.79
+15 Coru√±a, A	Both genders	1977	73.24
+15 Coru√±a, A	Both genders	1976	73.24
+15 Coru√±a, A	Both genders	1975	72.69
+15 Coru√±a, A	Males	2025	81.33
+15 Coru√±a, A	Males	2024	81.17
+15 Coru√±a, A	Males	2023	80.78
+15 Coru√±a, A	Males	2022	80.13
+15 Coru√±a, A	Males	2021	80.28
+15 Coru√±a, A	Males	2020	80.48
+15 Coru√±a, A	Males	2019	80.51
+15 Coru√±a, A	Males	2018	79.74
+15 Coru√±a, A	Males	2017	79.96
+15 Coru√±a, A	Males	2016	79.17
+15 Coru√±a, A	Males	2015	79.25
+15 Coru√±a, A	Males	2014	79.42
+15 Coru√±a, A	Males	2013	79.38
+15 Coru√±a, A	Males	2012	79.04
+15 Coru√±a, A	Males	2011	78.66
+15 Coru√±a, A	Males	2010	78.40
+15 Coru√±a, A	Males	2009	77.85
+15 Coru√±a, A	Males	2008	77.53
+15 Coru√±a, A	Males	2007	76.95
+15 Coru√±a, A	Males	2006	77.09
+15 Coru√±a, A	Males	2005	76.51
+15 Coru√±a, A	Males	2004	76.71
+15 Coru√±a, A	Males	2003	76.03
+15 Coru√±a, A	Males	2002	76.36
+15 Coru√±a, A	Males	2001	76.14
+15 Coru√±a, A	Males	2000	75.38
+15 Coru√±a, A	Males	1999	74.93
+15 Coru√±a, A	Males	1998	75.13
+15 Coru√±a, A	Males	1997	74.70
+15 Coru√±a, A	Males	1996	73.41
+15 Coru√±a, A	Males	1995	73.63
+15 Coru√±a, A	Males	1994	73.40
+15 Coru√±a, A	Males	1993	73.27
+15 Coru√±a, A	Males	1992	73.22
+15 Coru√±a, A	Males	1991	72.60
+15 Coru√±a, A	Males	1990	72.38
+15 Coru√±a, A	Males	1989	72.82
+15 Coru√±a, A	Males	1988	72.11
+15 Coru√±a, A	Males	1987	72.49
+15 Coru√±a, A	Males	1986	72.15
+15 Coru√±a, A	Males	1985	72.13
+15 Coru√±a, A	Males	1984	72.23
+15 Coru√±a, A	Males	1983	72.38
+15 Coru√±a, A	Males	1982	71.59
+15 Coru√±a, A	Males	1981	71.59
+15 Coru√±a, A	Males	1980	71.77
+15 Coru√±a, A	Males	1979	70.91
+15 Coru√±a, A	Males	1978	70.44
+15 Coru√±a, A	Males	1977	69.78
+15 Coru√±a, A	Males	1976	69.82
+15 Coru√±a, A	Males	1975	69.33
+15 Coru√±a, A	Females	2025	86.67
+15 Coru√±a, A	Females	2024	86.88
+15 Coru√±a, A	Females	2023	86.53
+15 Coru√±a, A	Females	2022	85.99
+15 Coru√±a, A	Females	2021	85.88
+15 Coru√±a, A	Females	2020	86.25
+15 Coru√±a, A	Females	2019	86.04
+15 Coru√±a, A	Females	2018	85.67
+15 Coru√±a, A	Females	2017	85.74
+15 Coru√±a, A	Females	2016	85.83
+15 Coru√±a, A	Females	2015	85.28
+15 Coru√±a, A	Females	2014	85.72
+15 Coru√±a, A	Females	2013	85.17
+15 Coru√±a, A	Females	2012	85.29
+15 Coru√±a, A	Females	2011	85.13
+15 Coru√±a, A	Females	2010	84.88
+15 Coru√±a, A	Females	2009	84.36
+15 Coru√±a, A	Females	2008	84.51
+15 Coru√±a, A	Females	2007	84.04
+15 Coru√±a, A	Females	2006	84.11
+15 Coru√±a, A	Females	2005	84.00
+15 Coru√±a, A	Females	2004	83.82
+15 Coru√±a, A	Females	2003	82.98
+15 Coru√±a, A	Females	2002	83.56
+15 Coru√±a, A	Females	2001	83.20
+15 Coru√±a, A	Females	2000	82.70
+15 Coru√±a, A	Females	1999	82.56
+15 Coru√±a, A	Females	1998	82.46
+15 Coru√±a, A	Females	1997	82.22
+15 Coru√±a, A	Females	1996	81.80
+15 Coru√±a, A	Females	1995	81.63
+15 Coru√±a, A	Females	1994	81.61
+15 Coru√±a, A	Females	1993	81.13
+15 Coru√±a, A	Females	1992	80.75
+15 Coru√±a, A	Females	1991	80.62
+15 Coru√±a, A	Females	1990	79.97
+15 Coru√±a, A	Females	1989	80.00
+15 Coru√±a, A	Females	1988	80.01
+15 Coru√±a, A	Females	1987	79.71
+15 Coru√±a, A	Females	1986	79.15
+15 Coru√±a, A	Females	1985	79.20
+15 Coru√±a, A	Females	1984	79.33
+15 Coru√±a, A	Females	1983	78.72
+15 Coru√±a, A	Females	1982	78.99
+15 Coru√±a, A	Females	1981	78.11
+15 Coru√±a, A	Females	1980	78.03
+15 Coru√±a, A	Females	1979	77.50
+15 Coru√±a, A	Females	1978	76.87
+15 Coru√±a, A	Females	1977	76.42
+15 Coru√±a, A	Females	1976	76.39
+15 Coru√±a, A	Females	1975	75.78
+16 Cuenca	Both genders	2025	83.23
 16 Cuenca	Both genders	2024	83.70
 16 Cuenca	Both genders	2023	83.30
 16 Cuenca	Both genders	2022	83.09
@@ -2749,6 +2804,7 @@ Provinces	Sex	Period	Total
 16 Cuenca	Both genders	1977	75.34
 16 Cuenca	Both genders	1976	75.38
 16 Cuenca	Both genders	1975	74.98
+16 Cuenca	Males	2025	80.72
 16 Cuenca	Males	2024	81.16
 16 Cuenca	Males	2023	80.70
 16 Cuenca	Males	2022	80.96
@@ -2799,6 +2855,7 @@ Provinces	Sex	Period	Total
 16 Cuenca	Males	1977	72.98
 16 Cuenca	Males	1976	73.32
 16 Cuenca	Males	1975	73.11
+16 Cuenca	Females	2025	85.92
 16 Cuenca	Females	2024	86.41
 16 Cuenca	Females	2023	86.12
 16 Cuenca	Females	2022	85.35
@@ -2849,6 +2906,7 @@ Provinces	Sex	Period	Total
 16 Cuenca	Females	1977	77.80
 16 Cuenca	Females	1976	77.53
 16 Cuenca	Females	1975	76.89
+20 Gipuzkoa	Both genders	2025	84.43
 20 Gipuzkoa	Both genders	2024	84.49
 20 Gipuzkoa	Both genders	2023	84.15
 20 Gipuzkoa	Both genders	2022	83.39
@@ -2899,6 +2957,7 @@ Provinces	Sex	Period	Total
 20 Gipuzkoa	Both genders	1977	73.76
 20 Gipuzkoa	Both genders	1976	73.00
 20 Gipuzkoa	Both genders	1975	72.76
+20 Gipuzkoa	Males	2025	81.78
 20 Gipuzkoa	Males	2024	81.64
 20 Gipuzkoa	Males	2023	81.34
 20 Gipuzkoa	Males	2022	80.37
@@ -2949,6 +3008,7 @@ Provinces	Sex	Period	Total
 20 Gipuzkoa	Males	1977	70.21
 20 Gipuzkoa	Males	1976	69.69
 20 Gipuzkoa	Males	1975	69.60
+20 Gipuzkoa	Females	2025	86.96
 20 Gipuzkoa	Females	2024	87.24
 20 Gipuzkoa	Females	2023	86.86
 20 Gipuzkoa	Females	2022	86.35
@@ -2999,6 +3059,7 @@ Provinces	Sex	Period	Total
 20 Gipuzkoa	Females	1977	77.29
 20 Gipuzkoa	Females	1976	76.30
 20 Gipuzkoa	Females	1975	75.88
+17 Girona	Both genders	2025	84.14
 17 Girona	Both genders	2024	83.83
 17 Girona	Both genders	2023	83.50
 17 Girona	Both genders	2022	83.02
@@ -3049,6 +3110,7 @@ Provinces	Sex	Period	Total
 17 Girona	Both genders	1977	74.14
 17 Girona	Both genders	1976	73.11
 17 Girona	Both genders	1975	72.94
+17 Girona	Males	2025	81.46
 17 Girona	Males	2024	81.20
 17 Girona	Males	2023	80.88
 17 Girona	Males	2022	80.42
@@ -3099,6 +3161,7 @@ Provinces	Sex	Period	Total
 17 Girona	Males	1977	71.38
 17 Girona	Males	1976	70.65
 17 Girona	Males	1975	70.67
+17 Girona	Females	2025	86.87
 17 Girona	Females	2024	86.47
 17 Girona	Females	2023	86.17
 17 Girona	Females	2022	85.68
@@ -3149,6 +3212,7 @@ Provinces	Sex	Period	Total
 17 Girona	Females	1977	76.93
 17 Girona	Females	1976	75.56
 17 Girona	Females	1975	75.19
+18 Granada	Both genders	2025	83.46
 18 Granada	Both genders	2024	83.42
 18 Granada	Both genders	2023	82.94
 18 Granada	Both genders	2022	82.67
@@ -3199,6 +3263,7 @@ Provinces	Sex	Period	Total
 18 Granada	Both genders	1977	73.75
 18 Granada	Both genders	1976	73.10
 18 Granada	Both genders	1975	72.78
+18 Granada	Males	2025	80.94
 18 Granada	Males	2024	80.83
 18 Granada	Males	2023	80.32
 18 Granada	Males	2022	80.10
@@ -3249,6 +3314,7 @@ Provinces	Sex	Period	Total
 18 Granada	Males	1977	71.15
 18 Granada	Males	1976	70.65
 18 Granada	Males	1975	70.41
+18 Granada	Females	2025	85.92
 18 Granada	Females	2024	85.95
 18 Granada	Females	2023	85.52
 18 Granada	Females	2022	85.23
@@ -3299,6 +3365,7 @@ Provinces	Sex	Period	Total
 18 Granada	Females	1977	76.24
 18 Granada	Females	1976	75.43
 18 Granada	Females	1975	75.02
+19 Guadalajara	Both genders	2025	85.18
 19 Guadalajara	Both genders	2024	84.56
 19 Guadalajara	Both genders	2023	84.71
 19 Guadalajara	Both genders	2022	83.72
@@ -3349,6 +3416,7 @@ Provinces	Sex	Period	Total
 19 Guadalajara	Both genders	1977	76.48
 19 Guadalajara	Both genders	1976	75.85
 19 Guadalajara	Both genders	1975	74.95
+19 Guadalajara	Males	2025	83.07
 19 Guadalajara	Males	2024	82.53
 19 Guadalajara	Males	2023	82.52
 19 Guadalajara	Males	2022	81.91
@@ -3399,6 +3467,7 @@ Provinces	Sex	Period	Total
 19 Guadalajara	Males	1977	75.32
 19 Guadalajara	Males	1976	73.79
 19 Guadalajara	Males	1975	73.38
+19 Guadalajara	Females	2025	87.31
 19 Guadalajara	Females	2024	86.67
 19 Guadalajara	Females	2023	87.04
 19 Guadalajara	Females	2022	85.58
@@ -3449,6 +3518,7 @@ Provinces	Sex	Period	Total
 19 Guadalajara	Females	1977	77.69
 19 Guadalajara	Females	1976	78.08
 19 Guadalajara	Females	1975	76.66
+21 Huelva	Both genders	2025	82.15
 21 Huelva	Both genders	2024	82.42
 21 Huelva	Both genders	2023	81.83
 21 Huelva	Both genders	2022	81.59
@@ -3499,6 +3569,7 @@ Provinces	Sex	Period	Total
 21 Huelva	Both genders	1977	73.31
 21 Huelva	Both genders	1976	72.43
 21 Huelva	Both genders	1975	72.27
+21 Huelva	Males	2025	79.35
 21 Huelva	Males	2024	79.57
 21 Huelva	Males	2023	79.37
 21 Huelva	Males	2022	78.70
@@ -3549,6 +3620,7 @@ Provinces	Sex	Period	Total
 21 Huelva	Males	1977	69.97
 21 Huelva	Males	1976	69.18
 21 Huelva	Males	1975	68.54
+21 Huelva	Females	2025	85.05
 21 Huelva	Females	2024	85.34
 21 Huelva	Females	2023	84.34
 21 Huelva	Females	2022	84.57
@@ -3599,6 +3671,7 @@ Provinces	Sex	Period	Total
 21 Huelva	Females	1977	76.57
 21 Huelva	Females	1976	75.61
 21 Huelva	Females	1975	75.99
+22 Huesca	Both genders	2025	84.76
 22 Huesca	Both genders	2024	84.07
 22 Huesca	Both genders	2023	84.41
 22 Huesca	Both genders	2022	82.94
@@ -3649,6 +3722,7 @@ Provinces	Sex	Period	Total
 22 Huesca	Both genders	1977	76.23
 22 Huesca	Both genders	1976	75.69
 22 Huesca	Both genders	1975	74.84
+22 Huesca	Males	2025	82.28
 22 Huesca	Males	2024	81.81
 22 Huesca	Males	2023	81.69
 22 Huesca	Males	2022	80.13
@@ -3699,6 +3773,7 @@ Provinces	Sex	Period	Total
 22 Huesca	Males	1977	74.28
 22 Huesca	Males	1976	73.72
 22 Huesca	Males	1975	73.53
+22 Huesca	Females	2025	87.38
 22 Huesca	Females	2024	86.44
 22 Huesca	Females	2023	87.29
 22 Huesca	Females	2022	86.02
@@ -3749,306 +3824,313 @@ Provinces	Sex	Period	Total
 22 Huesca	Females	1977	78.32
 22 Huesca	Females	1976	77.81
 22 Huesca	Females	1975	76.24
-23 JaÈn	Both genders	2024	82.80
-23 JaÈn	Both genders	2023	82.68
-23 JaÈn	Both genders	2022	81.72
-23 JaÈn	Both genders	2021	81.80
-23 JaÈn	Both genders	2020	81.35
-23 JaÈn	Both genders	2019	82.28
-23 JaÈn	Both genders	2018	81.92
-23 JaÈn	Both genders	2017	82.09
-23 JaÈn	Both genders	2016	81.96
-23 JaÈn	Both genders	2015	81.57
-23 JaÈn	Both genders	2014	81.94
-23 JaÈn	Both genders	2013	81.73
-23 JaÈn	Both genders	2012	81.35
-23 JaÈn	Both genders	2011	80.97
-23 JaÈn	Both genders	2010	81.32
-23 JaÈn	Both genders	2009	80.33
-23 JaÈn	Both genders	2008	80.28
-23 JaÈn	Both genders	2007	79.80
-23 JaÈn	Both genders	2006	80.34
-23 JaÈn	Both genders	2005	79.47
-23 JaÈn	Both genders	2004	79.36
-23 JaÈn	Both genders	2003	79.02
-23 JaÈn	Both genders	2002	79.24
-23 JaÈn	Both genders	2001	79.11
-23 JaÈn	Both genders	2000	78.61
-23 JaÈn	Both genders	1999	78.39
-23 JaÈn	Both genders	1998	78.04
-23 JaÈn	Both genders	1997	78.38
-23 JaÈn	Both genders	1996	78.29
-23 JaÈn	Both genders	1995	78.13
-23 JaÈn	Both genders	1994	77.83
-23 JaÈn	Both genders	1993	77.55
-23 JaÈn	Both genders	1992	77.86
-23 JaÈn	Both genders	1991	77.27
-23 JaÈn	Both genders	1990	76.64
-23 JaÈn	Both genders	1989	76.71
-23 JaÈn	Both genders	1988	76.29
-23 JaÈn	Both genders	1987	76.40
-23 JaÈn	Both genders	1986	75.93
-23 JaÈn	Both genders	1985	76.17
-23 JaÈn	Both genders	1984	76.07
-23 JaÈn	Both genders	1983	75.85
-23 JaÈn	Both genders	1982	76.05
-23 JaÈn	Both genders	1981	75.72
-23 JaÈn	Both genders	1980	75.64
-23 JaÈn	Both genders	1979	75.00
-23 JaÈn	Both genders	1978	74.64
-23 JaÈn	Both genders	1977	74.59
-23 JaÈn	Both genders	1976	73.54
-23 JaÈn	Both genders	1975	74.04
-23 JaÈn	Males	2024	80.19
-23 JaÈn	Males	2023	80.04
-23 JaÈn	Males	2022	79.03
-23 JaÈn	Males	2021	79.04
-23 JaÈn	Males	2020	78.56
-23 JaÈn	Males	2019	79.54
-23 JaÈn	Males	2018	79.20
-23 JaÈn	Males	2017	79.30
-23 JaÈn	Males	2016	78.92
-23 JaÈn	Males	2015	78.85
-23 JaÈn	Males	2014	79.13
-23 JaÈn	Males	2013	78.98
-23 JaÈn	Males	2012	78.50
-23 JaÈn	Males	2011	78.02
-23 JaÈn	Males	2010	78.29
-23 JaÈn	Males	2009	77.13
-23 JaÈn	Males	2008	77.59
-23 JaÈn	Males	2007	76.78
-23 JaÈn	Males	2006	77.28
-23 JaÈn	Males	2005	76.28
-23 JaÈn	Males	2004	76.21
-23 JaÈn	Males	2003	76.06
-23 JaÈn	Males	2002	75.98
-23 JaÈn	Males	2001	75.93
-23 JaÈn	Males	2000	75.30
-23 JaÈn	Males	1999	75.15
-23 JaÈn	Males	1998	74.66
-23 JaÈn	Males	1997	75.29
-23 JaÈn	Males	1996	75.16
-23 JaÈn	Males	1995	74.86
-23 JaÈn	Males	1994	74.56
-23 JaÈn	Males	1993	74.09
-23 JaÈn	Males	1992	74.82
-23 JaÈn	Males	1991	74.17
-23 JaÈn	Males	1990	73.36
-23 JaÈn	Males	1989	73.81
-23 JaÈn	Males	1988	73.54
-23 JaÈn	Males	1987	73.50
-23 JaÈn	Males	1986	73.27
-23 JaÈn	Males	1985	73.33
-23 JaÈn	Males	1984	73.44
-23 JaÈn	Males	1983	73.39
-23 JaÈn	Males	1982	73.47
-23 JaÈn	Males	1981	73.35
-23 JaÈn	Males	1980	72.93
-23 JaÈn	Males	1979	72.46
-23 JaÈn	Males	1978	72.12
-23 JaÈn	Males	1977	72.02
-23 JaÈn	Males	1976	71.12
-23 JaÈn	Males	1975	71.45
-23 JaÈn	Females	2024	85.40
-23 JaÈn	Females	2023	85.32
-23 JaÈn	Females	2022	84.44
-23 JaÈn	Females	2021	84.58
-23 JaÈn	Females	2020	84.19
-23 JaÈn	Females	2019	85.00
-23 JaÈn	Females	2018	84.67
-23 JaÈn	Females	2017	84.89
-23 JaÈn	Females	2016	85.06
-23 JaÈn	Females	2015	84.31
-23 JaÈn	Females	2014	84.74
-23 JaÈn	Females	2013	84.47
-23 JaÈn	Females	2012	84.24
-23 JaÈn	Females	2011	83.96
-23 JaÈn	Females	2010	84.42
-23 JaÈn	Females	2009	83.64
-23 JaÈn	Females	2008	83.00
-23 JaÈn	Females	2007	82.89
-23 JaÈn	Females	2006	83.45
-23 JaÈn	Females	2005	82.77
-23 JaÈn	Females	2004	82.58
-23 JaÈn	Females	2003	82.01
-23 JaÈn	Females	2002	82.59
-23 JaÈn	Females	2001	82.34
-23 JaÈn	Females	2000	82.00
-23 JaÈn	Females	1999	81.71
-23 JaÈn	Females	1998	81.57
-23 JaÈn	Females	1997	81.50
-23 JaÈn	Females	1996	81.47
-23 JaÈn	Females	1995	81.48
-23 JaÈn	Females	1994	81.19
-23 JaÈn	Females	1993	81.12
-23 JaÈn	Females	1992	80.93
-23 JaÈn	Females	1991	80.41
-23 JaÈn	Females	1990	79.99
-23 JaÈn	Females	1989	79.62
-23 JaÈn	Females	1988	79.02
-23 JaÈn	Females	1987	79.29
-23 JaÈn	Females	1986	78.54
-23 JaÈn	Females	1985	78.98
-23 JaÈn	Females	1984	78.67
-23 JaÈn	Females	1983	78.24
-23 JaÈn	Females	1982	78.59
-23 JaÈn	Females	1981	78.01
-23 JaÈn	Females	1980	78.30
-23 JaÈn	Females	1979	77.49
-23 JaÈn	Females	1978	77.13
-23 JaÈn	Females	1977	77.10
-23 JaÈn	Females	1976	75.92
-23 JaÈn	Females	1975	76.60
-24 LeÛn	Both genders	2024	83.90
-24 LeÛn	Both genders	2023	84.20
-24 LeÛn	Both genders	2022	83.29
-24 LeÛn	Both genders	2021	83.49
-24 LeÛn	Both genders	2020	82.48
-24 LeÛn	Both genders	2019	83.62
-24 LeÛn	Both genders	2018	83.56
-24 LeÛn	Both genders	2017	83.69
-24 LeÛn	Both genders	2016	83.48
-24 LeÛn	Both genders	2015	83.26
-24 LeÛn	Both genders	2014	83.12
-24 LeÛn	Both genders	2013	82.73
-24 LeÛn	Both genders	2012	82.91
-24 LeÛn	Both genders	2011	82.97
-24 LeÛn	Both genders	2010	82.58
-24 LeÛn	Both genders	2009	82.57
-24 LeÛn	Both genders	2008	81.78
-24 LeÛn	Both genders	2007	81.18
-24 LeÛn	Both genders	2006	81.56
-24 LeÛn	Both genders	2005	81.04
-24 LeÛn	Both genders	2004	80.94
-24 LeÛn	Both genders	2003	80.82
-24 LeÛn	Both genders	2002	80.84
-24 LeÛn	Both genders	2001	80.45
-24 LeÛn	Both genders	2000	80.34
-24 LeÛn	Both genders	1999	80.22
-24 LeÛn	Both genders	1998	79.88
-24 LeÛn	Both genders	1997	79.72
-24 LeÛn	Both genders	1996	79.45
-24 LeÛn	Both genders	1995	79.51
-24 LeÛn	Both genders	1994	79.09
-24 LeÛn	Both genders	1993	78.83
-24 LeÛn	Both genders	1992	78.71
-24 LeÛn	Both genders	1991	78.21
-24 LeÛn	Both genders	1990	77.34
-24 LeÛn	Both genders	1989	77.49
-24 LeÛn	Both genders	1988	77.13
-24 LeÛn	Both genders	1987	76.37
-24 LeÛn	Both genders	1986	76.20
-24 LeÛn	Both genders	1985	76.11
-24 LeÛn	Both genders	1984	75.99
-24 LeÛn	Both genders	1983	75.33
-24 LeÛn	Both genders	1982	75.44
-24 LeÛn	Both genders	1981	74.50
-24 LeÛn	Both genders	1980	74.92
-24 LeÛn	Both genders	1979	73.98
-24 LeÛn	Both genders	1978	73.88
-24 LeÛn	Both genders	1977	73.43
-24 LeÛn	Both genders	1976	73.35
-24 LeÛn	Both genders	1975	73.31
-24 LeÛn	Males	2024	81.01
-24 LeÛn	Males	2023	81.46
-24 LeÛn	Males	2022	80.45
-24 LeÛn	Males	2021	80.59
-24 LeÛn	Males	2020	79.72
-24 LeÛn	Males	2019	80.90
-24 LeÛn	Males	2018	80.77
-24 LeÛn	Males	2017	81.01
-24 LeÛn	Males	2016	80.40
-24 LeÛn	Males	2015	80.78
-24 LeÛn	Males	2014	80.29
-24 LeÛn	Males	2013	79.90
-24 LeÛn	Males	2012	79.78
-24 LeÛn	Males	2011	79.90
-24 LeÛn	Males	2010	79.20
-24 LeÛn	Males	2009	79.23
-24 LeÛn	Males	2008	78.74
-24 LeÛn	Males	2007	77.75
-24 LeÛn	Males	2006	78.16
-24 LeÛn	Males	2005	77.51
-24 LeÛn	Males	2004	77.30
-24 LeÛn	Males	2003	77.01
-24 LeÛn	Males	2002	77.52
-24 LeÛn	Males	2001	76.84
-24 LeÛn	Males	2000	76.65
-24 LeÛn	Males	1999	76.76
-24 LeÛn	Males	1998	76.23
-24 LeÛn	Males	1997	76.11
-24 LeÛn	Males	1996	76.00
-24 LeÛn	Males	1995	76.33
-24 LeÛn	Males	1994	75.44
-24 LeÛn	Males	1993	74.91
-24 LeÛn	Males	1992	75.30
-24 LeÛn	Males	1991	74.77
-24 LeÛn	Males	1990	74.08
-24 LeÛn	Males	1989	74.44
-24 LeÛn	Males	1988	73.83
-24 LeÛn	Males	1987	72.88
-24 LeÛn	Males	1986	73.31
-24 LeÛn	Males	1985	73.15
-24 LeÛn	Males	1984	72.75
-24 LeÛn	Males	1983	72.44
-24 LeÛn	Males	1982	72.63
-24 LeÛn	Males	1981	71.36
-24 LeÛn	Males	1980	71.90
-24 LeÛn	Males	1979	71.11
-24 LeÛn	Males	1978	70.71
-24 LeÛn	Males	1977	70.94
-24 LeÛn	Males	1976	70.57
-24 LeÛn	Males	1975	70.48
-24 LeÛn	Females	2024	86.81
-24 LeÛn	Females	2023	86.91
-24 LeÛn	Females	2022	86.18
-24 LeÛn	Females	2021	86.46
-24 LeÛn	Females	2020	85.34
-24 LeÛn	Females	2019	86.33
-24 LeÛn	Females	2018	86.37
-24 LeÛn	Females	2017	86.35
-24 LeÛn	Females	2016	86.62
-24 LeÛn	Females	2015	85.71
-24 LeÛn	Females	2014	85.95
-24 LeÛn	Females	2013	85.55
-24 LeÛn	Females	2012	86.06
-24 LeÛn	Females	2011	86.07
-24 LeÛn	Females	2010	86.06
-24 LeÛn	Females	2009	85.98
-24 LeÛn	Females	2008	84.84
-24 LeÛn	Females	2007	84.72
-24 LeÛn	Females	2006	85.05
-24 LeÛn	Females	2005	84.68
-24 LeÛn	Females	2004	84.69
-24 LeÛn	Females	2003	84.77
-24 LeÛn	Females	2002	84.21
-24 LeÛn	Females	2001	84.15
-24 LeÛn	Females	2000	84.15
-24 LeÛn	Females	1999	83.76
-24 LeÛn	Females	1998	83.62
-24 LeÛn	Females	1997	83.42
-24 LeÛn	Females	1996	82.96
-24 LeÛn	Females	1995	82.68
-24 LeÛn	Females	1994	82.83
-24 LeÛn	Females	1993	82.92
-24 LeÛn	Females	1992	82.16
-24 LeÛn	Females	1991	81.73
-24 LeÛn	Females	1990	80.67
-24 LeÛn	Females	1989	80.59
-24 LeÛn	Females	1988	80.54
-24 LeÛn	Females	1987	79.96
-24 LeÛn	Females	1986	79.13
-24 LeÛn	Females	1985	79.11
-24 LeÛn	Females	1984	79.29
-24 LeÛn	Females	1983	78.23
-24 LeÛn	Females	1982	78.26
-24 LeÛn	Females	1981	77.68
-24 LeÛn	Females	1980	78.00
-24 LeÛn	Females	1979	76.90
-24 LeÛn	Females	1978	77.15
-24 LeÛn	Females	1977	75.91
-24 LeÛn	Females	1976	76.20
-24 LeÛn	Females	1975	76.17
+23 Ja√©n	Both genders	2025	82.93
+23 Ja√©n	Both genders	2024	82.80
+23 Ja√©n	Both genders	2023	82.68
+23 Ja√©n	Both genders	2022	81.72
+23 Ja√©n	Both genders	2021	81.80
+23 Ja√©n	Both genders	2020	81.35
+23 Ja√©n	Both genders	2019	82.28
+23 Ja√©n	Both genders	2018	81.92
+23 Ja√©n	Both genders	2017	82.09
+23 Ja√©n	Both genders	2016	81.96
+23 Ja√©n	Both genders	2015	81.57
+23 Ja√©n	Both genders	2014	81.94
+23 Ja√©n	Both genders	2013	81.73
+23 Ja√©n	Both genders	2012	81.35
+23 Ja√©n	Both genders	2011	80.97
+23 Ja√©n	Both genders	2010	81.32
+23 Ja√©n	Both genders	2009	80.33
+23 Ja√©n	Both genders	2008	80.28
+23 Ja√©n	Both genders	2007	79.80
+23 Ja√©n	Both genders	2006	80.34
+23 Ja√©n	Both genders	2005	79.47
+23 Ja√©n	Both genders	2004	79.36
+23 Ja√©n	Both genders	2003	79.02
+23 Ja√©n	Both genders	2002	79.24
+23 Ja√©n	Both genders	2001	79.11
+23 Ja√©n	Both genders	2000	78.61
+23 Ja√©n	Both genders	1999	78.39
+23 Ja√©n	Both genders	1998	78.04
+23 Ja√©n	Both genders	1997	78.38
+23 Ja√©n	Both genders	1996	78.29
+23 Ja√©n	Both genders	1995	78.13
+23 Ja√©n	Both genders	1994	77.83
+23 Ja√©n	Both genders	1993	77.55
+23 Ja√©n	Both genders	1992	77.86
+23 Ja√©n	Both genders	1991	77.27
+23 Ja√©n	Both genders	1990	76.64
+23 Ja√©n	Both genders	1989	76.71
+23 Ja√©n	Both genders	1988	76.29
+23 Ja√©n	Both genders	1987	76.40
+23 Ja√©n	Both genders	1986	75.93
+23 Ja√©n	Both genders	1985	76.17
+23 Ja√©n	Both genders	1984	76.07
+23 Ja√©n	Both genders	1983	75.85
+23 Ja√©n	Both genders	1982	76.05
+23 Ja√©n	Both genders	1981	75.72
+23 Ja√©n	Both genders	1980	75.64
+23 Ja√©n	Both genders	1979	75.00
+23 Ja√©n	Both genders	1978	74.64
+23 Ja√©n	Both genders	1977	74.59
+23 Ja√©n	Both genders	1976	73.54
+23 Ja√©n	Both genders	1975	74.04
+23 Ja√©n	Males	2025	80.21
+23 Ja√©n	Males	2024	80.19
+23 Ja√©n	Males	2023	80.04
+23 Ja√©n	Males	2022	79.03
+23 Ja√©n	Males	2021	79.04
+23 Ja√©n	Males	2020	78.56
+23 Ja√©n	Males	2019	79.54
+23 Ja√©n	Males	2018	79.20
+23 Ja√©n	Males	2017	79.30
+23 Ja√©n	Males	2016	78.92
+23 Ja√©n	Males	2015	78.85
+23 Ja√©n	Males	2014	79.13
+23 Ja√©n	Males	2013	78.98
+23 Ja√©n	Males	2012	78.50
+23 Ja√©n	Males	2011	78.02
+23 Ja√©n	Males	2010	78.29
+23 Ja√©n	Males	2009	77.13
+23 Ja√©n	Males	2008	77.59
+23 Ja√©n	Males	2007	76.78
+23 Ja√©n	Males	2006	77.28
+23 Ja√©n	Males	2005	76.28
+23 Ja√©n	Males	2004	76.21
+23 Ja√©n	Males	2003	76.06
+23 Ja√©n	Males	2002	75.98
+23 Ja√©n	Males	2001	75.93
+23 Ja√©n	Males	2000	75.30
+23 Ja√©n	Males	1999	75.15
+23 Ja√©n	Males	1998	74.66
+23 Ja√©n	Males	1997	75.29
+23 Ja√©n	Males	1996	75.16
+23 Ja√©n	Males	1995	74.86
+23 Ja√©n	Males	1994	74.56
+23 Ja√©n	Males	1993	74.09
+23 Ja√©n	Males	1992	74.82
+23 Ja√©n	Males	1991	74.17
+23 Ja√©n	Males	1990	73.36
+23 Ja√©n	Males	1989	73.81
+23 Ja√©n	Males	1988	73.54
+23 Ja√©n	Males	1987	73.50
+23 Ja√©n	Males	1986	73.27
+23 Ja√©n	Males	1985	73.33
+23 Ja√©n	Males	1984	73.44
+23 Ja√©n	Males	1983	73.39
+23 Ja√©n	Males	1982	73.47
+23 Ja√©n	Males	1981	73.35
+23 Ja√©n	Males	1980	72.93
+23 Ja√©n	Males	1979	72.46
+23 Ja√©n	Males	1978	72.12
+23 Ja√©n	Males	1977	72.02
+23 Ja√©n	Males	1976	71.12
+23 Ja√©n	Males	1975	71.45
+23 Ja√©n	Females	2025	85.66
+23 Ja√©n	Females	2024	85.40
+23 Ja√©n	Females	2023	85.32
+23 Ja√©n	Females	2022	84.44
+23 Ja√©n	Females	2021	84.58
+23 Ja√©n	Females	2020	84.19
+23 Ja√©n	Females	2019	85.00
+23 Ja√©n	Females	2018	84.67
+23 Ja√©n	Females	2017	84.89
+23 Ja√©n	Females	2016	85.06
+23 Ja√©n	Females	2015	84.31
+23 Ja√©n	Females	2014	84.74
+23 Ja√©n	Females	2013	84.47
+23 Ja√©n	Females	2012	84.24
+23 Ja√©n	Females	2011	83.96
+23 Ja√©n	Females	2010	84.42
+23 Ja√©n	Females	2009	83.64
+23 Ja√©n	Females	2008	83.00
+23 Ja√©n	Females	2007	82.89
+23 Ja√©n	Females	2006	83.45
+23 Ja√©n	Females	2005	82.77
+23 Ja√©n	Females	2004	82.58
+23 Ja√©n	Females	2003	82.01
+23 Ja√©n	Females	2002	82.59
+23 Ja√©n	Females	2001	82.34
+23 Ja√©n	Females	2000	82.00
+23 Ja√©n	Females	1999	81.71
+23 Ja√©n	Females	1998	81.57
+23 Ja√©n	Females	1997	81.50
+23 Ja√©n	Females	1996	81.47
+23 Ja√©n	Females	1995	81.48
+23 Ja√©n	Females	1994	81.19
+23 Ja√©n	Females	1993	81.12
+23 Ja√©n	Females	1992	80.93
+23 Ja√©n	Females	1991	80.41
+23 Ja√©n	Females	1990	79.99
+23 Ja√©n	Females	1989	79.62
+23 Ja√©n	Females	1988	79.02
+23 Ja√©n	Females	1987	79.29
+23 Ja√©n	Females	1986	78.54
+23 Ja√©n	Females	1985	78.98
+23 Ja√©n	Females	1984	78.67
+23 Ja√©n	Females	1983	78.24
+23 Ja√©n	Females	1982	78.59
+23 Ja√©n	Females	1981	78.01
+23 Ja√©n	Females	1980	78.30
+23 Ja√©n	Females	1979	77.49
+23 Ja√©n	Females	1978	77.13
+23 Ja√©n	Females	1977	77.10
+23 Ja√©n	Females	1976	75.92
+23 Ja√©n	Females	1975	76.60
+24 Le√≥n	Both genders	2025	83.92
+24 Le√≥n	Both genders	2024	83.90
+24 Le√≥n	Both genders	2023	84.20
+24 Le√≥n	Both genders	2022	83.29
+24 Le√≥n	Both genders	2021	83.49
+24 Le√≥n	Both genders	2020	82.48
+24 Le√≥n	Both genders	2019	83.62
+24 Le√≥n	Both genders	2018	83.56
+24 Le√≥n	Both genders	2017	83.69
+24 Le√≥n	Both genders	2016	83.48
+24 Le√≥n	Both genders	2015	83.26
+24 Le√≥n	Both genders	2014	83.12
+24 Le√≥n	Both genders	2013	82.73
+24 Le√≥n	Both genders	2012	82.91
+24 Le√≥n	Both genders	2011	82.97
+24 Le√≥n	Both genders	2010	82.58
+24 Le√≥n	Both genders	2009	82.57
+24 Le√≥n	Both genders	2008	81.78
+24 Le√≥n	Both genders	2007	81.18
+24 Le√≥n	Both genders	2006	81.56
+24 Le√≥n	Both genders	2005	81.04
+24 Le√≥n	Both genders	2004	80.94
+24 Le√≥n	Both genders	2003	80.82
+24 Le√≥n	Both genders	2002	80.84
+24 Le√≥n	Both genders	2001	80.45
+24 Le√≥n	Both genders	2000	80.34
+24 Le√≥n	Both genders	1999	80.22
+24 Le√≥n	Both genders	1998	79.88
+24 Le√≥n	Both genders	1997	79.72
+24 Le√≥n	Both genders	1996	79.45
+24 Le√≥n	Both genders	1995	79.51
+24 Le√≥n	Both genders	1994	79.09
+24 Le√≥n	Both genders	1993	78.83
+24 Le√≥n	Both genders	1992	78.71
+24 Le√≥n	Both genders	1991	78.21
+24 Le√≥n	Both genders	1990	77.34
+24 Le√≥n	Both genders	1989	77.49
+24 Le√≥n	Both genders	1988	77.13
+24 Le√≥n	Both genders	1987	76.37
+24 Le√≥n	Both genders	1986	76.20
+24 Le√≥n	Both genders	1985	76.11
+24 Le√≥n	Both genders	1984	75.99
+24 Le√≥n	Both genders	1983	75.33
+24 Le√≥n	Both genders	1982	75.44
+24 Le√≥n	Both genders	1981	74.50
+24 Le√≥n	Both genders	1980	74.92
+24 Le√≥n	Both genders	1979	73.98
+24 Le√≥n	Both genders	1978	73.88
+24 Le√≥n	Both genders	1977	73.43
+24 Le√≥n	Both genders	1976	73.35
+24 Le√≥n	Both genders	1975	73.31
+24 Le√≥n	Males	2025	81.34
+24 Le√≥n	Males	2024	81.01
+24 Le√≥n	Males	2023	81.46
+24 Le√≥n	Males	2022	80.45
+24 Le√≥n	Males	2021	80.59
+24 Le√≥n	Males	2020	79.72
+24 Le√≥n	Males	2019	80.90
+24 Le√≥n	Males	2018	80.77
+24 Le√≥n	Males	2017	81.01
+24 Le√≥n	Males	2016	80.40
+24 Le√≥n	Males	2015	80.78
+24 Le√≥n	Males	2014	80.29
+24 Le√≥n	Males	2013	79.90
+24 Le√≥n	Males	2012	79.78
+24 Le√≥n	Males	2011	79.90
+24 Le√≥n	Males	2010	79.20
+24 Le√≥n	Males	2009	79.23
+24 Le√≥n	Males	2008	78.74
+24 Le√≥n	Males	2007	77.75
+24 Le√≥n	Males	2006	78.16
+24 Le√≥n	Males	2005	77.51
+24 Le√≥n	Males	2004	77.30
+24 Le√≥n	Males	2003	77.01
+24 Le√≥n	Males	2002	77.52
+24 Le√≥n	Males	2001	76.84
+24 Le√≥n	Males	2000	76.65
+24 Le√≥n	Males	1999	76.76
+24 Le√≥n	Males	1998	76.23
+24 Le√≥n	Males	1997	76.11
+24 Le√≥n	Males	1996	76.00
+24 Le√≥n	Males	1995	76.33
+24 Le√≥n	Males	1994	75.44
+24 Le√≥n	Males	1993	74.91
+24 Le√≥n	Males	1992	75.30
+24 Le√≥n	Males	1991	74.77
+24 Le√≥n	Males	1990	74.08
+24 Le√≥n	Males	1989	74.44
+24 Le√≥n	Males	1988	73.83
+24 Le√≥n	Males	1987	72.88
+24 Le√≥n	Males	1986	73.31
+24 Le√≥n	Males	1985	73.15
+24 Le√≥n	Males	1984	72.75
+24 Le√≥n	Males	1983	72.44
+24 Le√≥n	Males	1982	72.63
+24 Le√≥n	Males	1981	71.36
+24 Le√≥n	Males	1980	71.90
+24 Le√≥n	Males	1979	71.11
+24 Le√≥n	Males	1978	70.71
+24 Le√≥n	Males	1977	70.94
+24 Le√≥n	Males	1976	70.57
+24 Le√≥n	Males	1975	70.48
+24 Le√≥n	Females	2025	86.49
+24 Le√≥n	Females	2024	86.81
+24 Le√≥n	Females	2023	86.91
+24 Le√≥n	Females	2022	86.18
+24 Le√≥n	Females	2021	86.46
+24 Le√≥n	Females	2020	85.34
+24 Le√≥n	Females	2019	86.33
+24 Le√≥n	Females	2018	86.37
+24 Le√≥n	Females	2017	86.35
+24 Le√≥n	Females	2016	86.62
+24 Le√≥n	Females	2015	85.71
+24 Le√≥n	Females	2014	85.95
+24 Le√≥n	Females	2013	85.55
+24 Le√≥n	Females	2012	86.06
+24 Le√≥n	Females	2011	86.07
+24 Le√≥n	Females	2010	86.06
+24 Le√≥n	Females	2009	85.98
+24 Le√≥n	Females	2008	84.84
+24 Le√≥n	Females	2007	84.72
+24 Le√≥n	Females	2006	85.05
+24 Le√≥n	Females	2005	84.68
+24 Le√≥n	Females	2004	84.69
+24 Le√≥n	Females	2003	84.77
+24 Le√≥n	Females	2002	84.21
+24 Le√≥n	Females	2001	84.15
+24 Le√≥n	Females	2000	84.15
+24 Le√≥n	Females	1999	83.76
+24 Le√≥n	Females	1998	83.62
+24 Le√≥n	Females	1997	83.42
+24 Le√≥n	Females	1996	82.96
+24 Le√≥n	Females	1995	82.68
+24 Le√≥n	Females	1994	82.83
+24 Le√≥n	Females	1993	82.92
+24 Le√≥n	Females	1992	82.16
+24 Le√≥n	Females	1991	81.73
+24 Le√≥n	Females	1990	80.67
+24 Le√≥n	Females	1989	80.59
+24 Le√≥n	Females	1988	80.54
+24 Le√≥n	Females	1987	79.96
+24 Le√≥n	Females	1986	79.13
+24 Le√≥n	Females	1985	79.11
+24 Le√≥n	Females	1984	79.29
+24 Le√≥n	Females	1983	78.23
+24 Le√≥n	Females	1982	78.26
+24 Le√≥n	Females	1981	77.68
+24 Le√≥n	Females	1980	78.00
+24 Le√≥n	Females	1979	76.90
+24 Le√≥n	Females	1978	77.15
+24 Le√≥n	Females	1977	75.91
+24 Le√≥n	Females	1976	76.20
+24 Le√≥n	Females	1975	76.17
+25 Lleida	Both genders	2025	83.76
 25 Lleida	Both genders	2024	83.94
 25 Lleida	Both genders	2023	83.65
 25 Lleida	Both genders	2022	83.01
@@ -4099,6 +4181,7 @@ Provinces	Sex	Period	Total
 25 Lleida	Both genders	1977	74.34
 25 Lleida	Both genders	1976	74.24
 25 Lleida	Both genders	1975	73.13
+25 Lleida	Males	2025	81.29
 25 Lleida	Males	2024	81.32
 25 Lleida	Males	2023	80.97
 25 Lleida	Males	2022	80.27
@@ -4149,6 +4232,7 @@ Provinces	Sex	Period	Total
 25 Lleida	Males	1977	72.58
 25 Lleida	Males	1976	72.61
 25 Lleida	Males	1975	71.78
+25 Lleida	Females	2025	86.34
 25 Lleida	Females	2024	86.67
 25 Lleida	Females	2023	86.45
 25 Lleida	Females	2022	85.92
@@ -4199,6 +4283,7 @@ Provinces	Sex	Period	Total
 25 Lleida	Females	1977	76.18
 25 Lleida	Females	1976	75.92
 25 Lleida	Females	1975	74.52
+27 Lugo	Both genders	2025	83.69
 27 Lugo	Both genders	2024	83.98
 27 Lugo	Both genders	2023	83.38
 27 Lugo	Both genders	2022	83.23
@@ -4249,6 +4334,7 @@ Provinces	Sex	Period	Total
 27 Lugo	Both genders	1977	73.30
 27 Lugo	Both genders	1976	72.63
 27 Lugo	Both genders	1975	72.50
+27 Lugo	Males	2025	80.99
 27 Lugo	Males	2024	81.15
 27 Lugo	Males	2023	80.72
 27 Lugo	Males	2022	80.74
@@ -4299,6 +4385,7 @@ Provinces	Sex	Period	Total
 27 Lugo	Males	1977	70.79
 27 Lugo	Males	1976	70.32
 27 Lugo	Males	1975	69.81
+27 Lugo	Females	2025	86.47
 27 Lugo	Females	2024	86.90
 27 Lugo	Females	2023	86.13
 27 Lugo	Females	2022	85.80
@@ -4349,6 +4436,7 @@ Provinces	Sex	Period	Total
 27 Lugo	Females	1977	75.88
 27 Lugo	Females	1976	74.99
 27 Lugo	Females	1975	75.28
+28 Madrid	Both genders	2025	85.68
 28 Madrid	Both genders	2024	85.58
 28 Madrid	Both genders	2023	85.39
 28 Madrid	Both genders	2022	84.76
@@ -4399,6 +4487,7 @@ Provinces	Sex	Period	Total
 28 Madrid	Both genders	1977	74.98
 28 Madrid	Both genders	1976	74.60
 28 Madrid	Both genders	1975	74.46
+28 Madrid	Males	2025	83.25
 28 Madrid	Males	2024	83.07
 28 Madrid	Males	2023	82.92
 28 Madrid	Males	2022	82.08
@@ -4449,6 +4538,7 @@ Provinces	Sex	Period	Total
 28 Madrid	Males	1977	71.50
 28 Madrid	Males	1976	71.26
 28 Madrid	Males	1975	71.11
+28 Madrid	Females	2025	87.76
 28 Madrid	Females	2024	87.74
 28 Madrid	Females	2023	87.51
 28 Madrid	Females	2022	87.11
@@ -4499,156 +4589,160 @@ Provinces	Sex	Period	Total
 28 Madrid	Females	1977	78.12
 28 Madrid	Females	1976	77.57
 28 Madrid	Females	1975	77.44
-29 M·laga	Both genders	2024	83.07
-29 M·laga	Both genders	2023	82.90
-29 M·laga	Both genders	2022	82.15
-29 M·laga	Both genders	2021	81.82
-29 M·laga	Both genders	2020	81.97
-29 M·laga	Both genders	2019	82.54
-29 M·laga	Both genders	2018	81.96
-29 M·laga	Both genders	2017	82.22
-29 M·laga	Both genders	2016	82.10
-29 M·laga	Both genders	2015	81.65
-29 M·laga	Both genders	2014	81.64
-29 M·laga	Both genders	2013	81.71
-29 M·laga	Both genders	2012	81.26
-29 M·laga	Both genders	2011	81.21
-29 M·laga	Both genders	2010	80.86
-29 M·laga	Both genders	2009	80.50
-29 M·laga	Both genders	2008	79.89
-29 M·laga	Both genders	2007	79.66
-29 M·laga	Both genders	2006	79.52
-29 M·laga	Both genders	2005	78.86
-29 M·laga	Both genders	2004	78.98
-29 M·laga	Both genders	2003	78.26
-29 M·laga	Both genders	2002	78.52
-29 M·laga	Both genders	2001	78.26
-29 M·laga	Both genders	2000	78.00
-29 M·laga	Both genders	1999	77.64
-29 M·laga	Both genders	1998	77.61
-29 M·laga	Both genders	1997	77.33
-29 M·laga	Both genders	1996	76.78
-29 M·laga	Both genders	1995	76.88
-29 M·laga	Both genders	1994	76.49
-29 M·laga	Both genders	1993	76.35
-29 M·laga	Both genders	1992	76.23
-29 M·laga	Both genders	1991	75.69
-29 M·laga	Both genders	1990	75.55
-29 M·laga	Both genders	1989	75.37
-29 M·laga	Both genders	1988	75.18
-29 M·laga	Both genders	1987	74.91
-29 M·laga	Both genders	1986	74.96
-29 M·laga	Both genders	1985	74.73
-29 M·laga	Both genders	1984	74.90
-29 M·laga	Both genders	1983	74.75
-29 M·laga	Both genders	1982	74.44
-29 M·laga	Both genders	1981	74.28
-29 M·laga	Both genders	1980	74.15
-29 M·laga	Both genders	1979	73.32
-29 M·laga	Both genders	1978	72.95
-29 M·laga	Both genders	1977	73.23
-29 M·laga	Both genders	1976	72.27
-29 M·laga	Both genders	1975	71.90
-29 M·laga	Males	2024	80.68
-29 M·laga	Males	2023	80.48
-29 M·laga	Males	2022	79.66
-29 M·laga	Males	2021	79.38
-29 M·laga	Males	2020	79.43
-29 M·laga	Males	2019	80.11
-29 M·laga	Males	2018	79.53
-29 M·laga	Males	2017	79.77
-29 M·laga	Males	2016	79.64
-29 M·laga	Males	2015	79.10
-29 M·laga	Males	2014	79.27
-29 M·laga	Males	2013	79.24
-29 M·laga	Males	2012	78.64
-29 M·laga	Males	2011	78.50
-29 M·laga	Males	2010	78.05
-29 M·laga	Males	2009	77.76
-29 M·laga	Males	2008	77.13
-29 M·laga	Males	2007	76.80
-29 M·laga	Males	2006	76.56
-29 M·laga	Males	2005	75.87
-29 M·laga	Males	2004	76.00
-29 M·laga	Males	2003	75.06
-29 M·laga	Males	2002	75.21
-29 M·laga	Males	2001	75.18
-29 M·laga	Males	2000	74.94
-29 M·laga	Males	1999	74.54
-29 M·laga	Males	1998	74.22
-29 M·laga	Males	1997	74.13
-29 M·laga	Males	1996	73.23
-29 M·laga	Males	1995	73.06
-29 M·laga	Males	1994	73.10
-29 M·laga	Males	1993	72.91
-29 M·laga	Males	1992	72.71
-29 M·laga	Males	1991	72.17
-29 M·laga	Males	1990	72.28
-29 M·laga	Males	1989	71.81
-29 M·laga	Males	1988	71.62
-29 M·laga	Males	1987	71.61
-29 M·laga	Males	1986	71.68
-29 M·laga	Males	1985	71.25
-29 M·laga	Males	1984	71.42
-29 M·laga	Males	1983	71.77
-29 M·laga	Males	1982	71.26
-29 M·laga	Males	1981	70.82
-29 M·laga	Males	1980	71.14
-29 M·laga	Males	1979	69.87
-29 M·laga	Males	1978	69.67
-29 M·laga	Males	1977	70.05
-29 M·laga	Males	1976	68.96
-29 M·laga	Males	1975	68.78
-29 M·laga	Females	2024	85.38
-29 M·laga	Females	2023	85.26
-29 M·laga	Females	2022	84.62
-29 M·laga	Females	2021	84.24
-29 M·laga	Females	2020	84.51
-29 M·laga	Females	2019	84.92
-29 M·laga	Females	2018	84.37
-29 M·laga	Females	2017	84.64
-29 M·laga	Females	2016	84.56
-29 M·laga	Females	2015	84.22
-29 M·laga	Females	2014	84.00
-29 M·laga	Females	2013	84.20
-29 M·laga	Females	2012	83.89
-29 M·laga	Females	2011	83.92
-29 M·laga	Females	2010	83.68
-29 M·laga	Females	2009	83.22
-29 M·laga	Females	2008	82.66
-29 M·laga	Females	2007	82.56
-29 M·laga	Females	2006	82.53
-29 M·laga	Females	2005	81.89
-29 M·laga	Females	2004	81.98
-29 M·laga	Females	2003	81.54
-29 M·laga	Females	2002	81.92
-29 M·laga	Females	2001	81.36
-29 M·laga	Females	2000	81.07
-29 M·laga	Females	1999	80.77
-29 M·laga	Females	1998	81.04
-29 M·laga	Females	1997	80.52
-29 M·laga	Females	1996	80.43
-29 M·laga	Females	1995	80.82
-29 M·laga	Females	1994	79.91
-29 M·laga	Females	1993	79.82
-29 M·laga	Females	1992	79.78
-29 M·laga	Females	1991	79.27
-29 M·laga	Females	1990	78.83
-29 M·laga	Females	1989	78.99
-29 M·laga	Females	1988	78.79
-29 M·laga	Females	1987	78.20
-29 M·laga	Females	1986	78.24
-29 M·laga	Females	1985	78.25
-29 M·laga	Females	1984	78.38
-29 M·laga	Females	1983	77.63
-29 M·laga	Females	1982	77.57
-29 M·laga	Females	1981	77.71
-29 M·laga	Females	1980	77.07
-29 M·laga	Females	1979	76.79
-29 M·laga	Females	1978	76.21
-29 M·laga	Females	1977	76.35
-29 M·laga	Females	1976	75.59
-29 M·laga	Females	1975	75.00
+29 M√°laga	Both genders	2025	83.13
+29 M√°laga	Both genders	2024	83.07
+29 M√°laga	Both genders	2023	82.90
+29 M√°laga	Both genders	2022	82.15
+29 M√°laga	Both genders	2021	81.82
+29 M√°laga	Both genders	2020	81.97
+29 M√°laga	Both genders	2019	82.54
+29 M√°laga	Both genders	2018	81.96
+29 M√°laga	Both genders	2017	82.22
+29 M√°laga	Both genders	2016	82.10
+29 M√°laga	Both genders	2015	81.65
+29 M√°laga	Both genders	2014	81.64
+29 M√°laga	Both genders	2013	81.71
+29 M√°laga	Both genders	2012	81.26
+29 M√°laga	Both genders	2011	81.21
+29 M√°laga	Both genders	2010	80.86
+29 M√°laga	Both genders	2009	80.50
+29 M√°laga	Both genders	2008	79.89
+29 M√°laga	Both genders	2007	79.66
+29 M√°laga	Both genders	2006	79.52
+29 M√°laga	Both genders	2005	78.86
+29 M√°laga	Both genders	2004	78.98
+29 M√°laga	Both genders	2003	78.26
+29 M√°laga	Both genders	2002	78.52
+29 M√°laga	Both genders	2001	78.26
+29 M√°laga	Both genders	2000	78.00
+29 M√°laga	Both genders	1999	77.64
+29 M√°laga	Both genders	1998	77.61
+29 M√°laga	Both genders	1997	77.33
+29 M√°laga	Both genders	1996	76.78
+29 M√°laga	Both genders	1995	76.88
+29 M√°laga	Both genders	1994	76.49
+29 M√°laga	Both genders	1993	76.35
+29 M√°laga	Both genders	1992	76.23
+29 M√°laga	Both genders	1991	75.69
+29 M√°laga	Both genders	1990	75.55
+29 M√°laga	Both genders	1989	75.37
+29 M√°laga	Both genders	1988	75.18
+29 M√°laga	Both genders	1987	74.91
+29 M√°laga	Both genders	1986	74.96
+29 M√°laga	Both genders	1985	74.73
+29 M√°laga	Both genders	1984	74.90
+29 M√°laga	Both genders	1983	74.75
+29 M√°laga	Both genders	1982	74.44
+29 M√°laga	Both genders	1981	74.28
+29 M√°laga	Both genders	1980	74.15
+29 M√°laga	Both genders	1979	73.32
+29 M√°laga	Both genders	1978	72.95
+29 M√°laga	Both genders	1977	73.23
+29 M√°laga	Both genders	1976	72.27
+29 M√°laga	Both genders	1975	71.90
+29 M√°laga	Males	2025	80.66
+29 M√°laga	Males	2024	80.68
+29 M√°laga	Males	2023	80.48
+29 M√°laga	Males	2022	79.66
+29 M√°laga	Males	2021	79.38
+29 M√°laga	Males	2020	79.43
+29 M√°laga	Males	2019	80.11
+29 M√°laga	Males	2018	79.53
+29 M√°laga	Males	2017	79.77
+29 M√°laga	Males	2016	79.64
+29 M√°laga	Males	2015	79.10
+29 M√°laga	Males	2014	79.27
+29 M√°laga	Males	2013	79.24
+29 M√°laga	Males	2012	78.64
+29 M√°laga	Males	2011	78.50
+29 M√°laga	Males	2010	78.05
+29 M√°laga	Males	2009	77.76
+29 M√°laga	Males	2008	77.13
+29 M√°laga	Males	2007	76.80
+29 M√°laga	Males	2006	76.56
+29 M√°laga	Males	2005	75.87
+29 M√°laga	Males	2004	76.00
+29 M√°laga	Males	2003	75.06
+29 M√°laga	Males	2002	75.21
+29 M√°laga	Males	2001	75.18
+29 M√°laga	Males	2000	74.94
+29 M√°laga	Males	1999	74.54
+29 M√°laga	Males	1998	74.22
+29 M√°laga	Males	1997	74.13
+29 M√°laga	Males	1996	73.23
+29 M√°laga	Males	1995	73.06
+29 M√°laga	Males	1994	73.10
+29 M√°laga	Males	1993	72.91
+29 M√°laga	Males	1992	72.71
+29 M√°laga	Males	1991	72.17
+29 M√°laga	Males	1990	72.28
+29 M√°laga	Males	1989	71.81
+29 M√°laga	Males	1988	71.62
+29 M√°laga	Males	1987	71.61
+29 M√°laga	Males	1986	71.68
+29 M√°laga	Males	1985	71.25
+29 M√°laga	Males	1984	71.42
+29 M√°laga	Males	1983	71.77
+29 M√°laga	Males	1982	71.26
+29 M√°laga	Males	1981	70.82
+29 M√°laga	Males	1980	71.14
+29 M√°laga	Males	1979	69.87
+29 M√°laga	Males	1978	69.67
+29 M√°laga	Males	1977	70.05
+29 M√°laga	Males	1976	68.96
+29 M√°laga	Males	1975	68.78
+29 M√°laga	Females	2025	85.55
+29 M√°laga	Females	2024	85.38
+29 M√°laga	Females	2023	85.26
+29 M√°laga	Females	2022	84.62
+29 M√°laga	Females	2021	84.24
+29 M√°laga	Females	2020	84.51
+29 M√°laga	Females	2019	84.92
+29 M√°laga	Females	2018	84.37
+29 M√°laga	Females	2017	84.64
+29 M√°laga	Females	2016	84.56
+29 M√°laga	Females	2015	84.22
+29 M√°laga	Females	2014	84.00
+29 M√°laga	Females	2013	84.20
+29 M√°laga	Females	2012	83.89
+29 M√°laga	Females	2011	83.92
+29 M√°laga	Females	2010	83.68
+29 M√°laga	Females	2009	83.22
+29 M√°laga	Females	2008	82.66
+29 M√°laga	Females	2007	82.56
+29 M√°laga	Females	2006	82.53
+29 M√°laga	Females	2005	81.89
+29 M√°laga	Females	2004	81.98
+29 M√°laga	Females	2003	81.54
+29 M√°laga	Females	2002	81.92
+29 M√°laga	Females	2001	81.36
+29 M√°laga	Females	2000	81.07
+29 M√°laga	Females	1999	80.77
+29 M√°laga	Females	1998	81.04
+29 M√°laga	Females	1997	80.52
+29 M√°laga	Females	1996	80.43
+29 M√°laga	Females	1995	80.82
+29 M√°laga	Females	1994	79.91
+29 M√°laga	Females	1993	79.82
+29 M√°laga	Females	1992	79.78
+29 M√°laga	Females	1991	79.27
+29 M√°laga	Females	1990	78.83
+29 M√°laga	Females	1989	78.99
+29 M√°laga	Females	1988	78.79
+29 M√°laga	Females	1987	78.20
+29 M√°laga	Females	1986	78.24
+29 M√°laga	Females	1985	78.25
+29 M√°laga	Females	1984	78.38
+29 M√°laga	Females	1983	77.63
+29 M√°laga	Females	1982	77.57
+29 M√°laga	Females	1981	77.71
+29 M√°laga	Females	1980	77.07
+29 M√°laga	Females	1979	76.79
+29 M√°laga	Females	1978	76.21
+29 M√°laga	Females	1977	76.35
+29 M√°laga	Females	1976	75.59
+29 M√°laga	Females	1975	75.00
+30 Murcia	Both genders	2025	83.35
 30 Murcia	Both genders	2024	83.39
 30 Murcia	Both genders	2023	82.82
 30 Murcia	Both genders	2022	82.05
@@ -4699,6 +4793,7 @@ Provinces	Sex	Period	Total
 30 Murcia	Both genders	1977	73.92
 30 Murcia	Both genders	1976	73.39
 30 Murcia	Both genders	1975	72.95
+30 Murcia	Males	2025	81.07
 30 Murcia	Males	2024	80.88
 30 Murcia	Males	2023	80.36
 30 Murcia	Males	2022	79.32
@@ -4749,6 +4844,7 @@ Provinces	Sex	Period	Total
 30 Murcia	Males	1977	71.25
 30 Murcia	Males	1976	70.62
 30 Murcia	Males	1975	70.02
+30 Murcia	Females	2025	85.58
 30 Murcia	Females	2024	85.87
 30 Murcia	Females	2023	85.28
 30 Murcia	Females	2022	84.85
@@ -4799,6 +4895,7 @@ Provinces	Sex	Period	Total
 30 Murcia	Females	1977	76.49
 30 Murcia	Females	1976	76.07
 30 Murcia	Females	1975	75.80
+31 Navarra	Both genders	2025	84.81
 31 Navarra	Both genders	2024	84.66
 31 Navarra	Both genders	2023	84.79
 31 Navarra	Both genders	2022	83.85
@@ -4849,6 +4946,7 @@ Provinces	Sex	Period	Total
 31 Navarra	Both genders	1977	74.44
 31 Navarra	Both genders	1976	73.74
 31 Navarra	Both genders	1975	72.97
+31 Navarra	Males	2025	82.43
 31 Navarra	Males	2024	81.96
 31 Navarra	Males	2023	82.27
 31 Navarra	Males	2022	81.05
@@ -4899,6 +4997,7 @@ Provinces	Sex	Period	Total
 31 Navarra	Males	1977	71.72
 31 Navarra	Males	1976	70.53
 31 Navarra	Males	1975	69.96
+31 Navarra	Females	2025	87.13
 31 Navarra	Females	2024	87.33
 31 Navarra	Females	2023	87.24
 31 Navarra	Females	2022	86.67
@@ -4949,6 +5048,7 @@ Provinces	Sex	Period	Total
 31 Navarra	Females	1977	77.21
 31 Navarra	Females	1976	77.11
 31 Navarra	Females	1975	76.07
+32 Ourense	Both genders	2025	83.28
 32 Ourense	Both genders	2024	83.88
 32 Ourense	Both genders	2023	83.51
 32 Ourense	Both genders	2022	83.58
@@ -4999,6 +5099,7 @@ Provinces	Sex	Period	Total
 32 Ourense	Both genders	1977	74.65
 32 Ourense	Both genders	1976	74.10
 32 Ourense	Both genders	1975	73.47
+32 Ourense	Males	2025	80.59
 32 Ourense	Males	2024	81.18
 32 Ourense	Males	2023	80.20
 32 Ourense	Males	2022	80.58
@@ -5049,6 +5150,7 @@ Provinces	Sex	Period	Total
 32 Ourense	Males	1977	72.01
 32 Ourense	Males	1976	71.08
 32 Ourense	Males	1975	71.03
+32 Ourense	Females	2025	85.94
 32 Ourense	Females	2024	86.55
 32 Ourense	Females	2023	86.90
 32 Ourense	Females	2022	86.64
@@ -5099,6 +5201,7 @@ Provinces	Sex	Period	Total
 32 Ourense	Females	1977	77.20
 32 Ourense	Females	1976	77.08
 32 Ourense	Females	1975	75.87
+34 Palencia	Both genders	2025	84.01
 34 Palencia	Both genders	2024	83.74
 34 Palencia	Both genders	2023	84.04
 34 Palencia	Both genders	2022	82.27
@@ -5149,6 +5252,7 @@ Provinces	Sex	Period	Total
 34 Palencia	Both genders	1977	72.90
 34 Palencia	Both genders	1976	72.27
 34 Palencia	Both genders	1975	71.80
+34 Palencia	Males	2025	80.94
 34 Palencia	Males	2024	80.91
 34 Palencia	Males	2023	81.02
 34 Palencia	Males	2022	78.98
@@ -5199,6 +5303,7 @@ Provinces	Sex	Period	Total
 34 Palencia	Males	1977	70.25
 34 Palencia	Males	1976	69.14
 34 Palencia	Males	1975	69.33
+34 Palencia	Females	2025	87.26
 34 Palencia	Females	2024	86.74
 34 Palencia	Females	2023	87.26
 34 Palencia	Females	2022	85.87
@@ -5249,6 +5354,7 @@ Provinces	Sex	Period	Total
 34 Palencia	Females	1977	75.51
 34 Palencia	Females	1976	75.42
 34 Palencia	Females	1975	74.19
+35 Palmas, Las	Both genders	2025	82.70
 35 Palmas, Las	Both genders	2024	82.68
 35 Palmas, Las	Both genders	2023	82.08
 35 Palmas, Las	Both genders	2022	81.56
@@ -5299,6 +5405,7 @@ Provinces	Sex	Period	Total
 35 Palmas, Las	Both genders	1977	72.91
 35 Palmas, Las	Both genders	1976	71.83
 35 Palmas, Las	Both genders	1975	72.63
+35 Palmas, Las	Males	2025	80.38
 35 Palmas, Las	Males	2024	80.37
 35 Palmas, Las	Males	2023	79.52
 35 Palmas, Las	Males	2022	79.19
@@ -5349,6 +5456,7 @@ Provinces	Sex	Period	Total
 35 Palmas, Las	Males	1977	70.17
 35 Palmas, Las	Males	1976	69.02
 35 Palmas, Las	Males	1975	70.22
+35 Palmas, Las	Females	2025	85.04
 35 Palmas, Las	Females	2024	85.01
 35 Palmas, Las	Females	2023	84.69
 35 Palmas, Las	Females	2022	83.98
@@ -5399,6 +5507,7 @@ Provinces	Sex	Period	Total
 35 Palmas, Las	Females	1977	75.74
 35 Palmas, Las	Females	1976	74.75
 35 Palmas, Las	Females	1975	75.10
+36 Pontevedra	Both genders	2025	83.98
 36 Pontevedra	Both genders	2024	84.13
 36 Pontevedra	Both genders	2023	83.62
 36 Pontevedra	Both genders	2022	83.26
@@ -5449,6 +5558,7 @@ Provinces	Sex	Period	Total
 36 Pontevedra	Both genders	1977	72.82
 36 Pontevedra	Both genders	1976	72.70
 36 Pontevedra	Both genders	1975	72.78
+36 Pontevedra	Males	2025	81.27
 36 Pontevedra	Males	2024	81.27
 36 Pontevedra	Males	2023	80.49
 36 Pontevedra	Males	2022	80.49
@@ -5499,6 +5609,7 @@ Provinces	Sex	Period	Total
 36 Pontevedra	Males	1977	69.43
 36 Pontevedra	Males	1976	68.88
 36 Pontevedra	Males	1975	69.25
+36 Pontevedra	Females	2025	86.56
 36 Pontevedra	Females	2024	86.84
 36 Pontevedra	Females	2023	86.63
 36 Pontevedra	Females	2022	85.87
@@ -5549,6 +5660,7 @@ Provinces	Sex	Period	Total
 36 Pontevedra	Females	1977	75.85
 36 Pontevedra	Females	1976	76.19
 36 Pontevedra	Females	1975	75.95
+26 Rioja, La	Both genders	2025	84.36
 26 Rioja, La	Both genders	2024	83.90
 26 Rioja, La	Both genders	2023	84.17
 26 Rioja, La	Both genders	2022	83.20
@@ -5599,6 +5711,7 @@ Provinces	Sex	Period	Total
 26 Rioja, La	Both genders	1977	74.10
 26 Rioja, La	Both genders	1976	73.88
 26 Rioja, La	Both genders	1975	73.11
+26 Rioja, La	Males	2025	81.65
 26 Rioja, La	Males	2024	81.30
 26 Rioja, La	Males	2023	81.44
 26 Rioja, La	Males	2022	80.46
@@ -5649,6 +5762,7 @@ Provinces	Sex	Period	Total
 26 Rioja, La	Males	1977	71.39
 26 Rioja, La	Males	1976	71.23
 26 Rioja, La	Males	1975	70.59
+26 Rioja, La	Females	2025	87.10
 26 Rioja, La	Females	2024	86.51
 26 Rioja, La	Females	2023	86.94
 26 Rioja, La	Females	2022	86.00
@@ -5699,6 +5813,7 @@ Provinces	Sex	Period	Total
 26 Rioja, La	Females	1977	76.84
 26 Rioja, La	Females	1976	76.58
 26 Rioja, La	Females	1975	75.64
+37 Salamanca	Both genders	2025	85.54
 37 Salamanca	Both genders	2024	85.77
 37 Salamanca	Both genders	2023	85.40
 37 Salamanca	Both genders	2022	84.12
@@ -5749,6 +5864,7 @@ Provinces	Sex	Period	Total
 37 Salamanca	Both genders	1977	75.61
 37 Salamanca	Both genders	1976	74.46
 37 Salamanca	Both genders	1975	74.76
+37 Salamanca	Males	2025	83.10
 37 Salamanca	Males	2024	83.46
 37 Salamanca	Males	2023	82.64
 37 Salamanca	Males	2022	81.55
@@ -5799,6 +5915,7 @@ Provinces	Sex	Period	Total
 37 Salamanca	Males	1977	72.67
 37 Salamanca	Males	1976	72.57
 37 Salamanca	Males	1975	72.40
+37 Salamanca	Females	2025	87.88
 37 Salamanca	Females	2024	87.99
 37 Salamanca	Females	2023	88.12
 37 Salamanca	Females	2022	86.67
@@ -5849,6 +5966,7 @@ Provinces	Sex	Period	Total
 37 Salamanca	Females	1977	78.57
 37 Salamanca	Females	1976	76.29
 37 Salamanca	Females	1975	77.09
+38 Santa Cruz de Tenerife	Both genders	2025	82.73
 38 Santa Cruz de Tenerife	Both genders	2024	82.88
 38 Santa Cruz de Tenerife	Both genders	2023	82.85
 38 Santa Cruz de Tenerife	Both genders	2022	82.01
@@ -5899,6 +6017,7 @@ Provinces	Sex	Period	Total
 38 Santa Cruz de Tenerife	Both genders	1977	74.45
 38 Santa Cruz de Tenerife	Both genders	1976	73.43
 38 Santa Cruz de Tenerife	Both genders	1975	73.77
+38 Santa Cruz de Tenerife	Males	2025	80.22
 38 Santa Cruz de Tenerife	Males	2024	80.71
 38 Santa Cruz de Tenerife	Males	2023	80.39
 38 Santa Cruz de Tenerife	Males	2022	79.38
@@ -5949,6 +6068,7 @@ Provinces	Sex	Period	Total
 38 Santa Cruz de Tenerife	Males	1977	71.59
 38 Santa Cruz de Tenerife	Males	1976	71.05
 38 Santa Cruz de Tenerife	Males	1975	71.33
+38 Santa Cruz de Tenerife	Females	2025	85.18
 38 Santa Cruz de Tenerife	Females	2024	84.94
 38 Santa Cruz de Tenerife	Females	2023	85.26
 38 Santa Cruz de Tenerife	Females	2022	84.62
@@ -5999,6 +6119,7 @@ Provinces	Sex	Period	Total
 38 Santa Cruz de Tenerife	Females	1977	77.28
 38 Santa Cruz de Tenerife	Females	1976	75.73
 38 Santa Cruz de Tenerife	Females	1975	76.13
+40 Segovia	Both genders	2025	85.09
 40 Segovia	Both genders	2024	85.30
 40 Segovia	Both genders	2023	83.92
 40 Segovia	Both genders	2022	84.41
@@ -6049,6 +6170,7 @@ Provinces	Sex	Period	Total
 40 Segovia	Both genders	1977	74.80
 40 Segovia	Both genders	1976	75.40
 40 Segovia	Both genders	1975	74.27
+40 Segovia	Males	2025	82.89
 40 Segovia	Males	2024	82.78
 40 Segovia	Males	2023	81.25
 40 Segovia	Males	2022	81.77
@@ -6099,6 +6221,7 @@ Provinces	Sex	Period	Total
 40 Segovia	Males	1977	71.65
 40 Segovia	Males	1976	72.90
 40 Segovia	Males	1975	71.95
+40 Segovia	Females	2025	87.33
 40 Segovia	Females	2024	87.84
 40 Segovia	Females	2023	86.66
 40 Segovia	Females	2022	87.21
@@ -6149,6 +6272,7 @@ Provinces	Sex	Period	Total
 40 Segovia	Females	1977	78.19
 40 Segovia	Females	1976	78.07
 40 Segovia	Females	1975	76.70
+41 Sevilla	Both genders	2025	82.75
 41 Sevilla	Both genders	2024	82.73
 41 Sevilla	Both genders	2023	82.58
 41 Sevilla	Both genders	2022	81.74
@@ -6199,6 +6323,7 @@ Provinces	Sex	Period	Total
 41 Sevilla	Both genders	1977	73.48
 41 Sevilla	Both genders	1976	72.78
 41 Sevilla	Both genders	1975	73.01
+41 Sevilla	Males	2025	80.07
 41 Sevilla	Males	2024	80.00
 41 Sevilla	Males	2023	79.88
 41 Sevilla	Males	2022	78.97
@@ -6249,6 +6374,7 @@ Provinces	Sex	Period	Total
 41 Sevilla	Males	1977	70.06
 41 Sevilla	Males	1976	69.61
 41 Sevilla	Males	1975	69.79
+41 Sevilla	Females	2025	85.32
 41 Sevilla	Females	2024	85.35
 41 Sevilla	Females	2023	85.16
 41 Sevilla	Females	2022	84.42
@@ -6299,6 +6425,7 @@ Provinces	Sex	Period	Total
 41 Sevilla	Females	1977	76.78
 41 Sevilla	Females	1976	75.82
 41 Sevilla	Females	1975	76.10
+42 Soria	Both genders	2025	84.87
 42 Soria	Both genders	2024	84.49
 42 Soria	Both genders	2023	84.73
 42 Soria	Both genders	2022	83.29
@@ -6349,6 +6476,7 @@ Provinces	Sex	Period	Total
 42 Soria	Both genders	1977	75.53
 42 Soria	Both genders	1976	76.10
 42 Soria	Both genders	1975	75.88
+42 Soria	Males	2025	82.98
 42 Soria	Males	2024	82.50
 42 Soria	Males	2023	81.81
 42 Soria	Males	2022	80.82
@@ -6399,6 +6527,7 @@ Provinces	Sex	Period	Total
 42 Soria	Males	1977	73.08
 42 Soria	Males	1976	74.10
 42 Soria	Males	1975	74.31
+42 Soria	Females	2025	86.95
 42 Soria	Females	2024	86.60
 42 Soria	Females	2023	88.15
 42 Soria	Females	2022	86.12
@@ -6449,6 +6578,7 @@ Provinces	Sex	Period	Total
 42 Soria	Females	1977	78.02
 42 Soria	Females	1976	78.02
 42 Soria	Females	1975	77.42
+43 Tarragona	Both genders	2025	83.56
 43 Tarragona	Both genders	2024	83.38
 43 Tarragona	Both genders	2023	83.24
 43 Tarragona	Both genders	2022	82.86
@@ -6499,6 +6629,7 @@ Provinces	Sex	Period	Total
 43 Tarragona	Both genders	1977	73.89
 43 Tarragona	Both genders	1976	73.38
 43 Tarragona	Both genders	1975	72.98
+43 Tarragona	Males	2025	80.89
 43 Tarragona	Males	2024	80.88
 43 Tarragona	Males	2023	80.78
 43 Tarragona	Males	2022	80.22
@@ -6549,6 +6680,7 @@ Provinces	Sex	Period	Total
 43 Tarragona	Males	1977	71.82
 43 Tarragona	Males	1976	70.90
 43 Tarragona	Males	1975	70.81
+43 Tarragona	Females	2025	86.33
 43 Tarragona	Females	2024	85.90
 43 Tarragona	Females	2023	85.72
 43 Tarragona	Females	2022	85.56
@@ -6599,6 +6731,7 @@ Provinces	Sex	Period	Total
 43 Tarragona	Females	1977	75.96
 43 Tarragona	Females	1976	75.90
 43 Tarragona	Females	1975	75.12
+44 Teruel	Both genders	2025	83.69
 44 Teruel	Both genders	2024	83.90
 44 Teruel	Both genders	2023	84.17
 44 Teruel	Both genders	2022	83.14
@@ -6649,6 +6782,7 @@ Provinces	Sex	Period	Total
 44 Teruel	Both genders	1977	75.08
 44 Teruel	Both genders	1976	74.78
 44 Teruel	Both genders	1975	74.41
+44 Teruel	Males	2025	81.51
 44 Teruel	Males	2024	81.60
 44 Teruel	Males	2023	81.43
 44 Teruel	Males	2022	80.28
@@ -6699,6 +6833,7 @@ Provinces	Sex	Period	Total
 44 Teruel	Males	1977	73.00
 44 Teruel	Males	1976	72.44
 44 Teruel	Males	1975	72.31
+44 Teruel	Females	2025	86.06
 44 Teruel	Females	2024	86.44
 44 Teruel	Females	2023	87.17
 44 Teruel	Females	2022	86.47
@@ -6749,6 +6884,7 @@ Provinces	Sex	Period	Total
 44 Teruel	Females	1977	77.26
 44 Teruel	Females	1976	77.22
 44 Teruel	Females	1975	76.63
+45 Toledo	Both genders	2025	84.09
 45 Toledo	Both genders	2024	84.34
 45 Toledo	Both genders	2023	84.29
 45 Toledo	Both genders	2022	83.77
@@ -6799,6 +6935,7 @@ Provinces	Sex	Period	Total
 45 Toledo	Both genders	1977	75.48
 45 Toledo	Both genders	1976	74.55
 45 Toledo	Both genders	1975	74.49
+45 Toledo	Males	2025	81.87
 45 Toledo	Males	2024	81.89
 45 Toledo	Males	2023	81.95
 45 Toledo	Males	2022	81.34
@@ -6849,6 +6986,7 @@ Provinces	Sex	Period	Total
 45 Toledo	Males	1977	73.31
 45 Toledo	Males	1976	71.99
 45 Toledo	Males	1975	72.27
+45 Toledo	Females	2025	86.34
 45 Toledo	Females	2024	86.85
 45 Toledo	Females	2023	86.67
 45 Toledo	Females	2022	86.26
@@ -6899,156 +7037,160 @@ Provinces	Sex	Period	Total
 45 Toledo	Females	1977	77.57
 45 Toledo	Females	1976	77.12
 45 Toledo	Females	1975	76.66
-46 Valencia/ValËncia	Both genders	2024	83.28
-46 Valencia/ValËncia	Both genders	2023	82.97
-46 Valencia/ValËncia	Both genders	2022	82.34
-46 Valencia/ValËncia	Both genders	2021	82.22
-46 Valencia/ValËncia	Both genders	2020	82.16
-46 Valencia/ValËncia	Both genders	2019	82.88
-46 Valencia/ValËncia	Both genders	2018	82.45
-46 Valencia/ValËncia	Both genders	2017	82.26
-46 Valencia/ValËncia	Both genders	2016	82.31
-46 Valencia/ValËncia	Both genders	2015	81.96
-46 Valencia/ValËncia	Both genders	2014	82.19
-46 Valencia/ValËncia	Both genders	2013	82.18
-46 Valencia/ValËncia	Both genders	2012	81.61
-46 Valencia/ValËncia	Both genders	2011	81.42
-46 Valencia/ValËncia	Both genders	2010	81.08
-46 Valencia/ValËncia	Both genders	2009	80.91
-46 Valencia/ValËncia	Both genders	2008	80.52
-46 Valencia/ValËncia	Both genders	2007	80.13
-46 Valencia/ValËncia	Both genders	2006	80.14
-46 Valencia/ValËncia	Both genders	2005	79.38
-46 Valencia/ValËncia	Both genders	2004	79.54
-46 Valencia/ValËncia	Both genders	2003	78.81
-46 Valencia/ValËncia	Both genders	2002	78.78
-46 Valencia/ValËncia	Both genders	2001	78.93
-46 Valencia/ValËncia	Both genders	2000	78.60
-46 Valencia/ValËncia	Both genders	1999	77.91
-46 Valencia/ValËncia	Both genders	1998	78.20
-46 Valencia/ValËncia	Both genders	1997	77.56
-46 Valencia/ValËncia	Both genders	1996	77.29
-46 Valencia/ValËncia	Both genders	1995	77.36
-46 Valencia/ValËncia	Both genders	1994	76.85
-46 Valencia/ValËncia	Both genders	1993	76.77
-46 Valencia/ValËncia	Both genders	1992	76.27
-46 Valencia/ValËncia	Both genders	1991	76.18
-46 Valencia/ValËncia	Both genders	1990	76.05
-46 Valencia/ValËncia	Both genders	1989	75.66
-46 Valencia/ValËncia	Both genders	1988	75.62
-46 Valencia/ValËncia	Both genders	1987	75.73
-46 Valencia/ValËncia	Both genders	1986	75.73
-46 Valencia/ValËncia	Both genders	1985	75.45
-46 Valencia/ValËncia	Both genders	1984	75.56
-46 Valencia/ValËncia	Both genders	1983	75.07
-46 Valencia/ValËncia	Both genders	1982	74.97
-46 Valencia/ValËncia	Both genders	1981	74.54
-46 Valencia/ValËncia	Both genders	1980	74.13
-46 Valencia/ValËncia	Both genders	1979	73.80
-46 Valencia/ValËncia	Both genders	1978	73.26
-46 Valencia/ValËncia	Both genders	1977	73.33
-46 Valencia/ValËncia	Both genders	1976	73.06
-46 Valencia/ValËncia	Both genders	1975	72.79
-46 Valencia/ValËncia	Males	2024	80.73
-46 Valencia/ValËncia	Males	2023	80.25
-46 Valencia/ValËncia	Males	2022	79.76
-46 Valencia/ValËncia	Males	2021	79.37
-46 Valencia/ValËncia	Males	2020	79.40
-46 Valencia/ValËncia	Males	2019	80.11
-46 Valencia/ValËncia	Males	2018	79.68
-46 Valencia/ValËncia	Males	2017	79.53
-46 Valencia/ValËncia	Males	2016	79.41
-46 Valencia/ValËncia	Males	2015	79.13
-46 Valencia/ValËncia	Males	2014	79.47
-46 Valencia/ValËncia	Males	2013	79.44
-46 Valencia/ValËncia	Males	2012	78.74
-46 Valencia/ValËncia	Males	2011	78.42
-46 Valencia/ValËncia	Males	2010	78.00
-46 Valencia/ValËncia	Males	2009	77.85
-46 Valencia/ValËncia	Males	2008	77.55
-46 Valencia/ValËncia	Males	2007	76.96
-46 Valencia/ValËncia	Males	2006	76.97
-46 Valencia/ValËncia	Males	2005	76.19
-46 Valencia/ValËncia	Males	2004	76.26
-46 Valencia/ValËncia	Males	2003	75.45
-46 Valencia/ValËncia	Males	2002	75.29
-46 Valencia/ValËncia	Males	2001	75.69
-46 Valencia/ValËncia	Males	2000	75.24
-46 Valencia/ValËncia	Males	1999	74.51
-46 Valencia/ValËncia	Males	1998	74.77
-46 Valencia/ValËncia	Males	1997	74.00
-46 Valencia/ValËncia	Males	1996	73.66
-46 Valencia/ValËncia	Males	1995	73.94
-46 Valencia/ValËncia	Males	1994	73.20
-46 Valencia/ValËncia	Males	1993	73.40
-46 Valencia/ValËncia	Males	1992	72.68
-46 Valencia/ValËncia	Males	1991	72.68
-46 Valencia/ValËncia	Males	1990	72.62
-46 Valencia/ValËncia	Males	1989	72.38
-46 Valencia/ValËncia	Males	1988	72.40
-46 Valencia/ValËncia	Males	1987	72.67
-46 Valencia/ValËncia	Males	1986	72.76
-46 Valencia/ValËncia	Males	1985	72.23
-46 Valencia/ValËncia	Males	1984	72.57
-46 Valencia/ValËncia	Males	1983	72.22
-46 Valencia/ValËncia	Males	1982	72.13
-46 Valencia/ValËncia	Males	1981	71.78
-46 Valencia/ValËncia	Males	1980	71.11
-46 Valencia/ValËncia	Males	1979	70.94
-46 Valencia/ValËncia	Males	1978	70.37
-46 Valencia/ValËncia	Males	1977	70.59
-46 Valencia/ValËncia	Males	1976	70.17
-46 Valencia/ValËncia	Males	1975	70.12
-46 Valencia/ValËncia	Females	2024	85.68
-46 Valencia/ValËncia	Females	2023	85.58
-46 Valencia/ValËncia	Females	2022	84.81
-46 Valencia/ValËncia	Females	2021	85.02
-46 Valencia/ValËncia	Females	2020	84.86
-46 Valencia/ValËncia	Females	2019	85.54
-46 Valencia/ValËncia	Females	2018	85.13
-46 Valencia/ValËncia	Females	2017	84.91
-46 Valencia/ValËncia	Females	2016	85.12
-46 Valencia/ValËncia	Females	2015	84.69
-46 Valencia/ValËncia	Females	2014	84.80
-46 Valencia/ValËncia	Females	2013	84.79
-46 Valencia/ValËncia	Females	2012	84.38
-46 Valencia/ValËncia	Females	2011	84.35
-46 Valencia/ValËncia	Females	2010	84.09
-46 Valencia/ValËncia	Females	2009	83.89
-46 Valencia/ValËncia	Females	2008	83.42
-46 Valencia/ValËncia	Females	2007	83.26
-46 Valencia/ValËncia	Females	2006	83.24
-46 Valencia/ValËncia	Females	2005	82.53
-46 Valencia/ValËncia	Females	2004	82.77
-46 Valencia/ValËncia	Females	2003	82.17
-46 Valencia/ValËncia	Females	2002	82.27
-46 Valencia/ValËncia	Females	2001	82.11
-46 Valencia/ValËncia	Females	2000	81.93
-46 Valencia/ValËncia	Females	1999	81.30
-46 Valencia/ValËncia	Females	1998	81.59
-46 Valencia/ValËncia	Females	1997	81.12
-46 Valencia/ValËncia	Females	1996	80.94
-46 Valencia/ValËncia	Females	1995	80.75
-46 Valencia/ValËncia	Females	1994	80.51
-46 Valencia/ValËncia	Females	1993	80.09
-46 Valencia/ValËncia	Females	1992	79.87
-46 Valencia/ValËncia	Females	1991	79.64
-46 Valencia/ValËncia	Females	1990	79.45
-46 Valencia/ValËncia	Females	1989	78.92
-46 Valencia/ValËncia	Females	1988	78.81
-46 Valencia/ValËncia	Females	1987	78.72
-46 Valencia/ValËncia	Females	1986	78.61
-46 Valencia/ValËncia	Females	1985	78.63
-46 Valencia/ValËncia	Females	1984	78.45
-46 Valencia/ValËncia	Females	1983	77.81
-46 Valencia/ValËncia	Females	1982	77.70
-46 Valencia/ValËncia	Females	1981	77.20
-46 Valencia/ValËncia	Females	1980	77.07
-46 Valencia/ValËncia	Females	1979	76.56
-46 Valencia/ValËncia	Females	1978	76.08
-46 Valencia/ValËncia	Females	1977	75.98
-46 Valencia/ValËncia	Females	1976	75.90
-46 Valencia/ValËncia	Females	1975	75.37
+46 Valencia/Val√®ncia	Both genders	2025	83.58
+46 Valencia/Val√®ncia	Both genders	2024	83.28
+46 Valencia/Val√®ncia	Both genders	2023	82.97
+46 Valencia/Val√®ncia	Both genders	2022	82.34
+46 Valencia/Val√®ncia	Both genders	2021	82.22
+46 Valencia/Val√®ncia	Both genders	2020	82.16
+46 Valencia/Val√®ncia	Both genders	2019	82.88
+46 Valencia/Val√®ncia	Both genders	2018	82.45
+46 Valencia/Val√®ncia	Both genders	2017	82.26
+46 Valencia/Val√®ncia	Both genders	2016	82.31
+46 Valencia/Val√®ncia	Both genders	2015	81.96
+46 Valencia/Val√®ncia	Both genders	2014	82.19
+46 Valencia/Val√®ncia	Both genders	2013	82.18
+46 Valencia/Val√®ncia	Both genders	2012	81.61
+46 Valencia/Val√®ncia	Both genders	2011	81.42
+46 Valencia/Val√®ncia	Both genders	2010	81.08
+46 Valencia/Val√®ncia	Both genders	2009	80.91
+46 Valencia/Val√®ncia	Both genders	2008	80.52
+46 Valencia/Val√®ncia	Both genders	2007	80.13
+46 Valencia/Val√®ncia	Both genders	2006	80.14
+46 Valencia/Val√®ncia	Both genders	2005	79.38
+46 Valencia/Val√®ncia	Both genders	2004	79.54
+46 Valencia/Val√®ncia	Both genders	2003	78.81
+46 Valencia/Val√®ncia	Both genders	2002	78.78
+46 Valencia/Val√®ncia	Both genders	2001	78.93
+46 Valencia/Val√®ncia	Both genders	2000	78.60
+46 Valencia/Val√®ncia	Both genders	1999	77.91
+46 Valencia/Val√®ncia	Both genders	1998	78.20
+46 Valencia/Val√®ncia	Both genders	1997	77.56
+46 Valencia/Val√®ncia	Both genders	1996	77.29
+46 Valencia/Val√®ncia	Both genders	1995	77.36
+46 Valencia/Val√®ncia	Both genders	1994	76.85
+46 Valencia/Val√®ncia	Both genders	1993	76.77
+46 Valencia/Val√®ncia	Both genders	1992	76.27
+46 Valencia/Val√®ncia	Both genders	1991	76.18
+46 Valencia/Val√®ncia	Both genders	1990	76.05
+46 Valencia/Val√®ncia	Both genders	1989	75.66
+46 Valencia/Val√®ncia	Both genders	1988	75.62
+46 Valencia/Val√®ncia	Both genders	1987	75.73
+46 Valencia/Val√®ncia	Both genders	1986	75.73
+46 Valencia/Val√®ncia	Both genders	1985	75.45
+46 Valencia/Val√®ncia	Both genders	1984	75.56
+46 Valencia/Val√®ncia	Both genders	1983	75.07
+46 Valencia/Val√®ncia	Both genders	1982	74.97
+46 Valencia/Val√®ncia	Both genders	1981	74.54
+46 Valencia/Val√®ncia	Both genders	1980	74.13
+46 Valencia/Val√®ncia	Both genders	1979	73.80
+46 Valencia/Val√®ncia	Both genders	1978	73.26
+46 Valencia/Val√®ncia	Both genders	1977	73.33
+46 Valencia/Val√®ncia	Both genders	1976	73.06
+46 Valencia/Val√®ncia	Both genders	1975	72.79
+46 Valencia/Val√®ncia	Males	2025	81.10
+46 Valencia/Val√®ncia	Males	2024	80.73
+46 Valencia/Val√®ncia	Males	2023	80.25
+46 Valencia/Val√®ncia	Males	2022	79.76
+46 Valencia/Val√®ncia	Males	2021	79.37
+46 Valencia/Val√®ncia	Males	2020	79.40
+46 Valencia/Val√®ncia	Males	2019	80.11
+46 Valencia/Val√®ncia	Males	2018	79.68
+46 Valencia/Val√®ncia	Males	2017	79.53
+46 Valencia/Val√®ncia	Males	2016	79.41
+46 Valencia/Val√®ncia	Males	2015	79.13
+46 Valencia/Val√®ncia	Males	2014	79.47
+46 Valencia/Val√®ncia	Males	2013	79.44
+46 Valencia/Val√®ncia	Males	2012	78.74
+46 Valencia/Val√®ncia	Males	2011	78.42
+46 Valencia/Val√®ncia	Males	2010	78.00
+46 Valencia/Val√®ncia	Males	2009	77.85
+46 Valencia/Val√®ncia	Males	2008	77.55
+46 Valencia/Val√®ncia	Males	2007	76.96
+46 Valencia/Val√®ncia	Males	2006	76.97
+46 Valencia/Val√®ncia	Males	2005	76.19
+46 Valencia/Val√®ncia	Males	2004	76.26
+46 Valencia/Val√®ncia	Males	2003	75.45
+46 Valencia/Val√®ncia	Males	2002	75.29
+46 Valencia/Val√®ncia	Males	2001	75.69
+46 Valencia/Val√®ncia	Males	2000	75.24
+46 Valencia/Val√®ncia	Males	1999	74.51
+46 Valencia/Val√®ncia	Males	1998	74.77
+46 Valencia/Val√®ncia	Males	1997	74.00
+46 Valencia/Val√®ncia	Males	1996	73.66
+46 Valencia/Val√®ncia	Males	1995	73.94
+46 Valencia/Val√®ncia	Males	1994	73.20
+46 Valencia/Val√®ncia	Males	1993	73.40
+46 Valencia/Val√®ncia	Males	1992	72.68
+46 Valencia/Val√®ncia	Males	1991	72.68
+46 Valencia/Val√®ncia	Males	1990	72.62
+46 Valencia/Val√®ncia	Males	1989	72.38
+46 Valencia/Val√®ncia	Males	1988	72.40
+46 Valencia/Val√®ncia	Males	1987	72.67
+46 Valencia/Val√®ncia	Males	1986	72.76
+46 Valencia/Val√®ncia	Males	1985	72.23
+46 Valencia/Val√®ncia	Males	1984	72.57
+46 Valencia/Val√®ncia	Males	1983	72.22
+46 Valencia/Val√®ncia	Males	1982	72.13
+46 Valencia/Val√®ncia	Males	1981	71.78
+46 Valencia/Val√®ncia	Males	1980	71.11
+46 Valencia/Val√®ncia	Males	1979	70.94
+46 Valencia/Val√®ncia	Males	1978	70.37
+46 Valencia/Val√®ncia	Males	1977	70.59
+46 Valencia/Val√®ncia	Males	1976	70.17
+46 Valencia/Val√®ncia	Males	1975	70.12
+46 Valencia/Val√®ncia	Females	2025	85.93
+46 Valencia/Val√®ncia	Females	2024	85.68
+46 Valencia/Val√®ncia	Females	2023	85.58
+46 Valencia/Val√®ncia	Females	2022	84.81
+46 Valencia/Val√®ncia	Females	2021	85.02
+46 Valencia/Val√®ncia	Females	2020	84.86
+46 Valencia/Val√®ncia	Females	2019	85.54
+46 Valencia/Val√®ncia	Females	2018	85.13
+46 Valencia/Val√®ncia	Females	2017	84.91
+46 Valencia/Val√®ncia	Females	2016	85.12
+46 Valencia/Val√®ncia	Females	2015	84.69
+46 Valencia/Val√®ncia	Females	2014	84.80
+46 Valencia/Val√®ncia	Females	2013	84.79
+46 Valencia/Val√®ncia	Females	2012	84.38
+46 Valencia/Val√®ncia	Females	2011	84.35
+46 Valencia/Val√®ncia	Females	2010	84.09
+46 Valencia/Val√®ncia	Females	2009	83.89
+46 Valencia/Val√®ncia	Females	2008	83.42
+46 Valencia/Val√®ncia	Females	2007	83.26
+46 Valencia/Val√®ncia	Females	2006	83.24
+46 Valencia/Val√®ncia	Females	2005	82.53
+46 Valencia/Val√®ncia	Females	2004	82.77
+46 Valencia/Val√®ncia	Females	2003	82.17
+46 Valencia/Val√®ncia	Females	2002	82.27
+46 Valencia/Val√®ncia	Females	2001	82.11
+46 Valencia/Val√®ncia	Females	2000	81.93
+46 Valencia/Val√®ncia	Females	1999	81.30
+46 Valencia/Val√®ncia	Females	1998	81.59
+46 Valencia/Val√®ncia	Females	1997	81.12
+46 Valencia/Val√®ncia	Females	1996	80.94
+46 Valencia/Val√®ncia	Females	1995	80.75
+46 Valencia/Val√®ncia	Females	1994	80.51
+46 Valencia/Val√®ncia	Females	1993	80.09
+46 Valencia/Val√®ncia	Females	1992	79.87
+46 Valencia/Val√®ncia	Females	1991	79.64
+46 Valencia/Val√®ncia	Females	1990	79.45
+46 Valencia/Val√®ncia	Females	1989	78.92
+46 Valencia/Val√®ncia	Females	1988	78.81
+46 Valencia/Val√®ncia	Females	1987	78.72
+46 Valencia/Val√®ncia	Females	1986	78.61
+46 Valencia/Val√®ncia	Females	1985	78.63
+46 Valencia/Val√®ncia	Females	1984	78.45
+46 Valencia/Val√®ncia	Females	1983	77.81
+46 Valencia/Val√®ncia	Females	1982	77.70
+46 Valencia/Val√®ncia	Females	1981	77.20
+46 Valencia/Val√®ncia	Females	1980	77.07
+46 Valencia/Val√®ncia	Females	1979	76.56
+46 Valencia/Val√®ncia	Females	1978	76.08
+46 Valencia/Val√®ncia	Females	1977	75.98
+46 Valencia/Val√®ncia	Females	1976	75.90
+46 Valencia/Val√®ncia	Females	1975	75.37
+47 Valladolid	Both genders	2025	85.23
 47 Valladolid	Both genders	2024	85.02
 47 Valladolid	Both genders	2023	84.72
 47 Valladolid	Both genders	2022	84.09
@@ -7099,6 +7241,7 @@ Provinces	Sex	Period	Total
 47 Valladolid	Both genders	1977	74.68
 47 Valladolid	Both genders	1976	73.98
 47 Valladolid	Both genders	1975	74.11
+47 Valladolid	Males	2025	82.43
 47 Valladolid	Males	2024	82.48
 47 Valladolid	Males	2023	82.33
 47 Valladolid	Males	2022	81.48
@@ -7149,6 +7292,7 @@ Provinces	Sex	Period	Total
 47 Valladolid	Males	1977	71.53
 47 Valladolid	Males	1976	70.54
 47 Valladolid	Males	1975	71.22
+47 Valladolid	Females	2025	87.94
 47 Valladolid	Females	2024	87.45
 47 Valladolid	Females	2023	86.96
 47 Valladolid	Females	2022	86.63
@@ -7199,6 +7343,7 @@ Provinces	Sex	Period	Total
 47 Valladolid	Females	1977	77.74
 47 Valladolid	Females	1976	77.41
 47 Valladolid	Females	1975	76.90
+49 Zamora	Both genders	2025	84.41
 49 Zamora	Both genders	2024	84.50
 49 Zamora	Both genders	2023	85.15
 49 Zamora	Both genders	2022	83.62
@@ -7249,6 +7394,7 @@ Provinces	Sex	Period	Total
 49 Zamora	Both genders	1977	74.14
 49 Zamora	Both genders	1976	74.53
 49 Zamora	Both genders	1975	73.81
+49 Zamora	Males	2025	81.80
 49 Zamora	Males	2024	81.94
 49 Zamora	Males	2023	82.51
 49 Zamora	Males	2022	80.93
@@ -7299,6 +7445,7 @@ Provinces	Sex	Period	Total
 49 Zamora	Males	1977	71.48
 49 Zamora	Males	1976	71.83
 49 Zamora	Males	1975	71.35
+49 Zamora	Females	2025	87.12
 49 Zamora	Females	2024	87.19
 49 Zamora	Females	2023	87.96
 49 Zamora	Females	2022	86.53
@@ -7349,6 +7496,7 @@ Provinces	Sex	Period	Total
 49 Zamora	Females	1977	76.76
 49 Zamora	Females	1976	77.22
 49 Zamora	Females	1975	76.23
+50 Zaragoza	Both genders	2025	84.26
 50 Zaragoza	Both genders	2024	84.33
 50 Zaragoza	Both genders	2023	83.97
 50 Zaragoza	Both genders	2022	83.07
@@ -7399,6 +7547,7 @@ Provinces	Sex	Period	Total
 50 Zaragoza	Both genders	1977	74.99
 50 Zaragoza	Both genders	1976	74.49
 50 Zaragoza	Both genders	1975	73.91
+50 Zaragoza	Males	2025	81.70
 50 Zaragoza	Males	2024	81.69
 50 Zaragoza	Males	2023	81.09
 50 Zaragoza	Males	2022	80.22
@@ -7449,6 +7598,7 @@ Provinces	Sex	Period	Total
 50 Zaragoza	Males	1977	72.53
 50 Zaragoza	Males	1976	71.93
 50 Zaragoza	Males	1975	70.71
+50 Zaragoza	Females	2025	86.69
 50 Zaragoza	Females	2024	86.84
 50 Zaragoza	Females	2023	86.76
 50 Zaragoza	Females	2022	85.86
@@ -7499,6 +7649,7 @@ Provinces	Sex	Period	Total
 50 Zaragoza	Females	1977	77.36
 50 Zaragoza	Females	1976	76.96
 50 Zaragoza	Females	1975	77.16
+51 Ceuta	Both genders	2025	82.36
 51 Ceuta	Both genders	2024	81.60
 51 Ceuta	Both genders	2023	81.11
 51 Ceuta	Both genders	2022	79.71
@@ -7549,6 +7700,7 @@ Provinces	Sex	Period	Total
 51 Ceuta	Both genders	1977	71.60
 51 Ceuta	Both genders	1976	70.59
 51 Ceuta	Both genders	1975	70.35
+51 Ceuta	Males	2025	79.98
 51 Ceuta	Males	2024	79.63
 51 Ceuta	Males	2023	78.78
 51 Ceuta	Males	2022	77.95
@@ -7599,6 +7751,7 @@ Provinces	Sex	Period	Total
 51 Ceuta	Males	1977	67.99
 51 Ceuta	Males	1976	67.61
 51 Ceuta	Males	1975	66.35
+51 Ceuta	Females	2025	84.77
 51 Ceuta	Females	2024	83.51
 51 Ceuta	Females	2023	83.43
 51 Ceuta	Females	2022	81.45
@@ -7649,6 +7802,7 @@ Provinces	Sex	Period	Total
 51 Ceuta	Females	1977	75.17
 51 Ceuta	Females	1976	73.28
 51 Ceuta	Females	1975	74.18
+52 Melilla	Both genders	2025	81.50
 52 Melilla	Both genders	2024	82.66
 52 Melilla	Both genders	2023	81.61
 52 Melilla	Both genders	2022	81.55
@@ -7699,6 +7853,7 @@ Provinces	Sex	Period	Total
 52 Melilla	Both genders	1977	73.33
 52 Melilla	Both genders	1976	73.08
 52 Melilla	Both genders	1975	73.38
+52 Melilla	Males	2025	79.15
 52 Melilla	Males	2024	80.07
 52 Melilla	Males	2023	79.73
 52 Melilla	Males	2022	79.22
@@ -7749,6 +7904,7 @@ Provinces	Sex	Period	Total
 52 Melilla	Males	1977	70.28
 52 Melilla	Males	1976	68.51
 52 Melilla	Males	1975	69.42
+52 Melilla	Females	2025	83.94
 52 Melilla	Females	2024	85.20
 52 Melilla	Females	2023	83.45
 52 Melilla	Females	2022	83.84
