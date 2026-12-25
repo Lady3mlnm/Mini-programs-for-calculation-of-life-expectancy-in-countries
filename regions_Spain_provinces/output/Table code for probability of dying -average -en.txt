@@ -8,47 +8,47 @@
 ! class="unsortable" style="vertical-align:middle;"|male
 ! class="unsortable" style="vertical-align:middle;"|female
 |-
-|style="padding-right:3ex;"| 0 ||style="color:blue;padding-right:3ex;"| 0.298 ||style="color:red;padding-right:3ex;"| 0.244 ||style="color:darkgray;"| 1.22
+|style="padding-right:3ex;"| 0 ||style="color:blue;padding-right:3ex;"| 0.296 ||style="color:red;padding-right:3ex;"| 0.249 ||style="color:darkgray;"| 1.19
 |-
-|style="padding-right:3ex;"| 1 ||style="color:blue;padding-right:3ex;"| 0.025 ||style="color:red;padding-right:3ex;"| 0.018 ||style="color:darkgray;"| 1.37
+|style="padding-right:3ex;"| 1 ||style="color:blue;padding-right:3ex;"| 0.022 ||style="color:red;padding-right:3ex;"| 0.019 ||style="color:darkgray;"| 1.14
 |-
-|style="padding-right:3ex;"| 5 ||style="color:blue;padding-right:3ex;"| 0.010 ||style="color:red;padding-right:3ex;"| 0.007 ||style="color:darkgray;"| 1.32
+|style="padding-right:3ex;"| 5 ||style="color:blue;padding-right:3ex;"| 0.009 ||style="color:red;padding-right:3ex;"| 0.008 ||style="color:darkgray;"| 1.04
 |-
-|style="padding-right:3ex;"| 10 ||style="color:blue;padding-right:3ex;"| 0.007 ||style="color:red;padding-right:3ex;"| 0.006 ||style="color:darkgray;"| 1.22
+|style="padding-right:3ex;"| 10 ||style="color:blue;padding-right:3ex;"| 0.007 ||style="color:red;padding-right:3ex;"| 0.006 ||style="color:darkgray;"| 1.05
 |-
-|style="padding-right:3ex;"| 15 ||style="color:blue;padding-right:3ex;"| 0.015 ||style="color:red;padding-right:3ex;"| 0.009 ||style="color:darkgray;"| 1.63
+|style="padding-right:3ex;"| 15 ||style="color:blue;padding-right:3ex;"| 0.014 ||style="color:red;padding-right:3ex;"| 0.009 ||style="color:darkgray;"| 1.50
 |-
 |style="padding-right:3ex;"| 20 ||style="color:blue;padding-right:3ex;"| 0.033 ||style="color:red;padding-right:3ex;"| 0.017 ||style="color:darkgray;"| 1.90
 |-
-|style="padding-right:3ex;"| 25 ||style="color:blue;padding-right:3ex;"| 0.040 ||style="color:red;padding-right:3ex;"| 0.018 ||style="color:darkgray;"| 2.26
+|style="padding-right:3ex;"| 25 ||style="color:blue;padding-right:3ex;"| 0.040 ||style="color:red;padding-right:3ex;"| 0.016 ||style="color:darkgray;"| 2.47
 |-
-|style="padding-right:3ex;"| 30 ||style="color:blue;padding-right:3ex;"| 0.049 ||style="color:red;padding-right:3ex;"| 0.019 ||style="color:darkgray;"| 2.64
+|style="padding-right:3ex;"| 30 ||style="color:blue;padding-right:3ex;"| 0.046 ||style="color:red;padding-right:3ex;"| 0.019 ||style="color:darkgray;"| 2.46
 |-
-|style="padding-right:3ex;"| 35 ||style="color:blue;padding-right:3ex;"| 0.064 ||style="color:red;padding-right:3ex;"| 0.031 ||style="color:darkgray;"| 2.10
+|style="padding-right:3ex;"| 35 ||style="color:blue;padding-right:3ex;"| 0.061 ||style="color:red;padding-right:3ex;"| 0.030 ||style="color:darkgray;"| 2.04
 |-
-|style="padding-right:3ex;"| 40 ||style="color:blue;padding-right:3ex;"| 0.092 ||style="color:red;padding-right:3ex;"| 0.049 ||style="color:darkgray;"| 1.87
+|style="padding-right:3ex;"| 40 ||style="color:blue;padding-right:3ex;"| 0.089 ||style="color:red;padding-right:3ex;"| 0.049 ||style="color:darkgray;"| 1.82
 |-
-|style="padding-right:3ex;"| 45 ||style="color:blue;padding-right:3ex;"| 0.139 ||style="color:red;padding-right:3ex;"| 0.079 ||style="color:darkgray;"| 1.76
+|style="padding-right:3ex;"| 45 ||style="color:blue;padding-right:3ex;"| 0.136 ||style="color:red;padding-right:3ex;"| 0.078 ||style="color:darkgray;"| 1.75
 |-
-|style="padding-right:3ex;"| 50 ||style="color:blue;padding-right:3ex;"| 0.235 ||style="color:red;padding-right:3ex;"| 0.134 ||style="color:darkgray;"| 1.75
+|style="padding-right:3ex;"| 50 ||style="color:blue;padding-right:3ex;"| 0.225 ||style="color:red;padding-right:3ex;"| 0.131 ||style="color:darkgray;"| 1.72
 |-
-|style="padding-right:3ex;"| 55 ||style="color:blue;padding-right:3ex;"| 0.439 ||style="color:red;padding-right:3ex;"| 0.221 ||style="color:darkgray;"| 1.99
+|style="padding-right:3ex;"| 55 ||style="color:blue;padding-right:3ex;"| 0.415 ||style="color:red;padding-right:3ex;"| 0.219 ||style="color:darkgray;"| 1.89
 |-
-|style="padding-right:3ex;"| 60 ||style="color:blue;padding-right:3ex;"| 0.749 ||style="color:red;padding-right:3ex;"| 0.349 ||style="color:darkgray;"| 2.15
+|style="padding-right:3ex;"| 60 ||style="color:blue;padding-right:3ex;"| 0.708 ||style="color:red;padding-right:3ex;"| 0.335 ||style="color:darkgray;"| 2.11
 |-
-|style="padding-right:3ex;"| 65 ||style="color:blue;padding-right:3ex;"| 1.201 ||style="color:red;padding-right:3ex;"| 0.536 ||style="color:darkgray;"| 2.24
+|style="padding-right:3ex;"| 65 ||style="color:blue;padding-right:3ex;"| 1.155 ||style="color:red;padding-right:3ex;"| 0.519 ||style="color:darkgray;"| 2.23
 |-
-|style="padding-right:3ex;"| 70 ||style="color:blue;padding-right:3ex;"| 1.766 ||style="color:red;padding-right:3ex;"| 0.816 ||style="color:darkgray;"| 2.17
+|style="padding-right:3ex;"| 70 ||style="color:blue;padding-right:3ex;"| 1.709 ||style="color:red;padding-right:3ex;"| 0.815 ||style="color:darkgray;"| 2.10
 |-
-|style="padding-right:3ex;"| 75 ||style="color:blue;padding-right:3ex;"| 2.852 ||style="color:red;padding-right:3ex;"| 1.338 ||style="color:darkgray;"| 2.13
+|style="padding-right:3ex;"| 75 ||style="color:blue;padding-right:3ex;"| 2.737 ||style="color:red;padding-right:3ex;"| 1.313 ||style="color:darkgray;"| 2.09
 |-
-|style="padding-right:3ex;"| 80 ||style="color:blue;padding-right:3ex;"| 4.678 ||style="color:red;padding-right:3ex;"| 2.625 ||style="color:darkgray;"| 1.78
+|style="padding-right:3ex;"| 80 ||style="color:blue;padding-right:3ex;"| 4.618 ||style="color:red;padding-right:3ex;"| 2.551 ||style="color:darkgray;"| 1.81
 |-
-|style="padding-right:3ex;"| 85 ||style="color:blue;padding-right:3ex;"| 8.784 ||style="color:red;padding-right:3ex;"| 5.699 ||style="color:darkgray;"| 1.54
+|style="padding-right:3ex;"| 85 ||style="color:blue;padding-right:3ex;"| 8.374 ||style="color:red;padding-right:3ex;"| 5.504 ||style="color:darkgray;"| 1.52
 |-
-|style="padding-right:3ex;"| 90 ||style="color:blue;padding-right:3ex;"| 16.490 ||style="color:red;padding-right:3ex;"| 12.195 ||style="color:darkgray;"| 1.35
+|style="padding-right:3ex;"| 90 ||style="color:blue;padding-right:3ex;"| 15.785 ||style="color:red;padding-right:3ex;"| 11.684 ||style="color:darkgray;"| 1.35
 |-
-|style="padding-right:3ex;"| 95 ||style="color:blue;padding-right:3ex;"| 28.447 ||style="color:red;padding-right:3ex;"| 22.973 ||style="color:darkgray;"| 1.24
+|style="padding-right:3ex;"| 95 ||style="color:blue;padding-right:3ex;"| 27.429 ||style="color:red;padding-right:3ex;"| 22.014 ||style="color:darkgray;"| 1.25
 |-
-|style="padding-right:3ex;"| 99 ||style="color:blue;padding-right:3ex;"| 36.413 ||style="color:red;padding-right:3ex;"| 33.594 ||style="color:darkgray;"| 1.08
+|style="padding-right:3ex;"| 99 ||style="color:blue;padding-right:3ex;"| 34.882 ||style="color:red;padding-right:3ex;"| 32.604 ||style="color:darkgray;"| 1.07
 |}
