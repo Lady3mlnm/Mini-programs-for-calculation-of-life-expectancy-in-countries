@@ -1,0 +1,163 @@
+{
+  "groups": {
+    "#009800": {
+      "div": "#box0",
+      "label": "85.0 - 85.4",
+      "paths": [
+        "Rimini",
+        "Prato",
+        "Trento",
+        "Firenze",
+        "Ancona"
+      ]
+    },
+    "#00b800": {
+      "div": "#box1",
+      "label": "84.5 - 84.9",
+      "paths": [
+        "Treviso",
+        "Pordenone",
+        "Padova",
+        "Vicenza",
+        "Pistoia",
+        "Siena",
+        "Como",
+        "Monza_and_Brianza",
+        "Milano",
+        "Forli_Cesena_",
+        "Verona",
+        "Brescia",
+        "Ascoli_Piceno_",
+        "Macerata",
+        "Perugia",
+        "Bologna",
+        "Lecco",
+        "Bolzano",
+        "Varese"
+      ]
+    },
+    "#00e000": {
+      "div": "#box2",
+      "label": "84.0 - 84.4",
+      "paths": [
+        "Modena",
+        "Udine",
+        "Pesaro_Urbino",
+        "Fermo",
+        "Venezia",
+        "Bari",
+        "Ravenna",
+        "Parma",
+        "Reggio_Emilia",
+        "Arezzo",
+        "Lucca",
+        "Torino",
+        "La_Spezia",
+        "Gorizia",
+        "Piacenza",
+        "Bergamo",
+        "Mantova",
+        "Aosta",
+        "Teramo",
+        "Pisa",
+        "Roma"
+      ]
+    },
+    "#00ff00": {
+      "div": "#box3",
+      "label": "83.5 - 83.9",
+      "paths": [
+        "Genova",
+        "Livorno",
+        "Chieti",
+        "Massa_and_Carrara",
+        "Belluno",
+        "Savona",
+        "Cagliari",
+        "Novara",
+        "Grosseto",
+        "L_Aquila",
+        "Cuneo",
+        "Barletta_Andria_Trani_",
+        "Terni",
+        "Trieste",
+        "Matera",
+        "Ferrara",
+        "Lecce",
+        "Biella",
+        "Cremona",
+        "Sondrio",
+        "Taranto",
+        "Pescara"
+      ]
+    },
+    "#b8ff00": {
+      "div": "#box4",
+      "label": "83.0 - 83.4",
+      "paths": [
+        "Vibo_Valentia",
+        "Ragusa",
+        "Lodi",
+        "Catanzaro",
+        "Imperia",
+        "Asti",
+        "Rieti",
+        "Verbano_Cusio_Ossola",
+        "Viterbo",
+        "Reggio_Calabria",
+        "Brindisi",
+        "Alessandria",
+        "Nuoro",
+        "Trapani",
+        "Sud_Sardegna",
+        "Latina",
+        "Sassari",
+        "Rovigo",
+        "Pavia",
+        "Campobasso_",
+        "Foggia"
+      ]
+    },
+    "#ffff00": {
+      "div": "#box5",
+      "label": "82.5 - 82.9",
+      "paths": [
+        "Potenza",
+        "Frosinone",
+        "Oristano",
+        "Agrigento",
+        "Crotone",
+        "Catania",
+        "Enna",
+        "Salerno",
+        "Cosenza",
+        "Palermo",
+        "Avellino",
+        "Benevento",
+        "Vercelli",
+        "Caltanissetta"
+      ]
+    },
+    "#ffe000": {
+      "div": "#box6",
+      "label": "82.0 - 82.4",
+      "paths": [
+        "Messina",
+        "Siracusa",
+        "Isernia"
+      ]
+    },
+    "#ffbc00": {
+      "div": "#box7",
+      "label": "81.5 - 81.9",
+      "paths": [
+        "Napoli",
+        "Caserta"
+      ]
+    }
+  },
+  "title": "2025",
+  "hidden": [],
+  "background": "#ffffff",
+  "borders": "#000000"
+}

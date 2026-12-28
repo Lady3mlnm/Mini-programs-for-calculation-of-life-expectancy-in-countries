@@ -3,60 +3,55 @@
     "#00b800": {
       "label": "84.5 - 84.9",
       "paths": [
-        "Trentino-Alto_Adige"
+        "Trentino-Alto_Adige",
+        "Marche"
       ]
     },
     "#00e000": {
       "label": "84.0 - 84.4",
       "paths": [
-        "Marche",
         "Veneto",
         "Lombardia",
         "Toscana",
         "Emilia-Romagna",
-        "Umbria"
+        "Umbria",
+        "Friuli-Venezia_Giulia",
+        "Valle_d_Aosta"
       ]
     },
     "#00ff00": {
       "label": "83.5 - 83.9",
       "paths": [
-        "Friuli-Venezia_Giulia",
         "Liguria",
         "Abruzzo",
-        "Piemonte"
+        "Lazio",
+        "Piemonte",
+        "Apulia"
       ]
     },
     "#b8ff00": {
       "label": "83.0 - 83.4",
       "paths": [
-        "Lazio",
-        "Apulia",
         "Basilicata",
-        "Sardegna"
+        "Sardegna",
+        "Calabria"
       ]
     },
     "#ffff00": {
       "label": "82.5 - 82.9",
       "paths": [
-        "Valle_d_Aosta",
-        "Calabria",
+        "Sicily",
         "Molise"
       ]
     },
     "#ffe000": {
       "label": "82.0 - 82.4",
       "paths": [
-        "Sicily"
-      ]
-    },
-    "#ffbc00": {
-      "label": "81.5 - 81.9",
-      "paths": [
         "Campania"
       ]
     }
   },
-  "title": "2024",
+  "title": "2025",
   "hidden": [],
   "background": "#ffffff",
   "borders": "#000",

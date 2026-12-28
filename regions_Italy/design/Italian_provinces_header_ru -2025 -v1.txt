@@ -9,8 +9,8 @@
 ! style="vertical-align:middle;width:3em;"|{{comment|муж|мужчины}}
 ! style="vertical-align:middle;width:3em;"|{{comment|жен|женщины}}
 ! style="width:3em;"|{{comment|жен<br>{{nobr|<small>Δ</small> муж}}|разница между женщинами и мужчинами}}
-! style="border-left-width:2px;width:3em;vertical-align:middle;"|2015
-! style="text-align:left;"|{{comment|2015<br>→2019|изменение в продолжительности жизни между 2015 и 2019 годами}}
+! style="border-left-width:2px;width:3em;vertical-align:middle;"|2014
+! style="text-align:left;"|{{comment|2014<br>→2019|изменение в продолжительности жизни между 2014 и 2019 годами}}
 ! style="vertical-align:middle;width:3em;"|2019
 ! style="text-align:left;"|2019<br>→2020
 ! style="vertical-align:middle;width:3em;"|2020
@@ -24,5 +24,5 @@
 ! style="vertical-align:middle;width:3em;"|2024
 ! style="text-align:left;"|2024<br>→2025
 ! style="vertical-align:middle;width:3em;"|2025
-! style="text-align:left;border-left-width:2px;"|2015<br>→2025
+! style="text-align:left;border-left-width:2px;"|2014<br>→2025
 |-{{static row numbers arrows|21}}
